@@ -119,6 +119,7 @@
 - [Chiarandini/oil-extras.nvim](https://github.com/Chiarandini/oil-extras.nvim) ![](https://img.shields.io/github/stars/Chiarandini/oil-extras.nvim) ![](https://img.shields.io/github/last-commit/Chiarandini/oil-extras.nvim) ![](https://img.shields.io/github/commit-activity/y/Chiarandini/oil-extras.nvim)
 - [Stromdahl/oil-download.nvim](https://github.com/Stromdahl/oil-download.nvim) ![](https://img.shields.io/github/stars/Stromdahl/oil-download.nvim) ![](https://img.shields.io/github/last-commit/Stromdahl/oil-download.nvim) ![](https://img.shields.io/github/commit-activity/y/Stromdahl/oil-download.nvim)
 - [allen-liaoo/coil.nvim](https://github.com/allen-liaoo/coil.nvim) ![](https://img.shields.io/github/stars/allen-liaoo/coil.nvim) ![](https://img.shields.io/github/last-commit/allen-liaoo/coil.nvim) ![](https://img.shields.io/github/commit-activity/y/allen-liaoo/coil.nvim)
+- [987poiuytrewq/direct.nvim](https://github.com/987poiuytrewq/direct.nvim) ![](https://img.shields.io/github/stars/987poiuytrewq/direct.nvim) ![](https://img.shields.io/github/last-commit/987poiuytrewq/direct.nvim) ![](https://img.shields.io/github/commit-activity/y/987poiuytrewq/direct.nvim)
 
 ### gx
 

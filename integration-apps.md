@@ -588,6 +588,7 @@
 - [EloiSanchez/dbt.nvim](https://github.com/EloiSanchez/dbt.nvim) ![](https://img.shields.io/github/stars/EloiSanchez/dbt.nvim) ![](https://img.shields.io/github/last-commit/EloiSanchez/dbt.nvim) ![](https://img.shields.io/github/commit-activity/y/EloiSanchez/dbt.nvim)
 - [samyilin/dbt-treesitter.nvim](https://github.com/samyilin/dbt-treesitter.nvim) ![](https://img.shields.io/github/stars/samyilin/dbt-treesitter.nvim) ![](https://img.shields.io/github/last-commit/samyilin/dbt-treesitter.nvim) ![](https://img.shields.io/github/commit-activity/y/samyilin/dbt-treesitter.nvim)
 - [dobsontom/dbt-ft.nvim](https://github.com/dobsontom/dbt-ft.nvim) ![](https://img.shields.io/github/stars/dobsontom/dbt-ft.nvim) ![](https://img.shields.io/github/last-commit/dobsontom/dbt-ft.nvim) ![](https://img.shields.io/github/commit-activity/y/dobsontom/dbt-ft.nvim)
+- [drumandbytes/dbt-lens.nvim](https://github.com/drumandbytes/dbt-lens.nvim) ![](https://img.shields.io/github/stars/drumandbytes/dbt-lens.nvim) ![](https://img.shields.io/github/last-commit/drumandbytes/dbt-lens.nvim) ![](https://img.shields.io/github/commit-activity/y/drumandbytes/dbt-lens.nvim)
 
 #### sdfcli
 

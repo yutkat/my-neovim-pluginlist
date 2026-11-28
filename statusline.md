@@ -130,6 +130,7 @@
 - [alphajew420/adviverse.nvim](https://github.com/alphajew420/adviverse.nvim) ![](https://img.shields.io/github/stars/alphajew420/adviverse.nvim) ![](https://img.shields.io/github/last-commit/alphajew420/adviverse.nvim) ![](https://img.shields.io/github/commit-activity/y/alphajew420/adviverse.nvim)
 - [amandeepmittal/readtime.nvim](https://github.com/amandeepmittal/readtime.nvim) ![](https://img.shields.io/github/stars/amandeepmittal/readtime.nvim) ![](https://img.shields.io/github/last-commit/amandeepmittal/readtime.nvim) ![](https://img.shields.io/github/commit-activity/y/amandeepmittal/readtime.nvim)
 - [fasterius/mainly.nvim](https://github.com/fasterius/mainly.nvim) ![](https://img.shields.io/github/stars/fasterius/mainly.nvim) ![](https://img.shields.io/github/last-commit/fasterius/mainly.nvim) ![](https://img.shields.io/github/commit-activity/y/fasterius/mainly.nvim)
+- [dokwork/lualine-ex](https://github.com/dokwork/lualine-ex) ![](https://img.shields.io/github/stars/dokwork/lualine-ex) ![](https://img.shields.io/github/last-commit/dokwork/lualine-ex) ![](https://img.shields.io/github/commit-activity/y/dokwork/lualine-ex)
 
 ## Statuscolumn
 

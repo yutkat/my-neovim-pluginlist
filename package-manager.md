@@ -36,6 +36,7 @@
 - [Orbit-Lua/hangar.nvim](https://github.com/Orbit-Lua/hangar.nvim) ![](https://img.shields.io/github/stars/Orbit-Lua/hangar.nvim) ![](https://img.shields.io/github/last-commit/Orbit-Lua/hangar.nvim) ![](https://img.shields.io/github/commit-activity/y/Orbit-Lua/hangar.nvim)
 - [AuthenticSm1les/mason-lsp-prompt.nvim](https://github.com/AuthenticSm1les/mason-lsp-prompt.nvim) ![](https://img.shields.io/github/stars/AuthenticSm1les/mason-lsp-prompt.nvim) ![](https://img.shields.io/github/last-commit/AuthenticSm1les/mason-lsp-prompt.nvim) ![](https://img.shields.io/github/commit-activity/y/AuthenticSm1les/mason-lsp-prompt.nvim)
 - [Jacky-Lzx/toolchain-tools.nvim](https://github.com/Jacky-Lzx/toolchain-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/toolchain-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/toolchain-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/toolchain-tools.nvim)
+- [sontungexpt/mason-scout](https://github.com/sontungexpt/mason-scout) ![](https://img.shields.io/github/stars/sontungexpt/mason-scout) ![](https://img.shields.io/github/last-commit/sontungexpt/mason-scout) ![](https://img.shields.io/github/commit-activity/y/sontungexpt/mason-scout)
 
 #### formatter
 
