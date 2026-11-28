@@ -176,6 +176,8 @@
 - [nvim-mini/mini.colors](https://github.com/nvim-mini/mini.colors) ![](https://img.shields.io/github/stars/nvim-mini/mini.colors) ![](https://img.shields.io/github/last-commit/nvim-mini/mini.colors) ![](https://img.shields.io/github/commit-activity/y/nvim-mini/mini.colors)
 - [nvim-mini/mini.hues](https://github.com/nvim-mini/mini.hues) ![](https://img.shields.io/github/stars/nvim-mini/mini.hues) ![](https://img.shields.io/github/last-commit/nvim-mini/mini.hues) ![](https://img.shields.io/github/commit-activity/y/nvim-mini/mini.hues)
 - [tunachip/minischeme.nvim](https://github.com/tunachip/minischeme.nvim) ![](https://img.shields.io/github/stars/tunachip/minischeme.nvim) ![](https://img.shields.io/github/last-commit/tunachip/minischeme.nvim) ![](https://img.shields.io/github/commit-activity/y/tunachip/minischeme.nvim)
+- [Malick-Tammal/chroma.nvim](https://github.com/Malick-Tammal/chroma.nvim) ![](https://img.shields.io/github/stars/Malick-Tammal/chroma.nvim) ![](https://img.shields.io/github/last-commit/Malick-Tammal/chroma.nvim) ![](https://img.shields.io/github/commit-activity/y/Malick-Tammal/chroma.nvim)
+- [j4flmao/themeforge_nvim](https://github.com/j4flmao/themeforge_nvim) ![](https://img.shields.io/github/stars/j4flmao/themeforge_nvim) ![](https://img.shields.io/github/last-commit/j4flmao/themeforge_nvim) ![](https://img.shields.io/github/commit-activity/y/j4flmao/themeforge_nvim)
 
 ## Color Creation
 
