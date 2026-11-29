@@ -584,7 +584,6 @@
 
 #### AI writter
 
-- [Cunuduh/naiad.nvim](https://github.com/Cunuduh/naiad.nvim) ![](https://img.shields.io/github/stars/Cunuduh/naiad.nvim) ![](https://img.shields.io/github/last-commit/Cunuduh/naiad.nvim) ![](https://img.shields.io/github/commit-activity/y/Cunuduh/naiad.nvim)
 - [gen740/cowrite.nvim](https://github.com/gen740/cowrite.nvim) ![](https://img.shields.io/github/stars/gen740/cowrite.nvim) ![](https://img.shields.io/github/last-commit/gen740/cowrite.nvim) ![](https://img.shields.io/github/commit-activity/y/gen740/cowrite.nvim)
 
 #### MyST
