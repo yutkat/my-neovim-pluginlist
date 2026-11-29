@@ -48,6 +48,7 @@
 ### Wallpaper
 
 - [Leonardo-Luz/wallpaper.nvim](https://github.com/Leonardo-Luz/wallpaper.nvim) ![](https://img.shields.io/github/stars/Leonardo-Luz/wallpaper.nvim) ![](https://img.shields.io/github/last-commit/Leonardo-Luz/wallpaper.nvim) ![](https://img.shields.io/github/commit-activity/y/Leonardo-Luz/wallpaper.nvim)
+- [miyago9267/seaglass.nvim](https://github.com/miyago9267/seaglass.nvim) ![](https://img.shields.io/github/stars/miyago9267/seaglass.nvim) ![](https://img.shields.io/github/last-commit/miyago9267/seaglass.nvim) ![](https://img.shields.io/github/commit-activity/y/miyago9267/seaglass.nvim)
 
 ### OSC11
 

@@ -113,6 +113,7 @@
 - [williamrice/fzf-pack.nvim](https://github.com/williamrice/fzf-pack.nvim) ![](https://img.shields.io/github/stars/williamrice/fzf-pack.nvim) ![](https://img.shields.io/github/last-commit/williamrice/fzf-pack.nvim) ![](https://img.shields.io/github/commit-activity/y/williamrice/fzf-pack.nvim)
 - [Techdeus88/cinch.nvim](https://github.com/Techdeus88/cinch.nvim) ![](https://img.shields.io/github/stars/Techdeus88/cinch.nvim) ![](https://img.shields.io/github/last-commit/Techdeus88/cinch.nvim) ![](https://img.shields.io/github/commit-activity/y/Techdeus88/cinch.nvim)
 - [Techdeus88/team.nvim](https://github.com/Techdeus88/team.nvim) ![](https://img.shields.io/github/stars/Techdeus88/team.nvim) ![](https://img.shields.io/github/last-commit/Techdeus88/team.nvim) ![](https://img.shields.io/github/commit-activity/y/Techdeus88/team.nvim)
+- [a1401358759/packview.nvim](https://github.com/a1401358759/packview.nvim) ![](https://img.shields.io/github/stars/a1401358759/packview.nvim) ![](https://img.shields.io/github/last-commit/a1401358759/packview.nvim) ![](https://img.shields.io/github/commit-activity/y/a1401358759/packview.nvim)
 
 ### Update checker
 

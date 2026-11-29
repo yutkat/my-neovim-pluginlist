@@ -1771,6 +1771,7 @@
 #### Rofi
 #### Noti
 #### xrandr
+#### polkit
 ### Windows
 #### Explorer
 #### Registry

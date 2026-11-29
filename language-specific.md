@@ -1275,6 +1275,7 @@
 - [xixa/quint.nvim](https://github.com/xixa/quint.nvim) ![](https://img.shields.io/github/stars/xixa/quint.nvim) ![](https://img.shields.io/github/last-commit/xixa/quint.nvim) ![](https://img.shields.io/github/commit-activity/y/xixa/quint.nvim)
 - [kajisha/quint.nvim](https://github.com/kajisha/quint.nvim) ![](https://img.shields.io/github/stars/kajisha/quint.nvim) ![](https://img.shields.io/github/last-commit/kajisha/quint.nvim) ![](https://img.shields.io/github/commit-activity/y/kajisha/quint.nvim)
 - [micha/nvim-quint-viewer](https://github.com/micha/nvim-quint-viewer) ![](https://img.shields.io/github/stars/micha/nvim-quint-viewer) ![](https://img.shields.io/github/last-commit/micha/nvim-quint-viewer) ![](https://img.shields.io/github/commit-activity/y/micha/nvim-quint-viewer)
+- [g15ecb/quint-infoview.nvim](https://github.com/g15ecb/quint-infoview.nvim) ![](https://img.shields.io/github/stars/g15ecb/quint-infoview.nvim) ![](https://img.shields.io/github/last-commit/g15ecb/quint-infoview.nvim) ![](https://img.shields.io/github/commit-activity/y/g15ecb/quint-infoview.nvim)
 
 #### Uxntal
 
