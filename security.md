@@ -54,6 +54,7 @@
 - [fionn/nvim-taint-analysis](https://github.com/fionn/nvim-taint-analysis) ![](https://img.shields.io/github/stars/fionn/nvim-taint-analysis) ![](https://img.shields.io/github/last-commit/fionn/nvim-taint-analysis) ![](https://img.shields.io/github/commit-activity/y/fionn/nvim-taint-analysis)
 - [yechielw/cx-ast.nvim](https://github.com/yechielw/cx-ast.nvim) ![](https://img.shields.io/github/stars/yechielw/cx-ast.nvim) ![](https://img.shields.io/github/last-commit/yechielw/cx-ast.nvim) ![](https://img.shields.io/github/commit-activity/y/yechielw/cx-ast.nvim)
 - [j4flmao/secret-scanner.nvim](https://github.com/j4flmao/secret-scanner.nvim) ![](https://img.shields.io/github/stars/j4flmao/secret-scanner.nvim) ![](https://img.shields.io/github/last-commit/j4flmao/secret-scanner.nvim) ![](https://img.shields.io/github/commit-activity/y/j4flmao/secret-scanner.nvim)
+- [gadventures/wiz.nvim](https://github.com/gadventures/wiz.nvim) ![](https://img.shields.io/github/stars/gadventures/wiz.nvim) ![](https://img.shields.io/github/last-commit/gadventures/wiz.nvim) ![](https://img.shields.io/github/commit-activity/y/gadventures/wiz.nvim)
 
 ### Security Code Review
 
@@ -127,6 +128,7 @@
 - [nicholasmello/age-pass.nvim](https://github.com/nicholasmello/age-pass.nvim) ![](https://img.shields.io/github/stars/nicholasmello/age-pass.nvim) ![](https://img.shields.io/github/last-commit/nicholasmello/age-pass.nvim) ![](https://img.shields.io/github/commit-activity/y/nicholasmello/age-pass.nvim)
 - [so1ve/tiny-age.nvim](https://github.com/so1ve/tiny-age.nvim) ![](https://img.shields.io/github/stars/so1ve/tiny-age.nvim) ![](https://img.shields.io/github/last-commit/so1ve/tiny-age.nvim) ![](https://img.shields.io/github/commit-activity/y/so1ve/tiny-age.nvim)
 - [knowald/sops.nvim](https://github.com/knowald/sops.nvim) ![](https://img.shields.io/github/stars/knowald/sops.nvim) ![](https://img.shields.io/github/last-commit/knowald/sops.nvim) ![](https://img.shields.io/github/commit-activity/y/knowald/sops.nvim)
+- [Himpoke/nvim-ansible-vault](https://github.com/Himpoke/nvim-ansible-vault) ![](https://img.shields.io/github/stars/Himpoke/nvim-ansible-vault) ![](https://img.shields.io/github/last-commit/Himpoke/nvim-ansible-vault) ![](https://img.shields.io/github/commit-activity/y/Himpoke/nvim-ansible-vault)
 
 ## Privacy
 

@@ -36,6 +36,7 @@
 - [noahlyk/gcode.nvim](https://github.com/noahlyk/gcode.nvim) ![](https://img.shields.io/github/stars/noahlyk/gcode.nvim) ![](https://img.shields.io/github/last-commit/noahlyk/gcode.nvim) ![](https://img.shields.io/github/commit-activity/y/noahlyk/gcode.nvim)
 - [jscaltreto/downstage.nvim](https://github.com/jscaltreto/downstage.nvim) ![](https://img.shields.io/github/stars/jscaltreto/downstage.nvim) ![](https://img.shields.io/github/last-commit/jscaltreto/downstage.nvim) ![](https://img.shields.io/github/commit-activity/y/jscaltreto/downstage.nvim)
 - [polymerase60053/mmcif.nvim](https://github.com/polymerase60053/mmcif.nvim) ![](https://img.shields.io/github/stars/polymerase60053/mmcif.nvim) ![](https://img.shields.io/github/last-commit/polymerase60053/mmcif.nvim) ![](https://img.shields.io/github/commit-activity/y/polymerase60053/mmcif.nvim)
+- [fdarian/prompt.nvim](https://github.com/fdarian/prompt.nvim) ![](https://img.shields.io/github/stars/fdarian/prompt.nvim) ![](https://img.shields.io/github/last-commit/fdarian/prompt.nvim) ![](https://img.shields.io/github/commit-activity/y/fdarian/prompt.nvim)
 
 ### filetype colorscheme
 

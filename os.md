@@ -21,6 +21,7 @@
     - [Rofi](#rofi)
     - [Noti](#noti)
     - [xrandr](#xrandr)
+    - [polkit](#polkit)
   - [Windows](#windows)
     - [Explorer](#explorer)
     - [Registry](#registry)
@@ -132,6 +133,10 @@
 #### xrandr
 
 - [HannHank/monitor.nvim](https://github.com/HannHank/monitor.nvim) ![](https://img.shields.io/github/stars/HannHank/monitor.nvim) ![](https://img.shields.io/github/last-commit/HannHank/monitor.nvim) ![](https://img.shields.io/github/commit-activity/y/HannHank/monitor.nvim)
+
+#### polkit
+
+- [lenitain/polkit.nvim](https://github.com/lenitain/polkit.nvim) ![](https://img.shields.io/github/stars/lenitain/polkit.nvim) ![](https://img.shields.io/github/last-commit/lenitain/polkit.nvim) ![](https://img.shields.io/github/commit-activity/y/lenitain/polkit.nvim)
 
 ### Windows
 

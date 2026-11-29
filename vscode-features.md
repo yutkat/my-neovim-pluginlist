@@ -27,6 +27,7 @@
 - [louqash/farwork.nvim](https://github.com/louqash/farwork.nvim) ![](https://img.shields.io/github/stars/louqash/farwork.nvim) ![](https://img.shields.io/github/last-commit/louqash/farwork.nvim) ![](https://img.shields.io/github/commit-activity/y/louqash/farwork.nvim)
 - [bradley101/nvim-remote-ssh](https://github.com/bradley101/nvim-remote-ssh) ![](https://img.shields.io/github/stars/bradley101/nvim-remote-ssh) ![](https://img.shields.io/github/last-commit/bradley101/nvim-remote-ssh) ![](https://img.shields.io/github/commit-activity/y/bradley101/nvim-remote-ssh)
 - [mistgc/sshdev.nvim](https://github.com/mistgc/sshdev.nvim) ![](https://img.shields.io/github/stars/mistgc/sshdev.nvim) ![](https://img.shields.io/github/last-commit/mistgc/sshdev.nvim) ![](https://img.shields.io/github/commit-activity/y/mistgc/sshdev.nvim)
+- [vladandrew/outpost.nvim](https://github.com/vladandrew/outpost.nvim) ![](https://img.shields.io/github/stars/vladandrew/outpost.nvim) ![](https://img.shields.io/github/last-commit/vladandrew/outpost.nvim) ![](https://img.shields.io/github/commit-activity/y/vladandrew/outpost.nvim)
 
 ### Devcontainer
 

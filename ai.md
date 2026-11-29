@@ -632,6 +632,8 @@
 - [kaiaberg/eunoe.nvim](https://github.com/kaiaberg/eunoe.nvim) ![](https://img.shields.io/github/stars/kaiaberg/eunoe.nvim) ![](https://img.shields.io/github/last-commit/kaiaberg/eunoe.nvim) ![](https://img.shields.io/github/commit-activity/y/kaiaberg/eunoe.nvim)
 - [callrua/herald.nvim](https://github.com/callrua/herald.nvim) ![](https://img.shields.io/github/stars/callrua/herald.nvim) ![](https://img.shields.io/github/last-commit/callrua/herald.nvim) ![](https://img.shields.io/github/commit-activity/y/callrua/herald.nvim)
 - [Shunseii/dalil.nvim](https://github.com/Shunseii/dalil.nvim) ![](https://img.shields.io/github/stars/Shunseii/dalil.nvim) ![](https://img.shields.io/github/last-commit/Shunseii/dalil.nvim) ![](https://img.shields.io/github/commit-activity/y/Shunseii/dalil.nvim)
+- [behoof4mind/office.nvim](https://github.com/behoof4mind/office.nvim) ![](https://img.shields.io/github/stars/behoof4mind/office.nvim) ![](https://img.shields.io/github/last-commit/behoof4mind/office.nvim) ![](https://img.shields.io/github/commit-activity/y/behoof4mind/office.nvim)
+- [jtheol/expl.nvim](https://github.com/jtheol/expl.nvim) ![](https://img.shields.io/github/stars/jtheol/expl.nvim) ![](https://img.shields.io/github/last-commit/jtheol/expl.nvim) ![](https://img.shields.io/github/commit-activity/y/jtheol/expl.nvim)
 
 ### Amazon Q
 
@@ -1423,6 +1425,7 @@
 - [dkarter/comment-threads.nvim](https://github.com/dkarter/comment-threads.nvim) ![](https://img.shields.io/github/stars/dkarter/comment-threads.nvim) ![](https://img.shields.io/github/last-commit/dkarter/comment-threads.nvim) ![](https://img.shields.io/github/commit-activity/y/dkarter/comment-threads.nvim)
 - [m4dd0c/sidereview.nvim](https://github.com/m4dd0c/sidereview.nvim) ![](https://img.shields.io/github/stars/m4dd0c/sidereview.nvim) ![](https://img.shields.io/github/last-commit/m4dd0c/sidereview.nvim) ![](https://img.shields.io/github/commit-activity/y/m4dd0c/sidereview.nvim)
 - [rhammock1/review.nvim](https://github.com/rhammock1/review.nvim) ![](https://img.shields.io/github/stars/rhammock1/review.nvim) ![](https://img.shields.io/github/last-commit/rhammock1/review.nvim) ![](https://img.shields.io/github/commit-activity/y/rhammock1/review.nvim)
+- [smnatale/remark.nvim](https://github.com/smnatale/remark.nvim) ![](https://img.shields.io/github/stars/smnatale/remark.nvim) ![](https://img.shields.io/github/last-commit/smnatale/remark.nvim) ![](https://img.shields.io/github/commit-activity/y/smnatale/remark.nvim)
 
 ## Documentation
 
@@ -1540,6 +1543,7 @@
 - [crierr/rex-relay.nvim](https://github.com/crierr/rex-relay.nvim) ![](https://img.shields.io/github/stars/crierr/rex-relay.nvim) ![](https://img.shields.io/github/last-commit/crierr/rex-relay.nvim) ![](https://img.shields.io/github/commit-activity/y/crierr/rex-relay.nvim)
 - [burkayanduv/rex-bridge.nvim](https://github.com/burkayanduv/rex-bridge.nvim) ![](https://img.shields.io/github/stars/burkayanduv/rex-bridge.nvim) ![](https://img.shields.io/github/last-commit/burkayanduv/rex-bridge.nvim) ![](https://img.shields.io/github/commit-activity/y/burkayanduv/rex-bridge.nvim)
 - [ryoeuyo/copy-code-location.nvim](https://github.com/ryoeuyo/copy-code-location.nvim) ![](https://img.shields.io/github/stars/ryoeuyo/copy-code-location.nvim) ![](https://img.shields.io/github/last-commit/ryoeuyo/copy-code-location.nvim) ![](https://img.shields.io/github/commit-activity/y/ryoeuyo/copy-code-location.nvim)
+- [calvinchoy/nvim-ask-context](https://github.com/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/stars/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/last-commit/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/commit-activity/y/calvinchoy/nvim-ask-context)
 
 ## LLM context
 
