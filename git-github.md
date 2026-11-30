@@ -147,6 +147,7 @@
 - [solomonxie/nvim-git-flow](https://github.com/solomonxie/nvim-git-flow) ![](https://img.shields.io/github/stars/solomonxie/nvim-git-flow) ![](https://img.shields.io/github/last-commit/solomonxie/nvim-git-flow) ![](https://img.shields.io/github/commit-activity/y/solomonxie/nvim-git-flow)
 - [nukkua/petal.nvim](https://github.com/nukkua/petal.nvim) ![](https://img.shields.io/github/stars/nukkua/petal.nvim) ![](https://img.shields.io/github/last-commit/nukkua/petal.nvim) ![](https://img.shields.io/github/commit-activity/y/nukkua/petal.nvim)
 - [AdityaArgadinata/codegit.nvim](https://github.com/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/stars/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/last-commit/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/commit-activity/y/AdityaArgadinata/codegit.nvim)
+- [moriyoshi-kasuga/kiln.nvim](https://github.com/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/stars/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/last-commit/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/commit-activity/y/moriyoshi-kasuga/kiln.nvim)
 
 ### gitui
 
