@@ -16,6 +16,7 @@
     - [Multi-provider](#multi-provider)
     - [Bilibili](#bilibili)
     - [NomadNet](#nomadnet)
+    - [Engawa](#engawa)
   - [SNS](#sns)
     - [Mastodon](#mastodon)
     - [Nostr](#nostr)
@@ -148,6 +149,7 @@
 - [albertofp/nvim-slack](https://github.com/albertofp/nvim-slack) ![](https://img.shields.io/github/stars/albertofp/nvim-slack) ![](https://img.shields.io/github/last-commit/albertofp/nvim-slack) ![](https://img.shields.io/github/commit-activity/y/albertofp/nvim-slack)
 - [Ramilito/slack.nvim](https://github.com/Ramilito/slack.nvim) ![](https://img.shields.io/github/stars/Ramilito/slack.nvim) ![](https://img.shields.io/github/last-commit/Ramilito/slack.nvim) ![](https://img.shields.io/github/commit-activity/y/Ramilito/slack.nvim)
 - [igor-semyonov/lull.nvim](https://github.com/igor-semyonov/lull.nvim) ![](https://img.shields.io/github/stars/igor-semyonov/lull.nvim) ![](https://img.shields.io/github/last-commit/igor-semyonov/lull.nvim) ![](https://img.shields.io/github/commit-activity/y/igor-semyonov/lull.nvim)
+- [ttak0422/slackbuf.nvim](https://github.com/ttak0422/slackbuf.nvim) ![](https://img.shields.io/github/stars/ttak0422/slackbuf.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/slackbuf.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/slackbuf.nvim)
 
 #### Google Chat
 
@@ -184,6 +186,10 @@
 #### NomadNet
 
 - [davef-repos/nvim-nomadnet](https://github.com/davef-repos/nvim-nomadnet) ![](https://img.shields.io/github/stars/davef-repos/nvim-nomadnet) ![](https://img.shields.io/github/last-commit/davef-repos/nvim-nomadnet) ![](https://img.shields.io/github/commit-activity/y/davef-repos/nvim-nomadnet)
+
+#### Engawa
+
+- [yukimemi/engawa.nvim](https://github.com/yukimemi/engawa.nvim) ![](https://img.shields.io/github/stars/yukimemi/engawa.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/engawa.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/engawa.nvim)
 
 ### SNS
 

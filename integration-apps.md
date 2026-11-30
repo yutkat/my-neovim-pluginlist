@@ -122,6 +122,7 @@
 #### Helix
 
 - [Nossigen/helix.nvim](https://github.com/Nossigen/helix.nvim) ![](https://img.shields.io/github/stars/Nossigen/helix.nvim) ![](https://img.shields.io/github/last-commit/Nossigen/helix.nvim) ![](https://img.shields.io/github/commit-activity/y/Nossigen/helix.nvim)
+- [PsychedelicPalimpsest/helix.nvim](https://github.com/PsychedelicPalimpsest/helix.nvim) ![](https://img.shields.io/github/stars/PsychedelicPalimpsest/helix.nvim) ![](https://img.shields.io/github/last-commit/PsychedelicPalimpsest/helix.nvim) ![](https://img.shields.io/github/commit-activity/y/PsychedelicPalimpsest/helix.nvim)
 
 #### Xcode
 
@@ -129,6 +130,7 @@
 - [kkharji/xbase](https://github.com/kkharji/xbase) ![](https://img.shields.io/github/stars/kkharji/xbase) ![](https://img.shields.io/github/last-commit/kkharji/xbase) ![](https://img.shields.io/github/commit-activity/y/kkharji/xbase)
 - [wojciech-kulik/xcodebuild.nvim](https://github.com/wojciech-kulik/xcodebuild.nvim) ![](https://img.shields.io/github/stars/wojciech-kulik/xcodebuild.nvim) ![](https://img.shields.io/github/last-commit/wojciech-kulik/xcodebuild.nvim) ![](https://img.shields.io/github/commit-activity/y/wojciech-kulik/xcodebuild.nvim)
 - [tornikegomareli/xcede.nvim](https://github.com/tornikegomareli/xcede.nvim) ![](https://img.shields.io/github/stars/tornikegomareli/xcede.nvim) ![](https://img.shields.io/github/last-commit/tornikegomareli/xcede.nvim) ![](https://img.shields.io/github/commit-activity/y/tornikegomareli/xcede.nvim)
+- [dev-shimada/xcopen.nvim](https://github.com/dev-shimada/xcopen.nvim) ![](https://img.shields.io/github/stars/dev-shimada/xcopen.nvim) ![](https://img.shields.io/github/last-commit/dev-shimada/xcopen.nvim) ![](https://img.shields.io/github/commit-activity/y/dev-shimada/xcopen.nvim)
 
 #### Multi IDE
 
@@ -351,6 +353,8 @@
 - [gonstoll/vim-rex-navigator.nvim](https://github.com/gonstoll/vim-rex-navigator.nvim) ![](https://img.shields.io/github/stars/gonstoll/vim-rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/gonstoll/vim-rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/gonstoll/vim-rex-navigator.nvim)
 - [Christian-SC26/rex-theme.nvim](https://github.com/Christian-SC26/rex-theme.nvim) ![](https://img.shields.io/github/stars/Christian-SC26/rex-theme.nvim) ![](https://img.shields.io/github/last-commit/Christian-SC26/rex-theme.nvim) ![](https://img.shields.io/github/commit-activity/y/Christian-SC26/rex-theme.nvim)
 - [kaar/rex-navigator.nvim](https://github.com/kaar/rex-navigator.nvim) ![](https://img.shields.io/github/stars/kaar/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/kaar/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/kaar/rex-navigator.nvim)
+- [gorjusborg/rex-navigator.nvim](https://github.com/gorjusborg/rex-navigator.nvim) ![](https://img.shields.io/github/stars/gorjusborg/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/gorjusborg/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/gorjusborg/rex-navigator.nvim)
+- [joaofnds/neorex.nvim](https://github.com/joaofnds/neorex.nvim) ![](https://img.shields.io/github/stars/joaofnds/neorex.nvim) ![](https://img.shields.io/github/last-commit/joaofnds/neorex.nvim) ![](https://img.shields.io/github/commit-activity/y/joaofnds/neorex.nvim)
 
 ### Infra
 

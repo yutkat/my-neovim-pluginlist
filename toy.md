@@ -29,6 +29,8 @@
 
 ## Toy
 
+- [GiantRavens/platen.nvim](https://github.com/GiantRavens/platen.nvim) ![](https://img.shields.io/github/stars/GiantRavens/platen.nvim) ![](https://img.shields.io/github/last-commit/GiantRavens/platen.nvim) ![](https://img.shields.io/github/commit-activity/y/GiantRavens/platen.nvim)
+
 ### Joke
 
 - [tamton-aquib/zone.nvim](https://github.com/tamton-aquib/zone.nvim) ![](https://img.shields.io/github/stars/tamton-aquib/zone.nvim) ![](https://img.shields.io/github/last-commit/tamton-aquib/zone.nvim) ![](https://img.shields.io/github/commit-activity/y/tamton-aquib/zone.nvim)

@@ -210,6 +210,7 @@
 - [isaccseter/simple-note.nvim](https://github.com/isaccseter/simple-note.nvim) ![](https://img.shields.io/github/stars/isaccseter/simple-note.nvim) ![](https://img.shields.io/github/last-commit/isaccseter/simple-note.nvim) ![](https://img.shields.io/github/commit-activity/y/isaccseter/simple-note.nvim)
 - [tolaniverse/inkpair.nvim](https://github.com/tolaniverse/inkpair.nvim) ![](https://img.shields.io/github/stars/tolaniverse/inkpair.nvim) ![](https://img.shields.io/github/last-commit/tolaniverse/inkpair.nvim) ![](https://img.shields.io/github/commit-activity/y/tolaniverse/inkpair.nvim)
 - [nocrowshere/nvim-note-manager](https://github.com/nocrowshere/nvim-note-manager) ![](https://img.shields.io/github/stars/nocrowshere/nvim-note-manager) ![](https://img.shields.io/github/last-commit/nocrowshere/nvim-note-manager) ![](https://img.shields.io/github/commit-activity/y/nocrowshere/nvim-note-manager)
+- [greylocklabs/jot.nvim](https://github.com/greylocklabs/jot.nvim) ![](https://img.shields.io/github/stars/greylocklabs/jot.nvim) ![](https://img.shields.io/github/last-commit/greylocklabs/jot.nvim) ![](https://img.shields.io/github/commit-activity/y/greylocklabs/jot.nvim)
 
 ### Journal
 
