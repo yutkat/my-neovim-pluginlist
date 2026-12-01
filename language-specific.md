@@ -323,6 +323,8 @@
 
 #### Oryn
 
+- [oryn-lang/oryn.nvim](https://github.com/oryn-lang/oryn.nvim) ![](https://img.shields.io/github/stars/oryn-lang/oryn.nvim) ![](https://img.shields.io/github/last-commit/oryn-lang/oryn.nvim) ![](https://img.shields.io/github/commit-activity/y/oryn-lang/oryn.nvim)
+
 #### SudoLang
 
 - [brunoti/sudolang.nvim](https://github.com/brunoti/sudolang.nvim) ![](https://img.shields.io/github/stars/brunoti/sudolang.nvim) ![](https://img.shields.io/github/last-commit/brunoti/sudolang.nvim) ![](https://img.shields.io/github/commit-activity/y/brunoti/sudolang.nvim)
