@@ -109,6 +109,7 @@
 - [ignore](#ignore)
 - [Hallucination](#hallucination)
 - [Configuration File (.cursor)](#configuration-file-cursor)
+- [AI Content Detection](#ai-content-detection)
 - [Integration](#integration)
   - [Linkup](#linkup)
   - [LLM CLI](#llm-cli)
@@ -1237,6 +1238,7 @@
 - [axiomata-labs/glut.nvim](https://github.com/axiomata-labs/glut.nvim) ![](https://img.shields.io/github/stars/axiomata-labs/glut.nvim) ![](https://img.shields.io/github/last-commit/axiomata-labs/glut.nvim) ![](https://img.shields.io/github/commit-activity/y/axiomata-labs/glut.nvim)
 - [gonstoll/sidekick-rex.nvim](https://github.com/gonstoll/sidekick-rex.nvim) ![](https://img.shields.io/github/stars/gonstoll/sidekick-rex.nvim) ![](https://img.shields.io/github/last-commit/gonstoll/sidekick-rex.nvim) ![](https://img.shields.io/github/commit-activity/y/gonstoll/sidekick-rex.nvim)
 - [pradhyu/super-harness.nvim](https://github.com/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-harness.nvim)
+- [PrashanthShetty/rex-ai.nvim](https://github.com/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/stars/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/last-commit/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/PrashanthShetty/rex-ai.nvim)
 
 ## ECA
 
@@ -1616,6 +1618,10 @@
 ## Configuration File (.cursor)
 
 - [banjo/contextfiles.nvim](https://github.com/banjo/contextfiles.nvim) ![](https://img.shields.io/github/stars/banjo/contextfiles.nvim) ![](https://img.shields.io/github/last-commit/banjo/contextfiles.nvim) ![](https://img.shields.io/github/commit-activity/y/banjo/contextfiles.nvim)
+
+## AI Content Detection
+
+- [assetfeed/assetfeed.nvim](https://github.com/assetfeed/assetfeed.nvim) ![](https://img.shields.io/github/stars/assetfeed/assetfeed.nvim) ![](https://img.shields.io/github/last-commit/assetfeed/assetfeed.nvim) ![](https://img.shields.io/github/commit-activity/y/assetfeed/assetfeed.nvim)
 
 ## Integration
 

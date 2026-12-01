@@ -28,6 +28,7 @@
 - [bradley101/nvim-remote-ssh](https://github.com/bradley101/nvim-remote-ssh) ![](https://img.shields.io/github/stars/bradley101/nvim-remote-ssh) ![](https://img.shields.io/github/last-commit/bradley101/nvim-remote-ssh) ![](https://img.shields.io/github/commit-activity/y/bradley101/nvim-remote-ssh)
 - [mistgc/sshdev.nvim](https://github.com/mistgc/sshdev.nvim) ![](https://img.shields.io/github/stars/mistgc/sshdev.nvim) ![](https://img.shields.io/github/last-commit/mistgc/sshdev.nvim) ![](https://img.shields.io/github/commit-activity/y/mistgc/sshdev.nvim)
 - [vladandrew/outpost.nvim](https://github.com/vladandrew/outpost.nvim) ![](https://img.shields.io/github/stars/vladandrew/outpost.nvim) ![](https://img.shields.io/github/last-commit/vladandrew/outpost.nvim) ![](https://img.shields.io/github/commit-activity/y/vladandrew/outpost.nvim)
+- [2ToTheNthPower/overthere.nvim](https://github.com/2ToTheNthPower/overthere.nvim) ![](https://img.shields.io/github/stars/2ToTheNthPower/overthere.nvim) ![](https://img.shields.io/github/last-commit/2ToTheNthPower/overthere.nvim) ![](https://img.shields.io/github/commit-activity/y/2ToTheNthPower/overthere.nvim)
 
 ### Devcontainer
 

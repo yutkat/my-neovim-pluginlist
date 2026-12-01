@@ -44,6 +44,7 @@
   - [Trilium](#trilium)
   - [Spaced repetition](#spaced-repetition)
   - [Tern](#tern)
+  - [Rizom Brain](#rizom-brain)
 
 <!-- tocstop -->
 
@@ -448,6 +449,7 @@
 - [johanwigmo/bulletmark.nvim](https://github.com/johanwigmo/bulletmark.nvim) ![](https://img.shields.io/github/stars/johanwigmo/bulletmark.nvim) ![](https://img.shields.io/github/last-commit/johanwigmo/bulletmark.nvim) ![](https://img.shields.io/github/commit-activity/y/johanwigmo/bulletmark.nvim)
 - [masisz/todo.nvim](https://github.com/masisz/todo.nvim) ![](https://img.shields.io/github/stars/masisz/todo.nvim) ![](https://img.shields.io/github/last-commit/masisz/todo.nvim) ![](https://img.shields.io/github/commit-activity/y/masisz/todo.nvim)
 - [dewyze/tada.nvim](https://github.com/dewyze/tada.nvim) ![](https://img.shields.io/github/stars/dewyze/tada.nvim) ![](https://img.shields.io/github/last-commit/dewyze/tada.nvim) ![](https://img.shields.io/github/commit-activity/y/dewyze/tada.nvim)
+- [hallazzang/todo.nvim](https://github.com/hallazzang/todo.nvim) ![](https://img.shields.io/github/stars/hallazzang/todo.nvim) ![](https://img.shields.io/github/last-commit/hallazzang/todo.nvim) ![](https://img.shields.io/github/commit-activity/y/hallazzang/todo.nvim)
 
 #### Todoist
 
@@ -732,6 +734,7 @@
 ### Clickup
 
 - [mbe-setpoint/clickup.nvim](https://github.com/mbe-setpoint/clickup.nvim) ![](https://img.shields.io/github/stars/mbe-setpoint/clickup.nvim) ![](https://img.shields.io/github/last-commit/mbe-setpoint/clickup.nvim) ![](https://img.shields.io/github/commit-activity/y/mbe-setpoint/clickup.nvim)
+- [silvaluccs/lanes.nvim](https://github.com/silvaluccs/lanes.nvim) ![](https://img.shields.io/github/stars/silvaluccs/lanes.nvim) ![](https://img.shields.io/github/last-commit/silvaluccs/lanes.nvim) ![](https://img.shields.io/github/commit-activity/y/silvaluccs/lanes.nvim)
 
 ### TIL(Today I Learned)
 
@@ -940,3 +943,7 @@
 ### Tern
 
 - [Luccet/luccet.nvim](https://github.com/Luccet/luccet.nvim) ![](https://img.shields.io/github/stars/Luccet/luccet.nvim) ![](https://img.shields.io/github/last-commit/Luccet/luccet.nvim) ![](https://img.shields.io/github/commit-activity/y/Luccet/luccet.nvim)
+
+### Rizom Brain
+
+- [rizom-ai/rizom-brain.nvim](https://github.com/rizom-ai/rizom-brain.nvim) ![](https://img.shields.io/github/stars/rizom-ai/rizom-brain.nvim) ![](https://img.shields.io/github/last-commit/rizom-ai/rizom-brain.nvim) ![](https://img.shields.io/github/commit-activity/y/rizom-ai/rizom-brain.nvim)

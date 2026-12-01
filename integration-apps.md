@@ -659,6 +659,7 @@
 - [s4ng/ime-status.nvim](https://github.com/s4ng/ime-status.nvim) ![](https://img.shields.io/github/stars/s4ng/ime-status.nvim) ![](https://img.shields.io/github/last-commit/s4ng/ime-status.nvim) ![](https://img.shields.io/github/commit-activity/y/s4ng/ime-status.nvim)
 - [R32/i-leave-ime.nvim](https://github.com/R32/i-leave-ime.nvim) ![](https://img.shields.io/github/stars/R32/i-leave-ime.nvim) ![](https://img.shields.io/github/last-commit/R32/i-leave-ime.nvim) ![](https://img.shields.io/github/commit-activity/y/R32/i-leave-ime.nvim)
 - [xom11/tongue.nvim](https://github.com/xom11/tongue.nvim) ![](https://img.shields.io/github/stars/xom11/tongue.nvim) ![](https://img.shields.io/github/last-commit/xom11/tongue.nvim) ![](https://img.shields.io/github/commit-activity/y/xom11/tongue.nvim)
+- [DDGRCF/im-select.nvim](https://github.com/DDGRCF/im-select.nvim) ![](https://img.shields.io/github/stars/DDGRCF/im-select.nvim) ![](https://img.shields.io/github/last-commit/DDGRCF/im-select.nvim) ![](https://img.shields.io/github/commit-activity/y/DDGRCF/im-select.nvim)
 
 #### Rime
 
