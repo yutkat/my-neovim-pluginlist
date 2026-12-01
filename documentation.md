@@ -189,7 +189,6 @@
 - [t0w2/markdown-headings.nvim](https://github.com/t0w2/markdown-headings.nvim) ![](https://img.shields.io/github/stars/t0w2/markdown-headings.nvim) ![](https://img.shields.io/github/last-commit/t0w2/markdown-headings.nvim) ![](https://img.shields.io/github/commit-activity/y/t0w2/markdown-headings.nvim)
 - [janecodelife/markdown-toc.nvim](https://github.com/janecodelife/markdown-toc.nvim) ![](https://img.shields.io/github/stars/janecodelife/markdown-toc.nvim) ![](https://img.shields.io/github/last-commit/janecodelife/markdown-toc.nvim) ![](https://img.shields.io/github/commit-activity/y/janecodelife/markdown-toc.nvim)
 - [chiwhalee/mtoc.nvim](https://github.com/chiwhalee/mtoc.nvim) ![](https://img.shields.io/github/stars/chiwhalee/mtoc.nvim) ![](https://img.shields.io/github/last-commit/chiwhalee/mtoc.nvim) ![](https://img.shields.io/github/commit-activity/y/chiwhalee/mtoc.nvim)
-- [jjackaman/md-outline.nvim](https://github.com/jjackaman/md-outline.nvim) ![](https://img.shields.io/github/stars/jjackaman/md-outline.nvim) ![](https://img.shields.io/github/last-commit/jjackaman/md-outline.nvim) ![](https://img.shields.io/github/commit-activity/y/jjackaman/md-outline.nvim)
 
 ##### Section
 
@@ -952,7 +951,6 @@
 - [max397574/typst-tools.nvim](https://github.com/max397574/typst-tools.nvim) ![](https://img.shields.io/github/stars/max397574/typst-tools.nvim) ![](https://img.shields.io/github/last-commit/max397574/typst-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/max397574/typst-tools.nvim)
 - [gitefdf/typst-outline.nvim](https://github.com/gitefdf/typst-outline.nvim) ![](https://img.shields.io/github/stars/gitefdf/typst-outline.nvim) ![](https://img.shields.io/github/last-commit/gitefdf/typst-outline.nvim) ![](https://img.shields.io/github/commit-activity/y/gitefdf/typst-outline.nvim)
 - [KineticJetIce245/typst-pyglue.nvim](https://github.com/KineticJetIce245/typst-pyglue.nvim) ![](https://img.shields.io/github/stars/KineticJetIce245/typst-pyglue.nvim) ![](https://img.shields.io/github/last-commit/KineticJetIce245/typst-pyglue.nvim) ![](https://img.shields.io/github/commit-activity/y/KineticJetIce245/typst-pyglue.nvim)
-- [nats9284/calepin-preview.nvim](https://github.com/nats9284/calepin-preview.nvim) ![](https://img.shields.io/github/stars/nats9284/calepin-preview.nvim) ![](https://img.shields.io/github/last-commit/nats9284/calepin-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/nats9284/calepin-preview.nvim)
 - [js0ny/typst-infect.nvim](https://github.com/js0ny/typst-infect.nvim) ![](https://img.shields.io/github/stars/js0ny/typst-infect.nvim) ![](https://img.shields.io/github/last-commit/js0ny/typst-infect.nvim) ![](https://img.shields.io/github/commit-activity/y/js0ny/typst-infect.nvim)
 - [leissa/nvim-typst](https://github.com/leissa/nvim-typst) ![](https://img.shields.io/github/stars/leissa/nvim-typst) ![](https://img.shields.io/github/last-commit/leissa/nvim-typst) ![](https://img.shields.io/github/commit-activity/y/leissa/nvim-typst)
 
