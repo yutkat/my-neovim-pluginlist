@@ -95,6 +95,7 @@
   - [Open Knowledge Format (OKF)](#open-knowledge-format-okf)
   - [Textlayout](#textlayout)
   - [Wikitext](#wikitext)
+  - [Structurizr](#structurizr)
 - [Code documentaion](#code-documentaion)
 - [Dadoot](#dadoot)
 - [Johnny Decimal](#johnny-decimal)
@@ -877,6 +878,7 @@
 #### conceal
 
 - [dirichy/latex_concealer.nvim](https://github.com/dirichy/latex_concealer.nvim) ![](https://img.shields.io/github/stars/dirichy/latex_concealer.nvim) ![](https://img.shields.io/github/last-commit/dirichy/latex_concealer.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/latex_concealer.nvim)
+- [drozd324/latex-comments.nvim](https://github.com/drozd324/latex-comments.nvim) ![](https://img.shields.io/github/stars/drozd324/latex-comments.nvim) ![](https://img.shields.io/github/last-commit/drozd324/latex-comments.nvim) ![](https://img.shields.io/github/commit-activity/y/drozd324/latex-comments.nvim)
 
 #### BiBTex
 
@@ -1001,6 +1003,10 @@
 ### Wikitext
 
 - [Ron-RONZZ-org/wikitext.nvim](https://github.com/Ron-RONZZ-org/wikitext.nvim) ![](https://img.shields.io/github/stars/Ron-RONZZ-org/wikitext.nvim) ![](https://img.shields.io/github/last-commit/Ron-RONZZ-org/wikitext.nvim) ![](https://img.shields.io/github/commit-activity/y/Ron-RONZZ-org/wikitext.nvim)
+
+### Structurizr
+
+- [ca-mantis-shrimp/c4.nvim](https://github.com/ca-mantis-shrimp/c4.nvim) ![](https://img.shields.io/github/stars/ca-mantis-shrimp/c4.nvim) ![](https://img.shields.io/github/last-commit/ca-mantis-shrimp/c4.nvim) ![](https://img.shields.io/github/commit-activity/y/ca-mantis-shrimp/c4.nvim)
 
 ## Code documentaion
 

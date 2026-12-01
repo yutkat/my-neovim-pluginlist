@@ -96,6 +96,7 @@
   - [BoxCompute](#boxcompute)
   - [brewpage.app](#brewpageapp)
   - [Datacircle](#datacircle)
+  - [Boot.dev](#bootdev)
 - [Web3](#web3)
 - [CI](#ci)
   - [Multi-provider](#multi-provider-1)
@@ -563,6 +564,10 @@
 - [waynehamadi/avante-datacircle.nvim](https://github.com/waynehamadi/avante-datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/avante-datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/avante-datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/avante-datacircle.nvim)
 - [waynehamadi/codecompanion-datacircle.nvim](https://github.com/waynehamadi/codecompanion-datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/codecompanion-datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/codecompanion-datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/codecompanion-datacircle.nvim)
 - [waynehamadi/copilotchat-datacircle.nvim](https://github.com/waynehamadi/copilotchat-datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/copilotchat-datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/copilotchat-datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/copilotchat-datacircle.nvim)
+
+### Boot.dev
+
+- [jon-vx/bootdev.nvim](https://github.com/jon-vx/bootdev.nvim) ![](https://img.shields.io/github/stars/jon-vx/bootdev.nvim) ![](https://img.shields.io/github/last-commit/jon-vx/bootdev.nvim) ![](https://img.shields.io/github/commit-activity/y/jon-vx/bootdev.nvim)
 
 ## Web3
 

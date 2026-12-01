@@ -106,6 +106,7 @@
 ## ignore
 ## Hallucination
 ## Configuration File (.cursor)
+## AI Content Detection
 ## Integration
 ### Linkup
 ### LLM CLI
@@ -576,6 +577,7 @@
 ### Open Knowledge Format (OKF)
 ### Textlayout
 ### Wikitext
+### Structurizr
 ## Code documentaion
 ## Dadoot
 ## Johnny Decimal
@@ -1737,6 +1739,7 @@
 ### Trilium
 ### Spaced repetition
 ### Tern
+### Rizom Brain
 
 # office-tools.md
 ## Mail
@@ -2505,6 +2508,7 @@
 ### BoxCompute
 ### brewpage.app
 ### Datacircle
+### Boot.dev
 ## Web3
 ## CI
 ### Multi-provider

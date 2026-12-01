@@ -50,6 +50,7 @@
 - [pedrusck/rosetta.nvim](https://github.com/pedrusck/rosetta.nvim) ![](https://img.shields.io/github/stars/pedrusck/rosetta.nvim) ![](https://img.shields.io/github/last-commit/pedrusck/rosetta.nvim) ![](https://img.shields.io/github/commit-activity/y/pedrusck/rosetta.nvim)
 - [moriyoshi-kasuga/google-translate.nvim](https://github.com/moriyoshi-kasuga/google-translate.nvim) ![](https://img.shields.io/github/stars/moriyoshi-kasuga/google-translate.nvim) ![](https://img.shields.io/github/last-commit/moriyoshi-kasuga/google-translate.nvim) ![](https://img.shields.io/github/commit-activity/y/moriyoshi-kasuga/google-translate.nvim)
 - [c0ptr/magpie.nvim](https://github.com/c0ptr/magpie.nvim) ![](https://img.shields.io/github/stars/c0ptr/magpie.nvim) ![](https://img.shields.io/github/last-commit/c0ptr/magpie.nvim) ![](https://img.shields.io/github/commit-activity/y/c0ptr/magpie.nvim)
+- [a1401358759/lingua.nvim](https://github.com/a1401358759/lingua.nvim) ![](https://img.shields.io/github/stars/a1401358759/lingua.nvim) ![](https://img.shields.io/github/last-commit/a1401358759/lingua.nvim) ![](https://img.shields.io/github/commit-activity/y/a1401358759/lingua.nvim)
 
 ## i18n
 
