@@ -635,6 +635,7 @@
 - [Shunseii/dalil.nvim](https://github.com/Shunseii/dalil.nvim) ![](https://img.shields.io/github/stars/Shunseii/dalil.nvim) ![](https://img.shields.io/github/last-commit/Shunseii/dalil.nvim) ![](https://img.shields.io/github/commit-activity/y/Shunseii/dalil.nvim)
 - [behoof4mind/office.nvim](https://github.com/behoof4mind/office.nvim) ![](https://img.shields.io/github/stars/behoof4mind/office.nvim) ![](https://img.shields.io/github/last-commit/behoof4mind/office.nvim) ![](https://img.shields.io/github/commit-activity/y/behoof4mind/office.nvim)
 - [jtheol/expl.nvim](https://github.com/jtheol/expl.nvim) ![](https://img.shields.io/github/stars/jtheol/expl.nvim) ![](https://img.shields.io/github/last-commit/jtheol/expl.nvim) ![](https://img.shields.io/github/commit-activity/y/jtheol/expl.nvim)
+- [CDimonaco/slopsplain.nvim](https://github.com/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/stars/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/last-commit/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/commit-activity/y/CDimonaco/slopsplain.nvim)
 
 ### Amazon Q
 

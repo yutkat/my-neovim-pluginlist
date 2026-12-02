@@ -129,6 +129,7 @@
 - [AndreiNekrasOn/exam.nvim](https://github.com/AndreiNekrasOn/exam.nvim) ![](https://img.shields.io/github/stars/AndreiNekrasOn/exam.nvim) ![](https://img.shields.io/github/last-commit/AndreiNekrasOn/exam.nvim) ![](https://img.shields.io/github/commit-activity/y/AndreiNekrasOn/exam.nvim)
 - [andradev-io/nvim-skill-arcade](https://github.com/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/stars/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/last-commit/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/commit-activity/y/andradev-io/nvim-skill-arcade)
 - [turbogoomba/vimtrain.nvim](https://github.com/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/stars/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/last-commit/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/commit-activity/y/turbogoomba/vimtrain.nvim)
+- [mmarinovic/wov.nvim](https://github.com/mmarinovic/wov.nvim) ![](https://img.shields.io/github/stars/mmarinovic/wov.nvim) ![](https://img.shields.io/github/last-commit/mmarinovic/wov.nvim) ![](https://img.shields.io/github/commit-activity/y/mmarinovic/wov.nvim)
 
 ### Turing path
 
