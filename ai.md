@@ -244,7 +244,7 @@
 
 #### Whisper
 
-- [kyzabuilds/vocal.nvim](https://github.com/kyzabuilds/vocal.nvim) ![](https://img.shields.io/github/stars/kyzabuilds/vocal.nvim) ![](https://img.shields.io/github/last-commit/kyzabuilds/vocal.nvim) ![](https://img.shields.io/github/commit-activity/y/kyzabuilds/vocal.nvim)
+- [kyza-builds/vocal.nvim](https://github.com/kyza-builds/vocal.nvim) ![](https://img.shields.io/github/stars/kyza-builds/vocal.nvim) ![](https://img.shields.io/github/last-commit/kyza-builds/vocal.nvim) ![](https://img.shields.io/github/commit-activity/y/kyza-builds/vocal.nvim)
 - [Avi-D-coder/whisper.nvim](https://github.com/Avi-D-coder/whisper.nvim) ![](https://img.shields.io/github/stars/Avi-D-coder/whisper.nvim) ![](https://img.shields.io/github/last-commit/Avi-D-coder/whisper.nvim) ![](https://img.shields.io/github/commit-activity/y/Avi-D-coder/whisper.nvim)
 - [IronBlood/whisper.nvim](https://github.com/IronBlood/whisper.nvim) ![](https://img.shields.io/github/stars/IronBlood/whisper.nvim) ![](https://img.shields.io/github/last-commit/IronBlood/whisper.nvim) ![](https://img.shields.io/github/commit-activity/y/IronBlood/whisper.nvim)
 - [brianchli/whisper.nvim](https://github.com/brianchli/whisper.nvim) ![](https://img.shields.io/github/stars/brianchli/whisper.nvim) ![](https://img.shields.io/github/last-commit/brianchli/whisper.nvim) ![](https://img.shields.io/github/commit-activity/y/brianchli/whisper.nvim)
