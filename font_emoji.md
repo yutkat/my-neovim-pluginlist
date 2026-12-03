@@ -44,6 +44,7 @@
 - [seokgukim/aztex.nvim](https://github.com/seokgukim/aztex.nvim) ![](https://img.shields.io/github/stars/seokgukim/aztex.nvim) ![](https://img.shields.io/github/last-commit/seokgukim/aztex.nvim) ![](https://img.shields.io/github/commit-activity/y/seokgukim/aztex.nvim)
 - [muellan/nvim-telescope-unicode](https://github.com/muellan/nvim-telescope-unicode) ![](https://img.shields.io/github/stars/muellan/nvim-telescope-unicode) ![](https://img.shields.io/github/last-commit/muellan/nvim-telescope-unicode) ![](https://img.shields.io/github/commit-activity/y/muellan/nvim-telescope-unicode)
 - [dirichy/flash-any-latex.nvim](https://github.com/dirichy/flash-any-latex.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-latex.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-latex.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-latex.nvim)
+- [ivfiev/unicode-picker.nvim](https://github.com/ivfiev/unicode-picker.nvim) ![](https://img.shields.io/github/stars/ivfiev/unicode-picker.nvim) ![](https://img.shields.io/github/last-commit/ivfiev/unicode-picker.nvim) ![](https://img.shields.io/github/commit-activity/y/ivfiev/unicode-picker.nvim)
 
 ## non-monospace
 

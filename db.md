@@ -22,6 +22,7 @@
   - [XSQL](#xsql)
   - [CUBRID](#cubrid)
   - [SpiceDB](#spicedb)
+  - [Sybase](#sybase)
 
 <!-- tocstop -->
 
@@ -209,3 +210,7 @@
 ### SpiceDB
 
 - [tellnes/spicedb-yaml.nvim](https://github.com/tellnes/spicedb-yaml.nvim) ![](https://img.shields.io/github/stars/tellnes/spicedb-yaml.nvim) ![](https://img.shields.io/github/last-commit/tellnes/spicedb-yaml.nvim) ![](https://img.shields.io/github/commit-activity/y/tellnes/spicedb-yaml.nvim)
+
+### Sybase
+
+- [aogallo/nvim-sybase](https://github.com/aogallo/nvim-sybase) ![](https://img.shields.io/github/stars/aogallo/nvim-sybase) ![](https://img.shields.io/github/last-commit/aogallo/nvim-sybase) ![](https://img.shields.io/github/commit-activity/y/aogallo/nvim-sybase)

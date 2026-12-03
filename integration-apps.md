@@ -131,6 +131,7 @@
 - [wojciech-kulik/xcodebuild.nvim](https://github.com/wojciech-kulik/xcodebuild.nvim) ![](https://img.shields.io/github/stars/wojciech-kulik/xcodebuild.nvim) ![](https://img.shields.io/github/last-commit/wojciech-kulik/xcodebuild.nvim) ![](https://img.shields.io/github/commit-activity/y/wojciech-kulik/xcodebuild.nvim)
 - [tornikegomareli/xcede.nvim](https://github.com/tornikegomareli/xcede.nvim) ![](https://img.shields.io/github/stars/tornikegomareli/xcede.nvim) ![](https://img.shields.io/github/last-commit/tornikegomareli/xcede.nvim) ![](https://img.shields.io/github/commit-activity/y/tornikegomareli/xcede.nvim)
 - [dev-shimada/xcopen.nvim](https://github.com/dev-shimada/xcopen.nvim) ![](https://img.shields.io/github/stars/dev-shimada/xcopen.nvim) ![](https://img.shields.io/github/last-commit/dev-shimada/xcopen.nvim) ![](https://img.shields.io/github/commit-activity/y/dev-shimada/xcopen.nvim)
+- [mrumpelnik/xcode-mcp.nvim](https://github.com/mrumpelnik/xcode-mcp.nvim) ![](https://img.shields.io/github/stars/mrumpelnik/xcode-mcp.nvim) ![](https://img.shields.io/github/last-commit/mrumpelnik/xcode-mcp.nvim) ![](https://img.shields.io/github/commit-activity/y/mrumpelnik/xcode-mcp.nvim)
 
 #### Multi IDE
 
@@ -394,6 +395,7 @@
 - [42lizard/ddev.nvim](https://github.com/42lizard/ddev.nvim) ![](https://img.shields.io/github/stars/42lizard/ddev.nvim) ![](https://img.shields.io/github/last-commit/42lizard/ddev.nvim) ![](https://img.shields.io/github/commit-activity/y/42lizard/ddev.nvim)
 - [diegoortizmatajira/docker-sidebar.nvim](https://github.com/diegoortizmatajira/docker-sidebar.nvim) ![](https://img.shields.io/github/stars/diegoortizmatajira/docker-sidebar.nvim) ![](https://img.shields.io/github/last-commit/diegoortizmatajira/docker-sidebar.nvim) ![](https://img.shields.io/github/commit-activity/y/diegoortizmatajira/docker-sidebar.nvim)
 - [kezhenxu94/docker.nvim](https://github.com/kezhenxu94/docker.nvim) ![](https://img.shields.io/github/stars/kezhenxu94/docker.nvim) ![](https://img.shields.io/github/last-commit/kezhenxu94/docker.nvim) ![](https://img.shields.io/github/commit-activity/y/kezhenxu94/docker.nvim)
+- [yonchando/docker.nvim](https://github.com/yonchando/docker.nvim) ![](https://img.shields.io/github/stars/yonchando/docker.nvim) ![](https://img.shields.io/github/last-commit/yonchando/docker.nvim) ![](https://img.shields.io/github/commit-activity/y/yonchando/docker.nvim)
 
 #### Kubernetes
 
