@@ -313,7 +313,7 @@
 
 ### git fetch
 
-- [JojoMakesGames/git-remote-url.nvim](https://github.com/JojoMakesGames/git-remote-url.nvim) ![](https://img.shields.io/github/stars/JojoMakesGames/git-remote-url.nvim) ![](https://img.shields.io/github/last-commit/JojoMakesGames/git-remote-url.nvim) ![](https://img.shields.io/github/commit-activity/y/JojoMakesGames/git-remote-url.nvim)
+- [KittenMittenGames/git-remote-url.nvim](https://github.com/KittenMittenGames/git-remote-url.nvim) ![](https://img.shields.io/github/stars/KittenMittenGames/git-remote-url.nvim) ![](https://img.shields.io/github/last-commit/KittenMittenGames/git-remote-url.nvim) ![](https://img.shields.io/github/commit-activity/y/KittenMittenGames/git-remote-url.nvim)
 
 ### git push
 
@@ -537,7 +537,7 @@
 - [Christian1984/claude-diff-explainer.nvim](https://github.com/Christian1984/claude-diff-explainer.nvim) ![](https://img.shields.io/github/stars/Christian1984/claude-diff-explainer.nvim) ![](https://img.shields.io/github/last-commit/Christian1984/claude-diff-explainer.nvim) ![](https://img.shields.io/github/commit-activity/y/Christian1984/claude-diff-explainer.nvim)
 - [edjubert/review.nvim](https://github.com/edjubert/review.nvim) ![](https://img.shields.io/github/stars/edjubert/review.nvim) ![](https://img.shields.io/github/last-commit/edjubert/review.nvim) ![](https://img.shields.io/github/commit-activity/y/edjubert/review.nvim)
 - [ZachVec/aviary.nvim](https://github.com/ZachVec/aviary.nvim) ![](https://img.shields.io/github/stars/ZachVec/aviary.nvim) ![](https://img.shields.io/github/last-commit/ZachVec/aviary.nvim) ![](https://img.shields.io/github/commit-activity/y/ZachVec/aviary.nvim)
-- [ruicsh/reviewer.nvim](https://github.com/ruicsh/reviewer.nvim) ![](https://img.shields.io/github/stars/ruicsh/reviewer.nvim) ![](https://img.shields.io/github/last-commit/ruicsh/reviewer.nvim) ![](https://img.shields.io/github/commit-activity/y/ruicsh/reviewer.nvim)
+- [ruicsh/revoir.nvim](https://github.com/ruicsh/revoir.nvim) ![](https://img.shields.io/github/stars/ruicsh/revoir.nvim) ![](https://img.shields.io/github/last-commit/ruicsh/revoir.nvim) ![](https://img.shields.io/github/commit-activity/y/ruicsh/revoir.nvim)
 - [Olyxz16/review.nvim](https://github.com/Olyxz16/review.nvim) ![](https://img.shields.io/github/stars/Olyxz16/review.nvim) ![](https://img.shields.io/github/last-commit/Olyxz16/review.nvim) ![](https://img.shields.io/github/commit-activity/y/Olyxz16/review.nvim)
 - [csaez/review-notes.nvim](https://github.com/csaez/review-notes.nvim) ![](https://img.shields.io/github/stars/csaez/review-notes.nvim) ![](https://img.shields.io/github/last-commit/csaez/review-notes.nvim) ![](https://img.shields.io/github/commit-activity/y/csaez/review-notes.nvim)
 - [andycmaj/annodiff.nvim](https://github.com/andycmaj/annodiff.nvim) ![](https://img.shields.io/github/stars/andycmaj/annodiff.nvim) ![](https://img.shields.io/github/last-commit/andycmaj/annodiff.nvim) ![](https://img.shields.io/github/commit-activity/y/andycmaj/annodiff.nvim)
