@@ -125,7 +125,7 @@
 #### elf
 
 - [JonTheBurger/nvim-elf-file](https://github.com/JonTheBurger/nvim-elf-file) ![](https://img.shields.io/github/stars/JonTheBurger/nvim-elf-file) ![](https://img.shields.io/github/last-commit/JonTheBurger/nvim-elf-file) ![](https://img.shields.io/github/commit-activity/y/JonTheBurger/nvim-elf-file)
-- [a-mango/bin.nvim](https://github.com/a-mango/bin.nvim) ![](https://img.shields.io/github/stars/a-mango/bin.nvim) ![](https://img.shields.io/github/last-commit/a-mango/bin.nvim) ![](https://img.shields.io/github/commit-activity/y/a-mango/bin.nvim)
+- [aubrax/bin.nvim](https://github.com/aubrax/bin.nvim) ![](https://img.shields.io/github/stars/aubrax/bin.nvim) ![](https://img.shields.io/github/last-commit/aubrax/bin.nvim) ![](https://img.shields.io/github/commit-activity/y/aubrax/bin.nvim)
 
 #### MSVC
 
