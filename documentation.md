@@ -284,6 +284,7 @@
 - [surfmikko/nvim-doc-preview](https://github.com/surfmikko/nvim-doc-preview) ![](https://img.shields.io/github/stars/surfmikko/nvim-doc-preview) ![](https://img.shields.io/github/last-commit/surfmikko/nvim-doc-preview) ![](https://img.shields.io/github/commit-activity/y/surfmikko/nvim-doc-preview)
 - [ivannpy/MarkEdit.nvim](https://github.com/ivannpy/MarkEdit.nvim) ![](https://img.shields.io/github/stars/ivannpy/MarkEdit.nvim) ![](https://img.shields.io/github/last-commit/ivannpy/MarkEdit.nvim) ![](https://img.shields.io/github/commit-activity/y/ivannpy/MarkEdit.nvim)
 - [ga2631/markflow.nvim](https://github.com/ga2631/markflow.nvim) ![](https://img.shields.io/github/stars/ga2631/markflow.nvim) ![](https://img.shields.io/github/last-commit/ga2631/markflow.nvim) ![](https://img.shields.io/github/commit-activity/y/ga2631/markflow.nvim)
+- [tea-baron/markings.nvim](https://github.com/tea-baron/markings.nvim) ![](https://img.shields.io/github/stars/tea-baron/markings.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/markings.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/markings.nvim)
 
 ##### Python
 

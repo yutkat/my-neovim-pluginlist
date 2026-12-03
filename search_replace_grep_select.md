@@ -204,6 +204,7 @@
 - [rashedInt32/switcheroo.nvim](https://github.com/rashedInt32/switcheroo.nvim) ![](https://img.shields.io/github/stars/rashedInt32/switcheroo.nvim) ![](https://img.shields.io/github/last-commit/rashedInt32/switcheroo.nvim) ![](https://img.shields.io/github/commit-activity/y/rashedInt32/switcheroo.nvim)
 - [harila/search-replace.nvim](https://github.com/harila/search-replace.nvim) ![](https://img.shields.io/github/stars/harila/search-replace.nvim) ![](https://img.shields.io/github/last-commit/harila/search-replace.nvim) ![](https://img.shields.io/github/commit-activity/y/harila/search-replace.nvim)
 - [heggrik/search-replace.nvim](https://github.com/heggrik/search-replace.nvim) ![](https://img.shields.io/github/stars/heggrik/search-replace.nvim) ![](https://img.shields.io/github/last-commit/heggrik/search-replace.nvim) ![](https://img.shields.io/github/commit-activity/y/heggrik/search-replace.nvim)
+- [tea-baron/replacement.nvim](https://github.com/tea-baron/replacement.nvim) ![](https://img.shields.io/github/stars/tea-baron/replacement.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/replacement.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/replacement.nvim)
 
 ### Rename
 

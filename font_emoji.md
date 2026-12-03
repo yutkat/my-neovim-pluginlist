@@ -43,6 +43,7 @@
 - [cskeeters/unicode.nvim](https://github.com/cskeeters/unicode.nvim) ![](https://img.shields.io/github/stars/cskeeters/unicode.nvim) ![](https://img.shields.io/github/last-commit/cskeeters/unicode.nvim) ![](https://img.shields.io/github/commit-activity/y/cskeeters/unicode.nvim)
 - [seokgukim/aztex.nvim](https://github.com/seokgukim/aztex.nvim) ![](https://img.shields.io/github/stars/seokgukim/aztex.nvim) ![](https://img.shields.io/github/last-commit/seokgukim/aztex.nvim) ![](https://img.shields.io/github/commit-activity/y/seokgukim/aztex.nvim)
 - [muellan/nvim-telescope-unicode](https://github.com/muellan/nvim-telescope-unicode) ![](https://img.shields.io/github/stars/muellan/nvim-telescope-unicode) ![](https://img.shields.io/github/last-commit/muellan/nvim-telescope-unicode) ![](https://img.shields.io/github/commit-activity/y/muellan/nvim-telescope-unicode)
+- [dirichy/flash-any-latex.nvim](https://github.com/dirichy/flash-any-latex.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-latex.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-latex.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-latex.nvim)
 
 ## non-monospace
 

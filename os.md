@@ -42,6 +42,7 @@
     - [adb](#adb)
     - [AOSP](#aosp)
   - [OpenHarmony](#openharmony)
+  - [MVS](#mvs)
 
 <!-- tocstop -->
 
@@ -242,3 +243,7 @@
 ### OpenHarmony
 
 - [samienne/loomworks-module-ohos.nvim](https://github.com/samienne/loomworks-module-ohos.nvim) ![](https://img.shields.io/github/stars/samienne/loomworks-module-ohos.nvim) ![](https://img.shields.io/github/last-commit/samienne/loomworks-module-ohos.nvim) ![](https://img.shields.io/github/commit-activity/y/samienne/loomworks-module-ohos.nvim)
+
+### MVS
+
+- [drunyd/nvim-mvs3270](https://github.com/drunyd/nvim-mvs3270) ![](https://img.shields.io/github/stars/drunyd/nvim-mvs3270) ![](https://img.shields.io/github/last-commit/drunyd/nvim-mvs3270) ![](https://img.shields.io/github/commit-activity/y/drunyd/nvim-mvs3270)

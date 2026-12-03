@@ -394,6 +394,7 @@
 - [skarchr/dagit.nvim](https://github.com/skarchr/dagit.nvim) ![](https://img.shields.io/github/stars/skarchr/dagit.nvim) ![](https://img.shields.io/github/last-commit/skarchr/dagit.nvim) ![](https://img.shields.io/github/commit-activity/y/skarchr/dagit.nvim)
 - [samienne/gitloom.nvim](https://github.com/samienne/gitloom.nvim) ![](https://img.shields.io/github/stars/samienne/gitloom.nvim) ![](https://img.shields.io/github/last-commit/samienne/gitloom.nvim) ![](https://img.shields.io/github/commit-activity/y/samienne/gitloom.nvim)
 - [j4flmao/trellis.nvim](https://github.com/j4flmao/trellis.nvim) ![](https://img.shields.io/github/stars/j4flmao/trellis.nvim) ![](https://img.shields.io/github/last-commit/j4flmao/trellis.nvim) ![](https://img.shields.io/github/commit-activity/y/j4flmao/trellis.nvim)
+- [hl037/gitexp.nvim](https://github.com/hl037/gitexp.nvim) ![](https://img.shields.io/github/stars/hl037/gitexp.nvim) ![](https://img.shields.io/github/last-commit/hl037/gitexp.nvim) ![](https://img.shields.io/github/commit-activity/y/hl037/gitexp.nvim)
 
 #### preview contents
 
@@ -493,6 +494,8 @@
 - [olomix/twintree.nvim](https://github.com/olomix/twintree.nvim) ![](https://img.shields.io/github/stars/olomix/twintree.nvim) ![](https://img.shields.io/github/last-commit/olomix/twintree.nvim) ![](https://img.shields.io/github/commit-activity/y/olomix/twintree.nvim)
 - [mantasgh/git-diff.nvim](https://github.com/mantasgh/git-diff.nvim) ![](https://img.shields.io/github/stars/mantasgh/git-diff.nvim) ![](https://img.shields.io/github/last-commit/mantasgh/git-diff.nvim) ![](https://img.shields.io/github/commit-activity/y/mantasgh/git-diff.nvim)
 - [PedroPM-775/lumen.nvim](https://github.com/PedroPM-775/lumen.nvim) ![](https://img.shields.io/github/stars/PedroPM-775/lumen.nvim) ![](https://img.shields.io/github/last-commit/PedroPM-775/lumen.nvim) ![](https://img.shields.io/github/commit-activity/y/PedroPM-775/lumen.nvim)
+- [MasterTemple/hindsight.nvim](https://github.com/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/stars/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/hindsight.nvim)
+- [tea-baron/differentiator.nvim](https://github.com/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/stars/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/differentiator.nvim)
 
 #### image diff
 
@@ -919,6 +922,7 @@
 - [antti-bot/slop.nvim](https://github.com/antti-bot/slop.nvim) ![](https://img.shields.io/github/stars/antti-bot/slop.nvim) ![](https://img.shields.io/github/last-commit/antti-bot/slop.nvim) ![](https://img.shields.io/github/commit-activity/y/antti-bot/slop.nvim)
 - [guglielmobartelloni/ghpr.nvim](https://github.com/guglielmobartelloni/ghpr.nvim) ![](https://img.shields.io/github/stars/guglielmobartelloni/ghpr.nvim) ![](https://img.shields.io/github/last-commit/guglielmobartelloni/ghpr.nvim) ![](https://img.shields.io/github/commit-activity/y/guglielmobartelloni/ghpr.nvim)
 - [cyalen/overwatch.nvim](https://github.com/cyalen/overwatch.nvim) ![](https://img.shields.io/github/stars/cyalen/overwatch.nvim) ![](https://img.shields.io/github/last-commit/cyalen/overwatch.nvim) ![](https://img.shields.io/github/commit-activity/y/cyalen/overwatch.nvim)
+- [maxdlr/prs.nvim](https://github.com/maxdlr/prs.nvim) ![](https://img.shields.io/github/stars/maxdlr/prs.nvim) ![](https://img.shields.io/github/last-commit/maxdlr/prs.nvim) ![](https://img.shields.io/github/commit-activity/y/maxdlr/prs.nvim)
 
 #### Pull Request Comment
 

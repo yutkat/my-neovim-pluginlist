@@ -62,6 +62,7 @@
 - [dizzi1222/dbtui.nvim](https://github.com/dizzi1222/dbtui.nvim) ![](https://img.shields.io/github/stars/dizzi1222/dbtui.nvim) ![](https://img.shields.io/github/last-commit/dizzi1222/dbtui.nvim) ![](https://img.shields.io/github/commit-activity/y/dizzi1222/dbtui.nvim)
 - [lindezhong/dbdash.nvim](https://github.com/lindezhong/dbdash.nvim) ![](https://img.shields.io/github/stars/lindezhong/dbdash.nvim) ![](https://img.shields.io/github/last-commit/lindezhong/dbdash.nvim) ![](https://img.shields.io/github/commit-activity/y/lindezhong/dbdash.nvim)
 - [LucasAVasco/dbms-ui.nvim](https://github.com/LucasAVasco/dbms-ui.nvim) ![](https://img.shields.io/github/stars/LucasAVasco/dbms-ui.nvim) ![](https://img.shields.io/github/last-commit/LucasAVasco/dbms-ui.nvim) ![](https://img.shields.io/github/commit-activity/y/LucasAVasco/dbms-ui.nvim)
+- [vchernetskyi993/dadbod-ui-pickers.nvim](https://github.com/vchernetskyi993/dadbod-ui-pickers.nvim) ![](https://img.shields.io/github/stars/vchernetskyi993/dadbod-ui-pickers.nvim) ![](https://img.shields.io/github/last-commit/vchernetskyi993/dadbod-ui-pickers.nvim) ![](https://img.shields.io/github/commit-activity/y/vchernetskyi993/dadbod-ui-pickers.nvim)
 
 ### BigQuery
 
@@ -117,6 +118,7 @@
 - [widdsun/dbcli.nvim](https://github.com/widdsun/dbcli.nvim) ![](https://img.shields.io/github/stars/widdsun/dbcli.nvim) ![](https://img.shields.io/github/last-commit/widdsun/dbcli.nvim) ![](https://img.shields.io/github/commit-activity/y/widdsun/dbcli.nvim)
 - [2giosangmitom/sqmeow.nvim](https://github.com/2giosangmitom/sqmeow.nvim) ![](https://img.shields.io/github/stars/2giosangmitom/sqmeow.nvim) ![](https://img.shields.io/github/last-commit/2giosangmitom/sqmeow.nvim) ![](https://img.shields.io/github/commit-activity/y/2giosangmitom/sqmeow.nvim)
 - [areiass36/neogrip.nvim](https://github.com/areiass36/neogrip.nvim) ![](https://img.shields.io/github/stars/areiass36/neogrip.nvim) ![](https://img.shields.io/github/last-commit/areiass36/neogrip.nvim) ![](https://img.shields.io/github/commit-activity/y/areiass36/neogrip.nvim)
+- [tea-baron/databased.nvim](https://github.com/tea-baron/databased.nvim) ![](https://img.shields.io/github/stars/tea-baron/databased.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/databased.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/databased.nvim)
 
 ### PostgreSQL
 

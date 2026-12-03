@@ -120,6 +120,7 @@
 - [Stromdahl/oil-download.nvim](https://github.com/Stromdahl/oil-download.nvim) ![](https://img.shields.io/github/stars/Stromdahl/oil-download.nvim) ![](https://img.shields.io/github/last-commit/Stromdahl/oil-download.nvim) ![](https://img.shields.io/github/commit-activity/y/Stromdahl/oil-download.nvim)
 - [allen-liaoo/coil.nvim](https://github.com/allen-liaoo/coil.nvim) ![](https://img.shields.io/github/stars/allen-liaoo/coil.nvim) ![](https://img.shields.io/github/last-commit/allen-liaoo/coil.nvim) ![](https://img.shields.io/github/commit-activity/y/allen-liaoo/coil.nvim)
 - [987poiuytrewq/direct.nvim](https://github.com/987poiuytrewq/direct.nvim) ![](https://img.shields.io/github/stars/987poiuytrewq/direct.nvim) ![](https://img.shields.io/github/last-commit/987poiuytrewq/direct.nvim) ![](https://img.shields.io/github/commit-activity/y/987poiuytrewq/direct.nvim)
+- [yoyocharlie/snacks-size.nvim](https://github.com/yoyocharlie/snacks-size.nvim) ![](https://img.shields.io/github/stars/yoyocharlie/snacks-size.nvim) ![](https://img.shields.io/github/last-commit/yoyocharlie/snacks-size.nvim) ![](https://img.shields.io/github/commit-activity/y/yoyocharlie/snacks-size.nvim)
 
 ### gx
 
