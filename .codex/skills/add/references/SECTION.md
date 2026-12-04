@@ -74,6 +74,7 @@
 ### Hermes
 ### Orca
 ### Herdr
+### omp
 ## Agent Skills
 ## Chat
 ## AI Terminal
@@ -1776,6 +1777,7 @@
 #### Noti
 #### xrandr
 #### polkit
+#### openSUSE
 ### Windows
 #### Explorer
 #### Registry

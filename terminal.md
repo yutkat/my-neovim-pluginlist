@@ -132,6 +132,7 @@
 - [X3ru4/terminil.nvim](https://github.com/X3ru4/terminil.nvim) ![](https://img.shields.io/github/stars/X3ru4/terminil.nvim) ![](https://img.shields.io/github/last-commit/X3ru4/terminil.nvim) ![](https://img.shields.io/github/commit-activity/y/X3ru4/terminil.nvim)
 - [huayue5201/tab-terminal.nvim](https://github.com/huayue5201/tab-terminal.nvim) ![](https://img.shields.io/github/stars/huayue5201/tab-terminal.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/tab-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/tab-terminal.nvim)
 - [snesjhon/mux.nvim](https://github.com/snesjhon/mux.nvim) ![](https://img.shields.io/github/stars/snesjhon/mux.nvim) ![](https://img.shields.io/github/last-commit/snesjhon/mux.nvim) ![](https://img.shields.io/github/commit-activity/y/snesjhon/mux.nvim)
+- [pyeprog/termode.nvim](https://github.com/pyeprog/termode.nvim) ![](https://img.shields.io/github/stars/pyeprog/termode.nvim) ![](https://img.shields.io/github/last-commit/pyeprog/termode.nvim) ![](https://img.shields.io/github/commit-activity/y/pyeprog/termode.nvim)
 
 ### Open
 
