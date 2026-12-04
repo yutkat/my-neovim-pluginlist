@@ -453,6 +453,7 @@
 ### XSQL
 ### CUBRID
 ### SpiceDB
+### Sybase
 
 # debugger_repl.md
 ## Debug

@@ -285,6 +285,7 @@
 - [ivannpy/MarkEdit.nvim](https://github.com/ivannpy/MarkEdit.nvim) ![](https://img.shields.io/github/stars/ivannpy/MarkEdit.nvim) ![](https://img.shields.io/github/last-commit/ivannpy/MarkEdit.nvim) ![](https://img.shields.io/github/commit-activity/y/ivannpy/MarkEdit.nvim)
 - [ga2631/markflow.nvim](https://github.com/ga2631/markflow.nvim) ![](https://img.shields.io/github/stars/ga2631/markflow.nvim) ![](https://img.shields.io/github/last-commit/ga2631/markflow.nvim) ![](https://img.shields.io/github/commit-activity/y/ga2631/markflow.nvim)
 - [tea-baron/markings.nvim](https://github.com/tea-baron/markings.nvim) ![](https://img.shields.io/github/stars/tea-baron/markings.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/markings.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/markings.nvim)
+- [sigurdurf/md-render.nvim](https://github.com/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/stars/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/last-commit/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/commit-activity/y/sigurdurf/md-render.nvim)
 
 ##### Python
 
@@ -357,6 +358,7 @@
 - [ibuibu/glow-preview.nvim](https://github.com/ibuibu/glow-preview.nvim) ![](https://img.shields.io/github/stars/ibuibu/glow-preview.nvim) ![](https://img.shields.io/github/last-commit/ibuibu/glow-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/ibuibu/glow-preview.nvim)
 - [shcode/nvim-glow](https://github.com/shcode/nvim-glow) ![](https://img.shields.io/github/stars/shcode/nvim-glow) ![](https://img.shields.io/github/last-commit/shcode/nvim-glow) ![](https://img.shields.io/github/commit-activity/y/shcode/nvim-glow)
 - [josh-gleason/glow-preview.nvim](https://github.com/josh-gleason/glow-preview.nvim) ![](https://img.shields.io/github/stars/josh-gleason/glow-preview.nvim) ![](https://img.shields.io/github/last-commit/josh-gleason/glow-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/josh-gleason/glow-preview.nvim)
+- [acastiglia/glow-preview.nvim](https://github.com/acastiglia/glow-preview.nvim) ![](https://img.shields.io/github/stars/acastiglia/glow-preview.nvim) ![](https://img.shields.io/github/last-commit/acastiglia/glow-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/acastiglia/glow-preview.nvim)
 
 ##### Zathura
 

@@ -107,6 +107,7 @@
 - [segoon/yaml-schema-selector.nvim](https://github.com/segoon/yaml-schema-selector.nvim) ![](https://img.shields.io/github/stars/segoon/yaml-schema-selector.nvim) ![](https://img.shields.io/github/last-commit/segoon/yaml-schema-selector.nvim) ![](https://img.shields.io/github/commit-activity/y/segoon/yaml-schema-selector.nvim)
 - [MikaelElkiaer/yamlls-settings.nvim](https://github.com/MikaelElkiaer/yamlls-settings.nvim) ![](https://img.shields.io/github/stars/MikaelElkiaer/yamlls-settings.nvim) ![](https://img.shields.io/github/last-commit/MikaelElkiaer/yamlls-settings.nvim) ![](https://img.shields.io/github/commit-activity/y/MikaelElkiaer/yamlls-settings.nvim)
 - [garden-rs/garden.nvim](https://github.com/garden-rs/garden.nvim) ![](https://img.shields.io/github/stars/garden-rs/garden.nvim) ![](https://img.shields.io/github/last-commit/garden-rs/garden.nvim) ![](https://img.shields.io/github/commit-activity/y/garden-rs/garden.nvim)
+- [nashidfarhad/nvim-yaml](https://github.com/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/stars/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/last-commit/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/commit-activity/y/nashidfarhad/nvim-yaml)
 
 ### TOML
 

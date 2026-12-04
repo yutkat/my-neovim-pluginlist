@@ -563,6 +563,7 @@
 - [waynehamadi/avante-datacircle.nvim](https://github.com/waynehamadi/avante-datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/avante-datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/avante-datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/avante-datacircle.nvim)
 - [waynehamadi/codecompanion-datacircle.nvim](https://github.com/waynehamadi/codecompanion-datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/codecompanion-datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/codecompanion-datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/codecompanion-datacircle.nvim)
 - [waynehamadi/copilotchat-datacircle.nvim](https://github.com/waynehamadi/copilotchat-datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/copilotchat-datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/copilotchat-datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/copilotchat-datacircle.nvim)
+- [waynehamadi/datacircle.nvim](https://github.com/waynehamadi/datacircle.nvim) ![](https://img.shields.io/github/stars/waynehamadi/datacircle.nvim) ![](https://img.shields.io/github/last-commit/waynehamadi/datacircle.nvim) ![](https://img.shields.io/github/commit-activity/y/waynehamadi/datacircle.nvim)
 
 ### Boot.dev
 

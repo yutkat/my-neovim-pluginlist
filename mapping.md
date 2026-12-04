@@ -146,6 +146,7 @@
 - [tauzahmd/keysage.nvim](https://github.com/tauzahmd/keysage.nvim) ![](https://img.shields.io/github/stars/tauzahmd/keysage.nvim) ![](https://img.shields.io/github/last-commit/tauzahmd/keysage.nvim) ![](https://img.shields.io/github/commit-activity/y/tauzahmd/keysage.nvim)
 - [ahmedalhulaibi/which-key-gamepad.nvim](https://github.com/ahmedalhulaibi/which-key-gamepad.nvim) ![](https://img.shields.io/github/stars/ahmedalhulaibi/which-key-gamepad.nvim) ![](https://img.shields.io/github/last-commit/ahmedalhulaibi/which-key-gamepad.nvim) ![](https://img.shields.io/github/commit-activity/y/ahmedalhulaibi/which-key-gamepad.nvim)
 - [Jacky-Lzx/keymap-tools.nvim](https://github.com/Jacky-Lzx/keymap-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/keymap-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/keymap-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/keymap-tools.nvim)
+- [Battlelamb/keyshelf.nvim](https://github.com/Battlelamb/keyshelf.nvim) ![](https://img.shields.io/github/stars/Battlelamb/keyshelf.nvim) ![](https://img.shields.io/github/last-commit/Battlelamb/keyshelf.nvim) ![](https://img.shields.io/github/commit-activity/y/Battlelamb/keyshelf.nvim)
 
 ### Prefix Key Binding
 

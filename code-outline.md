@@ -95,6 +95,7 @@
 
 - [Slyces/hierarchy.nvim](https://github.com/Slyces/hierarchy.nvim) ![](https://img.shields.io/github/stars/Slyces/hierarchy.nvim) ![](https://img.shields.io/github/last-commit/Slyces/hierarchy.nvim) ![](https://img.shields.io/github/commit-activity/y/Slyces/hierarchy.nvim)
 - [zadirion/ClassDossier.nvim](https://github.com/zadirion/ClassDossier.nvim) ![](https://img.shields.io/github/stars/zadirion/ClassDossier.nvim) ![](https://img.shields.io/github/last-commit/zadirion/ClassDossier.nvim) ![](https://img.shields.io/github/commit-activity/y/zadirion/ClassDossier.nvim)
+- [ziofil/rabbithole.nvim](https://github.com/ziofil/rabbithole.nvim) ![](https://img.shields.io/github/stars/ziofil/rabbithole.nvim) ![](https://img.shields.io/github/last-commit/ziofil/rabbithole.nvim) ![](https://img.shields.io/github/commit-activity/y/ziofil/rabbithole.nvim)
 
 ## Breadcrumbs
 

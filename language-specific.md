@@ -765,6 +765,7 @@
 ##### DAML
 
 - [Sengoku11/daml.nvim](https://github.com/Sengoku11/daml.nvim) ![](https://img.shields.io/github/stars/Sengoku11/daml.nvim) ![](https://img.shields.io/github/last-commit/Sengoku11/daml.nvim) ![](https://img.shields.io/github/commit-activity/y/Sengoku11/daml.nvim)
+- [hallazzang/daml.nvim](https://github.com/hallazzang/daml.nvim) ![](https://img.shields.io/github/stars/hallazzang/daml.nvim) ![](https://img.shields.io/github/last-commit/hallazzang/daml.nvim) ![](https://img.shields.io/github/commit-activity/y/hallazzang/daml.nvim)
 
 #### DLiteScript
 
@@ -922,6 +923,7 @@
 - [tomtomjhj/vsrocq.nvim](https://github.com/tomtomjhj/vsrocq.nvim) ![](https://img.shields.io/github/stars/tomtomjhj/vsrocq.nvim) ![](https://img.shields.io/github/last-commit/tomtomjhj/vsrocq.nvim) ![](https://img.shields.io/github/commit-activity/y/tomtomjhj/vsrocq.nvim)
 - [Thaumy/coq-goals.nvim](https://github.com/Thaumy/coq-goals.nvim) ![](https://img.shields.io/github/stars/Thaumy/coq-goals.nvim) ![](https://img.shields.io/github/last-commit/Thaumy/coq-goals.nvim) ![](https://img.shields.io/github/commit-activity/y/Thaumy/coq-goals.nvim)
 - [gonzaloUr/nvim-vsrocq](https://github.com/gonzaloUr/nvim-vsrocq) ![](https://img.shields.io/github/stars/gonzaloUr/nvim-vsrocq) ![](https://img.shields.io/github/last-commit/gonzaloUr/nvim-vsrocq) ![](https://img.shields.io/github/commit-activity/y/gonzaloUr/nvim-vsrocq)
+- [Daniel-Brai/rocq-tools.nvim](https://github.com/Daniel-Brai/rocq-tools.nvim) ![](https://img.shields.io/github/stars/Daniel-Brai/rocq-tools.nvim) ![](https://img.shields.io/github/last-commit/Daniel-Brai/rocq-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Daniel-Brai/rocq-tools.nvim)
 
 #### Mojo
 
@@ -1447,6 +1449,7 @@
 - [skrewbar/pretest.nvim](https://github.com/skrewbar/pretest.nvim) ![](https://img.shields.io/github/stars/skrewbar/pretest.nvim) ![](https://img.shields.io/github/last-commit/skrewbar/pretest.nvim) ![](https://img.shields.io/github/commit-activity/y/skrewbar/pretest.nvim)
 - [brendonwang/parse.nvim](https://github.com/brendonwang/parse.nvim) ![](https://img.shields.io/github/stars/brendonwang/parse.nvim) ![](https://img.shields.io/github/last-commit/brendonwang/parse.nvim) ![](https://img.shields.io/github/commit-activity/y/brendonwang/parse.nvim)
 - [hardikxk/cxp.nvim](https://github.com/hardikxk/cxp.nvim) ![](https://img.shields.io/github/stars/hardikxk/cxp.nvim) ![](https://img.shields.io/github/last-commit/hardikxk/cxp.nvim) ![](https://img.shields.io/github/commit-activity/y/hardikxk/cxp.nvim)
+- [MihneaTeodorStoica/cph-ng.nvim](https://github.com/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/stars/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/last-commit/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/commit-activity/y/MihneaTeodorStoica/cph-ng.nvim)
 
 ### ACMOJ
 
