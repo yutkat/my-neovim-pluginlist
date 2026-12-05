@@ -22,6 +22,7 @@
     - [Noti](#noti)
     - [xrandr](#xrandr)
     - [polkit](#polkit)
+    - [openSUSE](#opensuse)
   - [Windows](#windows)
     - [Explorer](#explorer)
     - [Registry](#registry)
@@ -138,6 +139,10 @@
 #### polkit
 
 - [lenitain/polkit.nvim](https://github.com/lenitain/polkit.nvim) ![](https://img.shields.io/github/stars/lenitain/polkit.nvim) ![](https://img.shields.io/github/last-commit/lenitain/polkit.nvim) ![](https://img.shields.io/github/commit-activity/y/lenitain/polkit.nvim)
+
+#### openSUSE
+
+- [imobachgs/obschanges.nvim](https://github.com/imobachgs/obschanges.nvim) ![](https://img.shields.io/github/stars/imobachgs/obschanges.nvim) ![](https://img.shields.io/github/last-commit/imobachgs/obschanges.nvim) ![](https://img.shields.io/github/commit-activity/y/imobachgs/obschanges.nvim)
 
 ### Windows
 

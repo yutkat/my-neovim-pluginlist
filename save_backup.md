@@ -78,3 +78,4 @@
 ## Swapfile
 
 - [trippwill/swapdiff.nvim](https://github.com/trippwill/swapdiff.nvim) ![](https://img.shields.io/github/stars/trippwill/swapdiff.nvim) ![](https://img.shields.io/github/last-commit/trippwill/swapdiff.nvim) ![](https://img.shields.io/github/commit-activity/y/trippwill/swapdiff.nvim)
+- [donuk/swap-handler.nvim](https://github.com/donuk/swap-handler.nvim) ![](https://img.shields.io/github/stars/donuk/swap-handler.nvim) ![](https://img.shields.io/github/last-commit/donuk/swap-handler.nvim) ![](https://img.shields.io/github/commit-activity/y/donuk/swap-handler.nvim)

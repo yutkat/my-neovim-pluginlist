@@ -312,6 +312,7 @@
 ### Elio
 
 - [Xpos587/elio.nvim](https://github.com/Xpos587/elio.nvim) ![](https://img.shields.io/github/stars/Xpos587/elio.nvim) ![](https://img.shields.io/github/last-commit/Xpos587/elio.nvim) ![](https://img.shields.io/github/commit-activity/y/Xpos587/elio.nvim)
+- [hsanson/elio.nvim](https://github.com/hsanson/elio.nvim) ![](https://img.shields.io/github/stars/hsanson/elio.nvim) ![](https://img.shields.io/github/last-commit/hsanson/elio.nvim) ![](https://img.shields.io/github/commit-activity/y/hsanson/elio.nvim)
 
 ### Tuzi
 

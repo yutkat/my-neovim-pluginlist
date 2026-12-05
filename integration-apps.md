@@ -355,6 +355,7 @@
 - [kaar/rex-navigator.nvim](https://github.com/kaar/rex-navigator.nvim) ![](https://img.shields.io/github/stars/kaar/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/kaar/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/kaar/rex-navigator.nvim)
 - [gorjusborg/rex-navigator.nvim](https://github.com/gorjusborg/rex-navigator.nvim) ![](https://img.shields.io/github/stars/gorjusborg/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/gorjusborg/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/gorjusborg/rex-navigator.nvim)
 - [joaofnds/neorex.nvim](https://github.com/joaofnds/neorex.nvim) ![](https://img.shields.io/github/stars/joaofnds/neorex.nvim) ![](https://img.shields.io/github/last-commit/joaofnds/neorex.nvim) ![](https://img.shields.io/github/commit-activity/y/joaofnds/neorex.nvim)
+- [CAMELNINJA/rex.nvim](https://github.com/CAMELNINJA/rex.nvim) ![](https://img.shields.io/github/stars/CAMELNINJA/rex.nvim) ![](https://img.shields.io/github/last-commit/CAMELNINJA/rex.nvim) ![](https://img.shields.io/github/commit-activity/y/CAMELNINJA/rex.nvim)
 
 ### Infra
 

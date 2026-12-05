@@ -167,6 +167,7 @@
 - [duoduoriver/cryptowatch.nvim](https://github.com/duoduoriver/cryptowatch.nvim) ![](https://img.shields.io/github/stars/duoduoriver/cryptowatch.nvim) ![](https://img.shields.io/github/last-commit/duoduoriver/cryptowatch.nvim) ![](https://img.shields.io/github/commit-activity/y/duoduoriver/cryptowatch.nvim)
 - [dshan12/alpha-stream.nvim](https://github.com/dshan12/alpha-stream.nvim) ![](https://img.shields.io/github/stars/dshan12/alpha-stream.nvim) ![](https://img.shields.io/github/last-commit/dshan12/alpha-stream.nvim) ![](https://img.shields.io/github/commit-activity/y/dshan12/alpha-stream.nvim)
 - [Eftiand/stocks-watchlist.nvim](https://github.com/Eftiand/stocks-watchlist.nvim) ![](https://img.shields.io/github/stars/Eftiand/stocks-watchlist.nvim) ![](https://img.shields.io/github/last-commit/Eftiand/stocks-watchlist.nvim) ![](https://img.shields.io/github/commit-activity/y/Eftiand/stocks-watchlist.nvim)
+- [fimkap/ticker.nvim](https://github.com/fimkap/ticker.nvim) ![](https://img.shields.io/github/stars/fimkap/ticker.nvim) ![](https://img.shields.io/github/last-commit/fimkap/ticker.nvim) ![](https://img.shields.io/github/commit-activity/y/fimkap/ticker.nvim)
 
 ### Speech
 

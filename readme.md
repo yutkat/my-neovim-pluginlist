@@ -412,6 +412,7 @@
 - [XXiaoA/atone.nvim](https://github.com/XXiaoA/atone.nvim) ![](https://img.shields.io/github/stars/XXiaoA/atone.nvim) ![](https://img.shields.io/github/last-commit/XXiaoA/atone.nvim) ![](https://img.shields.io/github/commit-activity/y/XXiaoA/atone.nvim)
 - [DE-ZIX/undohistory.nvim](https://github.com/DE-ZIX/undohistory.nvim) ![](https://img.shields.io/github/stars/DE-ZIX/undohistory.nvim) ![](https://img.shields.io/github/last-commit/DE-ZIX/undohistory.nvim) ![](https://img.shields.io/github/commit-activity/y/DE-ZIX/undohistory.nvim)
 - [dsummersl/diffundo.nvim](https://github.com/dsummersl/diffundo.nvim) ![](https://img.shields.io/github/stars/dsummersl/diffundo.nvim) ![](https://img.shields.io/github/last-commit/dsummersl/diffundo.nvim) ![](https://img.shields.io/github/commit-activity/y/dsummersl/diffundo.nvim)
+- [stuckinsnow/chronicle.nvim](https://github.com/stuckinsnow/chronicle.nvim) ![](https://img.shields.io/github/stars/stuckinsnow/chronicle.nvim) ![](https://img.shields.io/github/last-commit/stuckinsnow/chronicle.nvim) ![](https://img.shields.io/github/commit-activity/y/stuckinsnow/chronicle.nvim)
 
 ### [Diff](./diff.md)
 

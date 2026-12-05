@@ -77,6 +77,7 @@
   - [Hermes](#hermes)
   - [Orca](#orca)
   - [Herdr](#herdr)
+  - [omp](#omp)
 - [Agent Skills](#agent-skills)
 - [Chat](#chat)
 - [AI Terminal](#ai-terminal)
@@ -403,6 +404,7 @@
 - [aevre/luma.nvim](https://github.com/aevre/luma.nvim) ![](https://img.shields.io/github/stars/aevre/luma.nvim) ![](https://img.shields.io/github/last-commit/aevre/luma.nvim) ![](https://img.shields.io/github/commit-activity/y/aevre/luma.nvim)
 - [YeeZC/codex.nvim](https://github.com/YeeZC/codex.nvim) ![](https://img.shields.io/github/stars/YeeZC/codex.nvim) ![](https://img.shields.io/github/last-commit/YeeZC/codex.nvim) ![](https://img.shields.io/github/commit-activity/y/YeeZC/codex.nvim)
 - [joshnuss/nvim-ai-explain](https://github.com/joshnuss/nvim-ai-explain) ![](https://img.shields.io/github/stars/joshnuss/nvim-ai-explain) ![](https://img.shields.io/github/last-commit/joshnuss/nvim-ai-explain) ![](https://img.shields.io/github/commit-activity/y/joshnuss/nvim-ai-explain)
+- [damhahlat/Patchfork.nvim](https://github.com/damhahlat/Patchfork.nvim) ![](https://img.shields.io/github/stars/damhahlat/Patchfork.nvim) ![](https://img.shields.io/github/last-commit/damhahlat/Patchfork.nvim) ![](https://img.shields.io/github/commit-activity/y/damhahlat/Patchfork.nvim)
 
 #### crush
 
@@ -655,6 +657,7 @@
 - [doraemon-hub-art/deepcode.nvim](https://github.com/doraemon-hub-art/deepcode.nvim) ![](https://img.shields.io/github/stars/doraemon-hub-art/deepcode.nvim) ![](https://img.shields.io/github/last-commit/doraemon-hub-art/deepcode.nvim) ![](https://img.shields.io/github/commit-activity/y/doraemon-hub-art/deepcode.nvim)
 - [AlbinZhu/dsh.nvim](https://github.com/AlbinZhu/dsh.nvim) ![](https://img.shields.io/github/stars/AlbinZhu/dsh.nvim) ![](https://img.shields.io/github/last-commit/AlbinZhu/dsh.nvim) ![](https://img.shields.io/github/commit-activity/y/AlbinZhu/dsh.nvim)
 - [Kayo-b/nvim-harn](https://github.com/Kayo-b/nvim-harn) ![](https://img.shields.io/github/stars/Kayo-b/nvim-harn) ![](https://img.shields.io/github/last-commit/Kayo-b/nvim-harn) ![](https://img.shields.io/github/commit-activity/y/Kayo-b/nvim-harn)
+- [tr1v3r/dsh.nvim](https://github.com/tr1v3r/dsh.nvim) ![](https://img.shields.io/github/stars/tr1v3r/dsh.nvim) ![](https://img.shields.io/github/last-commit/tr1v3r/dsh.nvim) ![](https://img.shields.io/github/commit-activity/y/tr1v3r/dsh.nvim)
 
 ### Devstral
 
@@ -1126,6 +1129,7 @@
 - [haozhou32/pi.nvim](https://github.com/haozhou32/pi.nvim) ![](https://img.shields.io/github/stars/haozhou32/pi.nvim) ![](https://img.shields.io/github/last-commit/haozhou32/pi.nvim) ![](https://img.shields.io/github/commit-activity/y/haozhou32/pi.nvim)
 - [Po1ynomial/dyadic.nvim](https://github.com/Po1ynomial/dyadic.nvim) ![](https://img.shields.io/github/stars/Po1ynomial/dyadic.nvim) ![](https://img.shields.io/github/last-commit/Po1ynomial/dyadic.nvim) ![](https://img.shields.io/github/commit-activity/y/Po1ynomial/dyadic.nvim)
 - [ekkyarmandi/pi-bridge.nvim](https://github.com/ekkyarmandi/pi-bridge.nvim) ![](https://img.shields.io/github/stars/ekkyarmandi/pi-bridge.nvim) ![](https://img.shields.io/github/last-commit/ekkyarmandi/pi-bridge.nvim) ![](https://img.shields.io/github/commit-activity/y/ekkyarmandi/pi-bridge.nvim)
+- [nhlmg93/pair.nvim](https://github.com/nhlmg93/pair.nvim) ![](https://img.shields.io/github/stars/nhlmg93/pair.nvim) ![](https://img.shields.io/github/last-commit/nhlmg93/pair.nvim) ![](https://img.shields.io/github/commit-activity/y/nhlmg93/pair.nvim)
 
 ### Amp
 
@@ -1155,6 +1159,10 @@
 - [Jecrevin/herdr-nav.nvim](https://github.com/Jecrevin/herdr-nav.nvim) ![](https://img.shields.io/github/stars/Jecrevin/herdr-nav.nvim) ![](https://img.shields.io/github/last-commit/Jecrevin/herdr-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/Jecrevin/herdr-nav.nvim)
 - [takagiy/herdr-core.nvim](https://github.com/takagiy/herdr-core.nvim) ![](https://img.shields.io/github/stars/takagiy/herdr-core.nvim) ![](https://img.shields.io/github/last-commit/takagiy/herdr-core.nvim) ![](https://img.shields.io/github/commit-activity/y/takagiy/herdr-core.nvim)
 - [marcoshack/herdr-send.nvim](https://github.com/marcoshack/herdr-send.nvim) ![](https://img.shields.io/github/stars/marcoshack/herdr-send.nvim) ![](https://img.shields.io/github/last-commit/marcoshack/herdr-send.nvim) ![](https://img.shields.io/github/commit-activity/y/marcoshack/herdr-send.nvim)
+
+### omp
+
+- [yukimemi/omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) ![](https://img.shields.io/github/stars/yukimemi/omp-term.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/omp-term.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/omp-term.nvim)
 
 ## Agent Skills
 
