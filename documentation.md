@@ -331,6 +331,7 @@
 - [Moler1995/markdown-rs.nvim](https://github.com/Moler1995/markdown-rs.nvim) ![](https://img.shields.io/github/stars/Moler1995/markdown-rs.nvim) ![](https://img.shields.io/github/last-commit/Moler1995/markdown-rs.nvim) ![](https://img.shields.io/github/commit-activity/y/Moler1995/markdown-rs.nvim)
 - [ywsrock/nvim-md-preview](https://github.com/ywsrock/nvim-md-preview) ![](https://img.shields.io/github/stars/ywsrock/nvim-md-preview) ![](https://img.shields.io/github/last-commit/ywsrock/nvim-md-preview) ![](https://img.shields.io/github/commit-activity/y/ywsrock/nvim-md-preview)
 - [nmannaii/typeset.nvim](https://github.com/nmannaii/typeset.nvim) ![](https://img.shields.io/github/stars/nmannaii/typeset.nvim) ![](https://img.shields.io/github/last-commit/nmannaii/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/nmannaii/typeset.nvim)
+- [nawfalmrouyan/mddog-preview.nvim](https://github.com/nawfalmrouyan/mddog-preview.nvim) ![](https://img.shields.io/github/stars/nawfalmrouyan/mddog-preview.nvim) ![](https://img.shields.io/github/last-commit/nawfalmrouyan/mddog-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/nawfalmrouyan/mddog-preview.nvim)
 
 ##### Go
 

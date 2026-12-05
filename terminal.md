@@ -133,6 +133,7 @@
 - [huayue5201/tab-terminal.nvim](https://github.com/huayue5201/tab-terminal.nvim) ![](https://img.shields.io/github/stars/huayue5201/tab-terminal.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/tab-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/tab-terminal.nvim)
 - [snesjhon/mux.nvim](https://github.com/snesjhon/mux.nvim) ![](https://img.shields.io/github/stars/snesjhon/mux.nvim) ![](https://img.shields.io/github/last-commit/snesjhon/mux.nvim) ![](https://img.shields.io/github/commit-activity/y/snesjhon/mux.nvim)
 - [pyeprog/termode.nvim](https://github.com/pyeprog/termode.nvim) ![](https://img.shields.io/github/stars/pyeprog/termode.nvim) ![](https://img.shields.io/github/last-commit/pyeprog/termode.nvim) ![](https://img.shields.io/github/commit-activity/y/pyeprog/termode.nvim)
+- [sin1111yi/terms.nvim](https://github.com/sin1111yi/terms.nvim) ![](https://img.shields.io/github/stars/sin1111yi/terms.nvim) ![](https://img.shields.io/github/last-commit/sin1111yi/terms.nvim) ![](https://img.shields.io/github/commit-activity/y/sin1111yi/terms.nvim)
 
 ### Open
 
@@ -204,6 +205,7 @@
 - [LarsVader/termcontrol.nvim](https://github.com/LarsVader/termcontrol.nvim) ![](https://img.shields.io/github/stars/LarsVader/termcontrol.nvim) ![](https://img.shields.io/github/last-commit/LarsVader/termcontrol.nvim) ![](https://img.shields.io/github/commit-activity/y/LarsVader/termcontrol.nvim)
 - [phanen/termkey.nvim](https://github.com/phanen/termkey.nvim) ![](https://img.shields.io/github/stars/phanen/termkey.nvim) ![](https://img.shields.io/github/last-commit/phanen/termkey.nvim) ![](https://img.shields.io/github/commit-activity/y/phanen/termkey.nvim)
 - [Spiegie/termforge.nvim](https://github.com/Spiegie/termforge.nvim) ![](https://img.shields.io/github/stars/Spiegie/termforge.nvim) ![](https://img.shields.io/github/last-commit/Spiegie/termforge.nvim) ![](https://img.shields.io/github/commit-activity/y/Spiegie/termforge.nvim)
+- [donuk/copy-to-terminal.nvim](https://github.com/donuk/copy-to-terminal.nvim) ![](https://img.shields.io/github/stars/donuk/copy-to-terminal.nvim) ![](https://img.shields.io/github/last-commit/donuk/copy-to-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/donuk/copy-to-terminal.nvim)
 
 ### Mapping
 

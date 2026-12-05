@@ -26,6 +26,7 @@
 - [huayue5201/project-overview.nvim](https://github.com/huayue5201/project-overview.nvim) ![](https://img.shields.io/github/stars/huayue5201/project-overview.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/project-overview.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/project-overview.nvim)
 - [cbvaldes/nvim-cproject](https://github.com/cbvaldes/nvim-cproject) ![](https://img.shields.io/github/stars/cbvaldes/nvim-cproject) ![](https://img.shields.io/github/last-commit/cbvaldes/nvim-cproject) ![](https://img.shields.io/github/commit-activity/y/cbvaldes/nvim-cproject)
 - [hakynox/projman.nvim](https://github.com/hakynox/projman.nvim) ![](https://img.shields.io/github/stars/hakynox/projman.nvim) ![](https://img.shields.io/github/last-commit/hakynox/projman.nvim) ![](https://img.shields.io/github/commit-activity/y/hakynox/projman.nvim)
+- [matu3ba/project.nvim](https://github.com/matu3ba/project.nvim) ![](https://img.shields.io/github/stars/matu3ba/project.nvim) ![](https://img.shields.io/github/last-commit/matu3ba/project.nvim) ![](https://img.shields.io/github/commit-activity/y/matu3ba/project.nvim)
 
 ### Project Switcher
 

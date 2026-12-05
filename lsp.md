@@ -281,6 +281,7 @@
 - [yioneko/nvim-type-fmt](https://github.com/yioneko/nvim-type-fmt) ![](https://img.shields.io/github/stars/yioneko/nvim-type-fmt) ![](https://img.shields.io/github/last-commit/yioneko/nvim-type-fmt) ![](https://img.shields.io/github/commit-activity/y/yioneko/nvim-type-fmt)
 - [aznhe21/lsp-query-format.nvim](https://github.com/aznhe21/lsp-query-format.nvim) ![](https://img.shields.io/github/stars/aznhe21/lsp-query-format.nvim) ![](https://img.shields.io/github/last-commit/aznhe21/lsp-query-format.nvim) ![](https://img.shields.io/github/commit-activity/y/aznhe21/lsp-query-format.nvim)
 - [sindrip/formatls.nvim](https://github.com/sindrip/formatls.nvim) ![](https://img.shields.io/github/stars/sindrip/formatls.nvim) ![](https://img.shields.io/github/last-commit/sindrip/formatls.nvim) ![](https://img.shields.io/github/commit-activity/y/sindrip/formatls.nvim)
+- [gw31415/surgical-format.nvim](https://github.com/gw31415/surgical-format.nvim) ![](https://img.shields.io/github/stars/gw31415/surgical-format.nvim) ![](https://img.shields.io/github/last-commit/gw31415/surgical-format.nvim) ![](https://img.shields.io/github/commit-activity/y/gw31415/surgical-format.nvim)
 
 #### Symbol
 
@@ -412,6 +413,7 @@
 - [adoyle-h/lsp-toggle.nvim](https://github.com/adoyle-h/lsp-toggle.nvim) ![](https://img.shields.io/github/stars/adoyle-h/lsp-toggle.nvim) ![](https://img.shields.io/github/last-commit/adoyle-h/lsp-toggle.nvim) ![](https://img.shields.io/github/commit-activity/y/adoyle-h/lsp-toggle.nvim)
 - [tronikelis/lsp-gc.nvim](https://github.com/tronikelis/lsp-gc.nvim) ![](https://img.shields.io/github/stars/tronikelis/lsp-gc.nvim) ![](https://img.shields.io/github/last-commit/tronikelis/lsp-gc.nvim) ![](https://img.shields.io/github/commit-activity/y/tronikelis/lsp-gc.nvim)
 - [NeoSahadeo/lsp-toggle.nvim](https://github.com/NeoSahadeo/lsp-toggle.nvim) ![](https://img.shields.io/github/stars/NeoSahadeo/lsp-toggle.nvim) ![](https://img.shields.io/github/last-commit/NeoSahadeo/lsp-toggle.nvim) ![](https://img.shields.io/github/commit-activity/y/NeoSahadeo/lsp-toggle.nvim)
+- [jackielii/lsp-toggle.nvim](https://github.com/jackielii/lsp-toggle.nvim) ![](https://img.shields.io/github/stars/jackielii/lsp-toggle.nvim) ![](https://img.shields.io/github/last-commit/jackielii/lsp-toggle.nvim) ![](https://img.shields.io/github/commit-activity/y/jackielii/lsp-toggle.nvim)
 
 ### Handler
 
