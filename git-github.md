@@ -544,7 +544,7 @@
 - [alex-k03/pretend.nvim](https://github.com/alex-k03/pretend.nvim) ![](https://img.shields.io/github/stars/alex-k03/pretend.nvim) ![](https://img.shields.io/github/last-commit/alex-k03/pretend.nvim) ![](https://img.shields.io/github/commit-activity/y/alex-k03/pretend.nvim)
 - [BenjaminRap/nvim-reviewer](https://github.com/BenjaminRap/nvim-reviewer) ![](https://img.shields.io/github/stars/BenjaminRap/nvim-reviewer) ![](https://img.shields.io/github/last-commit/BenjaminRap/nvim-reviewer) ![](https://img.shields.io/github/commit-activity/y/BenjaminRap/nvim-reviewer)
 - [El-Vitas/review-mode.nvim](https://github.com/El-Vitas/review-mode.nvim) ![](https://img.shields.io/github/stars/El-Vitas/review-mode.nvim) ![](https://img.shields.io/github/last-commit/El-Vitas/review-mode.nvim) ![](https://img.shields.io/github/commit-activity/y/El-Vitas/review-mode.nvim)
-- [tkolleh/diffnotes.nvim](https://github.com/tkolleh/diffnotes.nvim) ![](https://img.shields.io/github/stars/tkolleh/diffnotes.nvim) ![](https://img.shields.io/github/last-commit/tkolleh/diffnotes.nvim) ![](https://img.shields.io/github/commit-activity/y/tkolleh/diffnotes.nvim)
+- [tkolleh/hunknotes.nvim](https://github.com/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/stars/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/last-commit/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/commit-activity/y/tkolleh/hunknotes.nvim)
 
 ### git rebase
 
