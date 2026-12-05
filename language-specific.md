@@ -879,6 +879,8 @@
 
 #### Ada
 
+- [stevenbias/ada_ls.nvim](https://github.com/stevenbias/ada_ls.nvim) ![](https://img.shields.io/github/stars/stevenbias/ada_ls.nvim) ![](https://img.shields.io/github/last-commit/stevenbias/ada_ls.nvim) ![](https://img.shields.io/github/commit-activity/y/stevenbias/ada_ls.nvim)
+
 ##### Alire
 
 - [TamaMcGlinn/nvim-alire-tools](https://github.com/TamaMcGlinn/nvim-alire-tools) ![](https://img.shields.io/github/stars/TamaMcGlinn/nvim-alire-tools) ![](https://img.shields.io/github/last-commit/TamaMcGlinn/nvim-alire-tools) ![](https://img.shields.io/github/commit-activity/y/TamaMcGlinn/nvim-alire-tools)

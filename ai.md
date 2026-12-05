@@ -1247,6 +1247,7 @@
 - [gonstoll/sidekick-rex.nvim](https://github.com/gonstoll/sidekick-rex.nvim) ![](https://img.shields.io/github/stars/gonstoll/sidekick-rex.nvim) ![](https://img.shields.io/github/last-commit/gonstoll/sidekick-rex.nvim) ![](https://img.shields.io/github/commit-activity/y/gonstoll/sidekick-rex.nvim)
 - [pradhyu/super-harness.nvim](https://github.com/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-harness.nvim)
 - [PrashanthShetty/rex-ai.nvim](https://github.com/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/stars/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/last-commit/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/PrashanthShetty/rex-ai.nvim)
+- [pyman666/agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/stars/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/last-commit/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/commit-activity/y/pyman666/agent-buffer.nvim)
 
 ## ECA
 

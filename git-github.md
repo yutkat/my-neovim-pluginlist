@@ -575,6 +575,7 @@
 - [yesheytenzin/mergeui.nvim](https://github.com/yesheytenzin/mergeui.nvim) ![](https://img.shields.io/github/stars/yesheytenzin/mergeui.nvim) ![](https://img.shields.io/github/last-commit/yesheytenzin/mergeui.nvim) ![](https://img.shields.io/github/commit-activity/y/yesheytenzin/mergeui.nvim)
 - [JohnKingKong/albus-conflictius.nvim](https://github.com/JohnKingKong/albus-conflictius.nvim) ![](https://img.shields.io/github/stars/JohnKingKong/albus-conflictius.nvim) ![](https://img.shields.io/github/last-commit/JohnKingKong/albus-conflictius.nvim) ![](https://img.shields.io/github/commit-activity/y/JohnKingKong/albus-conflictius.nvim)
 - [dbatyai/deconflict.nvim](https://github.com/dbatyai/deconflict.nvim) ![](https://img.shields.io/github/stars/dbatyai/deconflict.nvim) ![](https://img.shields.io/github/last-commit/dbatyai/deconflict.nvim) ![](https://img.shields.io/github/commit-activity/y/dbatyai/deconflict.nvim)
+- [AndresDuque/confly](https://github.com/AndresDuque/confly) ![](https://img.shields.io/github/stars/AndresDuque/confly) ![](https://img.shields.io/github/last-commit/AndresDuque/confly) ![](https://img.shields.io/github/commit-activity/y/AndresDuque/confly)
 
 ### git pull
 
