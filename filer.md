@@ -132,6 +132,7 @@
 - [xuanan92/gx.nvim](https://github.com/xuanan92/gx.nvim) ![](https://img.shields.io/github/stars/xuanan92/gx.nvim) ![](https://img.shields.io/github/last-commit/xuanan92/gx.nvim) ![](https://img.shields.io/github/commit-activity/y/xuanan92/gx.nvim)
 - [tylerbrazier/nvim-gx](https://github.com/tylerbrazier/nvim-gx) ![](https://img.shields.io/github/stars/tylerbrazier/nvim-gx) ![](https://img.shields.io/github/last-commit/tylerbrazier/nvim-gx) ![](https://img.shields.io/github/commit-activity/y/tylerbrazier/nvim-gx)
 - [recelsus/connexin.nvim](https://github.com/recelsus/connexin.nvim) ![](https://img.shields.io/github/stars/recelsus/connexin.nvim) ![](https://img.shields.io/github/last-commit/recelsus/connexin.nvim) ![](https://img.shields.io/github/commit-activity/y/recelsus/connexin.nvim)
+- [gabrielgydu/nvim-open-link](https://github.com/gabrielgydu/nvim-open-link) ![](https://img.shields.io/github/stars/gabrielgydu/nvim-open-link) ![](https://img.shields.io/github/last-commit/gabrielgydu/nvim-open-link) ![](https://img.shields.io/github/commit-activity/y/gabrielgydu/nvim-open-link)
 
 ### netrw
 

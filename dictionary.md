@@ -43,6 +43,7 @@
 - [whitestarrain/nvim-sdcv](https://github.com/whitestarrain/nvim-sdcv) ![](https://img.shields.io/github/stars/whitestarrain/nvim-sdcv) ![](https://img.shields.io/github/last-commit/whitestarrain/nvim-sdcv) ![](https://img.shields.io/github/commit-activity/y/whitestarrain/nvim-sdcv)
 - [Vukabit/argot.nvim](https://github.com/Vukabit/argot.nvim) ![](https://img.shields.io/github/stars/Vukabit/argot.nvim) ![](https://img.shields.io/github/last-commit/Vukabit/argot.nvim) ![](https://img.shields.io/github/commit-activity/y/Vukabit/argot.nvim)
 - [alexhokl/nvim-jmdict](https://github.com/alexhokl/nvim-jmdict) ![](https://img.shields.io/github/stars/alexhokl/nvim-jmdict) ![](https://img.shields.io/github/last-commit/alexhokl/nvim-jmdict) ![](https://img.shields.io/github/commit-activity/y/alexhokl/nvim-jmdict)
+- [kasura-kein/kotoba.nvim](https://github.com/kasura-kein/kotoba.nvim) ![](https://img.shields.io/github/stars/kasura-kein/kotoba.nvim) ![](https://img.shields.io/github/last-commit/kasura-kein/kotoba.nvim) ![](https://img.shields.io/github/commit-activity/y/kasura-kein/kotoba.nvim)
 
 ## Pronunce
 
