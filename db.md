@@ -121,6 +121,7 @@
 - [2giosangmitom/sqmeow.nvim](https://github.com/2giosangmitom/sqmeow.nvim) ![](https://img.shields.io/github/stars/2giosangmitom/sqmeow.nvim) ![](https://img.shields.io/github/last-commit/2giosangmitom/sqmeow.nvim) ![](https://img.shields.io/github/commit-activity/y/2giosangmitom/sqmeow.nvim)
 - [areiass36/neogrip.nvim](https://github.com/areiass36/neogrip.nvim) ![](https://img.shields.io/github/stars/areiass36/neogrip.nvim) ![](https://img.shields.io/github/last-commit/areiass36/neogrip.nvim) ![](https://img.shields.io/github/commit-activity/y/areiass36/neogrip.nvim)
 - [tea-baron/databased.nvim](https://github.com/tea-baron/databased.nvim) ![](https://img.shields.io/github/stars/tea-baron/databased.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/databased.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/databased.nvim)
+- [ericklima-ca/qaero.nvim](https://github.com/ericklima-ca/qaero.nvim) ![](https://img.shields.io/github/stars/ericklima-ca/qaero.nvim) ![](https://img.shields.io/github/last-commit/ericklima-ca/qaero.nvim) ![](https://img.shields.io/github/commit-activity/y/ericklima-ca/qaero.nvim)
 
 ### PostgreSQL
 

@@ -599,6 +599,7 @@
 - [PeterJohannsenCMT/zotero-cli.nvim](https://github.com/PeterJohannsenCMT/zotero-cli.nvim) ![](https://img.shields.io/github/stars/PeterJohannsenCMT/zotero-cli.nvim) ![](https://img.shields.io/github/last-commit/PeterJohannsenCMT/zotero-cli.nvim) ![](https://img.shields.io/github/commit-activity/y/PeterJohannsenCMT/zotero-cli.nvim)
 - [liamvdvyver/zopen.nvim](https://github.com/liamvdvyver/zopen.nvim) ![](https://img.shields.io/github/stars/liamvdvyver/zopen.nvim) ![](https://img.shields.io/github/last-commit/liamvdvyver/zopen.nvim) ![](https://img.shields.io/github/commit-activity/y/liamvdvyver/zopen.nvim)
 - [Lunaaaalj/ibid.nvim](https://github.com/Lunaaaalj/ibid.nvim) ![](https://img.shields.io/github/stars/Lunaaaalj/ibid.nvim) ![](https://img.shields.io/github/last-commit/Lunaaaalj/ibid.nvim) ![](https://img.shields.io/github/commit-activity/y/Lunaaaalj/ibid.nvim)
+- [KKrampis/nvim-plugins](https://github.com/KKrampis/nvim-plugins) ![](https://img.shields.io/github/stars/KKrampis/nvim-plugins) ![](https://img.shields.io/github/last-commit/KKrampis/nvim-plugins) ![](https://img.shields.io/github/commit-activity/y/KKrampis/nvim-plugins)
 
 ### Task Tracking
 

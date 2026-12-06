@@ -638,6 +638,7 @@
 - [behoof4mind/office.nvim](https://github.com/behoof4mind/office.nvim) ![](https://img.shields.io/github/stars/behoof4mind/office.nvim) ![](https://img.shields.io/github/last-commit/behoof4mind/office.nvim) ![](https://img.shields.io/github/commit-activity/y/behoof4mind/office.nvim)
 - [jtheol/expl.nvim](https://github.com/jtheol/expl.nvim) ![](https://img.shields.io/github/stars/jtheol/expl.nvim) ![](https://img.shields.io/github/last-commit/jtheol/expl.nvim) ![](https://img.shields.io/github/commit-activity/y/jtheol/expl.nvim)
 - [CDimonaco/slopsplain.nvim](https://github.com/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/stars/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/last-commit/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/commit-activity/y/CDimonaco/slopsplain.nvim)
+- [zhliau/agent-feed.nvim](https://github.com/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/stars/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/last-commit/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/agent-feed.nvim)
 
 ### Amazon Q
 
@@ -1135,6 +1136,7 @@
 ### Hermes
 
 - [rodnring/winged.nvim](https://github.com/rodnring/winged.nvim) ![](https://img.shields.io/github/stars/rodnring/winged.nvim) ![](https://img.shields.io/github/last-commit/rodnring/winged.nvim) ![](https://img.shields.io/github/commit-activity/y/rodnring/winged.nvim)
+- [ColtonKawamura/hermes.nvim](https://github.com/ColtonKawamura/hermes.nvim) ![](https://img.shields.io/github/stars/ColtonKawamura/hermes.nvim) ![](https://img.shields.io/github/last-commit/ColtonKawamura/hermes.nvim) ![](https://img.shields.io/github/commit-activity/y/ColtonKawamura/hermes.nvim)
 
 ### Orca
 
@@ -1323,6 +1325,7 @@
 - [Croudxd/weft.nvim](https://github.com/Croudxd/weft.nvim) ![](https://img.shields.io/github/stars/Croudxd/weft.nvim) ![](https://img.shields.io/github/last-commit/Croudxd/weft.nvim) ![](https://img.shields.io/github/commit-activity/y/Croudxd/weft.nvim)
 - [kissyagni/codecompanion-titlestring.nvim](https://github.com/kissyagni/codecompanion-titlestring.nvim) ![](https://img.shields.io/github/stars/kissyagni/codecompanion-titlestring.nvim) ![](https://img.shields.io/github/last-commit/kissyagni/codecompanion-titlestring.nvim) ![](https://img.shields.io/github/commit-activity/y/kissyagni/codecompanion-titlestring.nvim)
 - [double12gzh/cc-workspace.nvim](https://github.com/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/stars/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/last-commit/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/commit-activity/y/double12gzh/cc-workspace.nvim)
+- [zhliau/codecompanion-notify.nvim](https://github.com/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/stars/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/last-commit/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/codecompanion-notify.nvim)
 
 ### GitLab Guo
 
@@ -1437,6 +1440,7 @@
 - [m4dd0c/sidereview.nvim](https://github.com/m4dd0c/sidereview.nvim) ![](https://img.shields.io/github/stars/m4dd0c/sidereview.nvim) ![](https://img.shields.io/github/last-commit/m4dd0c/sidereview.nvim) ![](https://img.shields.io/github/commit-activity/y/m4dd0c/sidereview.nvim)
 - [rhammock1/review.nvim](https://github.com/rhammock1/review.nvim) ![](https://img.shields.io/github/stars/rhammock1/review.nvim) ![](https://img.shields.io/github/last-commit/rhammock1/review.nvim) ![](https://img.shields.io/github/commit-activity/y/rhammock1/review.nvim)
 - [smnatale/remark.nvim](https://github.com/smnatale/remark.nvim) ![](https://img.shields.io/github/stars/smnatale/remark.nvim) ![](https://img.shields.io/github/last-commit/smnatale/remark.nvim) ![](https://img.shields.io/github/commit-activity/y/smnatale/remark.nvim)
+- [JonLD/parley.nvim](https://github.com/JonLD/parley.nvim) ![](https://img.shields.io/github/stars/JonLD/parley.nvim) ![](https://img.shields.io/github/last-commit/JonLD/parley.nvim) ![](https://img.shields.io/github/commit-activity/y/JonLD/parley.nvim)
 
 ## Documentation
 

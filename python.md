@@ -314,6 +314,7 @@
 - [j4flmao/cellbook.nvim](https://github.com/j4flmao/cellbook.nvim) ![](https://img.shields.io/github/stars/j4flmao/cellbook.nvim) ![](https://img.shields.io/github/last-commit/j4flmao/cellbook.nvim) ![](https://img.shields.io/github/commit-activity/y/j4flmao/cellbook.nvim)
 - [estherjk/nbx.nvim](https://github.com/estherjk/nbx.nvim) ![](https://img.shields.io/github/stars/estherjk/nbx.nvim) ![](https://img.shields.io/github/last-commit/estherjk/nbx.nvim) ![](https://img.shields.io/github/commit-activity/y/estherjk/nbx.nvim)
 - [da-the-dev/nbedit.nvim](https://github.com/da-the-dev/nbedit.nvim) ![](https://img.shields.io/github/stars/da-the-dev/nbedit.nvim) ![](https://img.shields.io/github/last-commit/da-the-dev/nbedit.nvim) ![](https://img.shields.io/github/commit-activity/y/da-the-dev/nbedit.nvim)
+- [georgeamccarthy/mo.nvim](https://github.com/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/stars/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/last-commit/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/commit-activity/y/georgeamccarthy/mo.nvim)
 
 ### Google Colab
 
