@@ -182,7 +182,7 @@
 - [Beacon6/floating-terminal.nvim](https://github.com/Beacon6/floating-terminal.nvim) ![](https://img.shields.io/github/stars/Beacon6/floating-terminal.nvim) ![](https://img.shields.io/github/last-commit/Beacon6/floating-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/Beacon6/floating-terminal.nvim)
 - [keeles/floaterm.nvim](https://github.com/keeles/floaterm.nvim) ![](https://img.shields.io/github/stars/keeles/floaterm.nvim) ![](https://img.shields.io/github/last-commit/keeles/floaterm.nvim) ![](https://img.shields.io/github/commit-activity/y/keeles/floaterm.nvim)
 - [akiyosi/hc.nvim](https://github.com/akiyosi/hc.nvim) ![](https://img.shields.io/github/stars/akiyosi/hc.nvim) ![](https://img.shields.io/github/last-commit/akiyosi/hc.nvim) ![](https://img.shields.io/github/commit-activity/y/akiyosi/hc.nvim)
-- [tylerbrazier/nvim-terminator](https://github.com/tylerbrazier/nvim-terminator) ![](https://img.shields.io/github/stars/tylerbrazier/nvim-terminator) ![](https://img.shields.io/github/last-commit/tylerbrazier/nvim-terminator) ![](https://img.shields.io/github/commit-activity/y/tylerbrazier/nvim-terminator)
+- [tylerbrazier/nvim-rewind](https://github.com/tylerbrazier/nvim-rewind) ![](https://img.shields.io/github/stars/tylerbrazier/nvim-rewind) ![](https://img.shields.io/github/last-commit/tylerbrazier/nvim-rewind) ![](https://img.shields.io/github/commit-activity/y/tylerbrazier/nvim-rewind)
 
 ### Edit
 
