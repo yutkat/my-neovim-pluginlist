@@ -836,6 +836,7 @@
 - [creeper5820/opencode.nvim](https://github.com/creeper5820/opencode.nvim) ![](https://img.shields.io/github/stars/creeper5820/opencode.nvim) ![](https://img.shields.io/github/last-commit/creeper5820/opencode.nvim) ![](https://img.shields.io/github/commit-activity/y/creeper5820/opencode.nvim)
 - [floriandubourg/opencode.nvim](https://github.com/floriandubourg/opencode.nvim) ![](https://img.shields.io/github/stars/floriandubourg/opencode.nvim) ![](https://img.shields.io/github/last-commit/floriandubourg/opencode.nvim) ![](https://img.shields.io/github/commit-activity/y/floriandubourg/opencode.nvim)
 - [amhchiu/opencode-ask.nvim](https://github.com/amhchiu/opencode-ask.nvim) ![](https://img.shields.io/github/stars/amhchiu/opencode-ask.nvim) ![](https://img.shields.io/github/last-commit/amhchiu/opencode-ask.nvim) ![](https://img.shields.io/github/commit-activity/y/amhchiu/opencode-ask.nvim)
+- [uloco/aside.nvim](https://github.com/uloco/aside.nvim) ![](https://img.shields.io/github/stars/uloco/aside.nvim) ![](https://img.shields.io/github/last-commit/uloco/aside.nvim) ![](https://img.shields.io/github/commit-activity/y/uloco/aside.nvim)
 
 ### Alma
 
@@ -1250,6 +1251,7 @@
 - [pradhyu/super-harness.nvim](https://github.com/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-harness.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-harness.nvim)
 - [PrashanthShetty/rex-ai.nvim](https://github.com/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/stars/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/last-commit/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/PrashanthShetty/rex-ai.nvim)
 - [pyman666/agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/stars/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/last-commit/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/commit-activity/y/pyman666/agent-buffer.nvim)
+- [catvitalio/agent-tabs.nvim](https://github.com/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/stars/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/last-commit/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/commit-activity/y/catvitalio/agent-tabs.nvim)
 
 ## ECA
 
@@ -1441,6 +1443,7 @@
 - [rhammock1/review.nvim](https://github.com/rhammock1/review.nvim) ![](https://img.shields.io/github/stars/rhammock1/review.nvim) ![](https://img.shields.io/github/last-commit/rhammock1/review.nvim) ![](https://img.shields.io/github/commit-activity/y/rhammock1/review.nvim)
 - [smnatale/remark.nvim](https://github.com/smnatale/remark.nvim) ![](https://img.shields.io/github/stars/smnatale/remark.nvim) ![](https://img.shields.io/github/last-commit/smnatale/remark.nvim) ![](https://img.shields.io/github/commit-activity/y/smnatale/remark.nvim)
 - [JonLD/parley.nvim](https://github.com/JonLD/parley.nvim) ![](https://img.shields.io/github/stars/JonLD/parley.nvim) ![](https://img.shields.io/github/last-commit/JonLD/parley.nvim) ![](https://img.shields.io/github/commit-activity/y/JonLD/parley.nvim)
+- [HershelShah/insight.nvim](https://github.com/HershelShah/insight.nvim) ![](https://img.shields.io/github/stars/HershelShah/insight.nvim) ![](https://img.shields.io/github/last-commit/HershelShah/insight.nvim) ![](https://img.shields.io/github/commit-activity/y/HershelShah/insight.nvim)
 
 ## Documentation
 

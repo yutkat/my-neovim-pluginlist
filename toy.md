@@ -79,6 +79,7 @@
 - [mukaiyama729/gunso.nvim](https://github.com/mukaiyama729/gunso.nvim) ![](https://img.shields.io/github/stars/mukaiyama729/gunso.nvim) ![](https://img.shields.io/github/last-commit/mukaiyama729/gunso.nvim) ![](https://img.shields.io/github/commit-activity/y/mukaiyama729/gunso.nvim)
 - [kalebb1002/oscar.nvim](https://github.com/kalebb1002/oscar.nvim) ![](https://img.shields.io/github/stars/kalebb1002/oscar.nvim) ![](https://img.shields.io/github/last-commit/kalebb1002/oscar.nvim) ![](https://img.shields.io/github/commit-activity/y/kalebb1002/oscar.nvim)
 - [jimmynando/eina.nvim](https://github.com/jimmynando/eina.nvim) ![](https://img.shields.io/github/stars/jimmynando/eina.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/eina.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/eina.nvim)
+- [moniquelive/kitty.nvim](https://github.com/moniquelive/kitty.nvim) ![](https://img.shields.io/github/stars/moniquelive/kitty.nvim) ![](https://img.shields.io/github/last-commit/moniquelive/kitty.nvim) ![](https://img.shields.io/github/commit-activity/y/moniquelive/kitty.nvim)
 
 ### Coinflip
 

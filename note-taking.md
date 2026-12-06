@@ -526,6 +526,7 @@
 - [dk0d/vault.nvim](https://github.com/dk0d/vault.nvim) ![](https://img.shields.io/github/stars/dk0d/vault.nvim) ![](https://img.shields.io/github/last-commit/dk0d/vault.nvim) ![](https://img.shields.io/github/commit-activity/y/dk0d/vault.nvim)
 - [zazencodes/base-board.nvim](https://github.com/zazencodes/base-board.nvim) ![](https://img.shields.io/github/stars/zazencodes/base-board.nvim) ![](https://img.shields.io/github/last-commit/zazencodes/base-board.nvim) ![](https://img.shields.io/github/commit-activity/y/zazencodes/base-board.nvim)
 - [Jacky-Lzx/obsidian-tools.nvim](https://github.com/Jacky-Lzx/obsidian-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/obsidian-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/obsidian-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/obsidian-tools.nvim)
+- [gefersonhess/obsidian-tasks.nvim](https://github.com/gefersonhess/obsidian-tasks.nvim) ![](https://img.shields.io/github/stars/gefersonhess/obsidian-tasks.nvim) ![](https://img.shields.io/github/last-commit/gefersonhess/obsidian-tasks.nvim) ![](https://img.shields.io/github/commit-activity/y/gefersonhess/obsidian-tasks.nvim)
 
 ### Logseq
 
