@@ -395,6 +395,7 @@
 - [samienne/gitloom.nvim](https://github.com/samienne/gitloom.nvim) ![](https://img.shields.io/github/stars/samienne/gitloom.nvim) ![](https://img.shields.io/github/last-commit/samienne/gitloom.nvim) ![](https://img.shields.io/github/commit-activity/y/samienne/gitloom.nvim)
 - [j4flmao/trellis.nvim](https://github.com/j4flmao/trellis.nvim) ![](https://img.shields.io/github/stars/j4flmao/trellis.nvim) ![](https://img.shields.io/github/last-commit/j4flmao/trellis.nvim) ![](https://img.shields.io/github/commit-activity/y/j4flmao/trellis.nvim)
 - [hl037/gitexp.nvim](https://github.com/hl037/gitexp.nvim) ![](https://img.shields.io/github/stars/hl037/gitexp.nvim) ![](https://img.shields.io/github/last-commit/hl037/gitexp.nvim) ![](https://img.shields.io/github/commit-activity/y/hl037/gitexp.nvim)
+- [hl037/gitexp-filetreeasy-adapter.nvim](https://github.com/hl037/gitexp-filetreeasy-adapter.nvim) ![](https://img.shields.io/github/stars/hl037/gitexp-filetreeasy-adapter.nvim) ![](https://img.shields.io/github/last-commit/hl037/gitexp-filetreeasy-adapter.nvim) ![](https://img.shields.io/github/commit-activity/y/hl037/gitexp-filetreeasy-adapter.nvim)
 
 #### preview contents
 
@@ -1162,6 +1163,7 @@
 - [vuzhuk/svnsigns.nvim](https://github.com/vuzhuk/svnsigns.nvim) ![](https://img.shields.io/github/stars/vuzhuk/svnsigns.nvim) ![](https://img.shields.io/github/last-commit/vuzhuk/svnsigns.nvim) ![](https://img.shields.io/github/commit-activity/y/vuzhuk/svnsigns.nvim)
 - [vuzhuk/neosvn.nvim](https://github.com/vuzhuk/neosvn.nvim) ![](https://img.shields.io/github/stars/vuzhuk/neosvn.nvim) ![](https://img.shields.io/github/last-commit/vuzhuk/neosvn.nvim) ![](https://img.shields.io/github/commit-activity/y/vuzhuk/neosvn.nvim)
 - [papricasix/sven.nvim](https://github.com/papricasix/sven.nvim) ![](https://img.shields.io/github/stars/papricasix/sven.nvim) ![](https://img.shields.io/github/last-commit/papricasix/sven.nvim) ![](https://img.shields.io/github/commit-activity/y/papricasix/sven.nvim)
+- [uiofgh/opensvn.nvim](https://github.com/uiofgh/opensvn.nvim) ![](https://img.shields.io/github/stars/uiofgh/opensvn.nvim) ![](https://img.shields.io/github/last-commit/uiofgh/opensvn.nvim) ![](https://img.shields.io/github/commit-activity/y/uiofgh/opensvn.nvim)
 
 ## Phorge and Phabricator
 

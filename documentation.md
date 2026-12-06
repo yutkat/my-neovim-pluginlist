@@ -377,6 +377,7 @@
 ##### Image preview
 
 - [antoni-ostrowski/md.nvim](https://github.com/antoni-ostrowski/md.nvim) ![](https://img.shields.io/github/stars/antoni-ostrowski/md.nvim) ![](https://img.shields.io/github/last-commit/antoni-ostrowski/md.nvim) ![](https://img.shields.io/github/commit-activity/y/antoni-ostrowski/md.nvim)
+- [zanexGHG/quire.nvim](https://github.com/zanexGHG/quire.nvim) ![](https://img.shields.io/github/stars/zanexGHG/quire.nvim) ![](https://img.shields.io/github/last-commit/zanexGHG/quire.nvim) ![](https://img.shields.io/github/commit-activity/y/zanexGHG/quire.nvim)
 
 #### Pandoc Preview
 

@@ -988,6 +988,7 @@
 - [Julian/lean.nvim](https://github.com/Julian/lean.nvim) ![](https://img.shields.io/github/stars/Julian/lean.nvim) ![](https://img.shields.io/github/last-commit/Julian/lean.nvim) ![](https://img.shields.io/github/commit-activity/y/Julian/lean.nvim)
 - [PatrickMassot/lean-lsp-experiments.nvim](https://github.com/PatrickMassot/lean-lsp-experiments.nvim) ![](https://img.shields.io/github/stars/PatrickMassot/lean-lsp-experiments.nvim) ![](https://img.shields.io/github/last-commit/PatrickMassot/lean-lsp-experiments.nvim) ![](https://img.shields.io/github/commit-activity/y/PatrickMassot/lean-lsp-experiments.nvim)
 - [tlehman/lean-tex.nvim](https://github.com/tlehman/lean-tex.nvim) ![](https://img.shields.io/github/stars/tlehman/lean-tex.nvim) ![](https://img.shields.io/github/last-commit/tlehman/lean-tex.nvim) ![](https://img.shields.io/github/commit-activity/y/tlehman/lean-tex.nvim)
+- [riccardo-enr/lean2md.nvim](https://github.com/riccardo-enr/lean2md.nvim) ![](https://img.shields.io/github/stars/riccardo-enr/lean2md.nvim) ![](https://img.shields.io/github/last-commit/riccardo-enr/lean2md.nvim) ![](https://img.shields.io/github/commit-activity/y/riccardo-enr/lean2md.nvim)
 
 #### Lina
 
@@ -1452,6 +1453,7 @@
 - [brendonwang/parse.nvim](https://github.com/brendonwang/parse.nvim) ![](https://img.shields.io/github/stars/brendonwang/parse.nvim) ![](https://img.shields.io/github/last-commit/brendonwang/parse.nvim) ![](https://img.shields.io/github/commit-activity/y/brendonwang/parse.nvim)
 - [hardikxk/cxp.nvim](https://github.com/hardikxk/cxp.nvim) ![](https://img.shields.io/github/stars/hardikxk/cxp.nvim) ![](https://img.shields.io/github/last-commit/hardikxk/cxp.nvim) ![](https://img.shields.io/github/commit-activity/y/hardikxk/cxp.nvim)
 - [MihneaTeodorStoica/cph-ng.nvim](https://github.com/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/stars/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/last-commit/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/commit-activity/y/MihneaTeodorStoica/cph-ng.nvim)
+- [glacerous/upsolve.nvim](https://github.com/glacerous/upsolve.nvim) ![](https://img.shields.io/github/stars/glacerous/upsolve.nvim) ![](https://img.shields.io/github/last-commit/glacerous/upsolve.nvim) ![](https://img.shields.io/github/commit-activity/y/glacerous/upsolve.nvim)
 
 ### ACMOJ
 

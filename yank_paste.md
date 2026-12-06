@@ -211,6 +211,7 @@
 - [tenmo2003/stringscape.nvim](https://github.com/tenmo2003/stringscape.nvim) ![](https://img.shields.io/github/stars/tenmo2003/stringscape.nvim) ![](https://img.shields.io/github/last-commit/tenmo2003/stringscape.nvim) ![](https://img.shields.io/github/commit-activity/y/tenmo2003/stringscape.nvim)
 - [ntk148v/yankdown.nvim](https://github.com/ntk148v/yankdown.nvim) ![](https://img.shields.io/github/stars/ntk148v/yankdown.nvim) ![](https://img.shields.io/github/last-commit/ntk148v/yankdown.nvim) ![](https://img.shields.io/github/commit-activity/y/ntk148v/yankdown.nvim)
 - [gpappasunb/insert-visual-paste.nvim](https://github.com/gpappasunb/insert-visual-paste.nvim) ![](https://img.shields.io/github/stars/gpappasunb/insert-visual-paste.nvim) ![](https://img.shields.io/github/last-commit/gpappasunb/insert-visual-paste.nvim) ![](https://img.shields.io/github/commit-activity/y/gpappasunb/insert-visual-paste.nvim)
+- [alpayne/normalize-paste.nvim](https://github.com/alpayne/normalize-paste.nvim) ![](https://img.shields.io/github/stars/alpayne/normalize-paste.nvim) ![](https://img.shields.io/github/last-commit/alpayne/normalize-paste.nvim) ![](https://img.shields.io/github/commit-activity/y/alpayne/normalize-paste.nvim)
 
 ### Cyclic paste
 
