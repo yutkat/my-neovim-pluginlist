@@ -580,6 +580,7 @@
 ### Textlayout
 ### Wikitext
 ### Structurizr
+### Prose writing
 ## Code documentaion
 ## Dadoot
 ## Johnny Decimal
@@ -1394,6 +1395,8 @@
 #### Rhai
 #### Omelette
 #### VerBose
+#### Mond
+#### Ruka
 ## Competitive programming
 ### ACMOJ
 ### Codeforces
@@ -2513,6 +2516,7 @@
 ### brewpage.app
 ### Datacircle
 ### Boot.dev
+### Holodex
 ## Web3
 ## CI
 ### Multi-provider

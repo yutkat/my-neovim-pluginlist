@@ -52,6 +52,7 @@
 ### spelllang
 
 - [suderio/autolang.nvim](https://github.com/suderio/autolang.nvim) ![](https://img.shields.io/github/stars/suderio/autolang.nvim) ![](https://img.shields.io/github/last-commit/suderio/autolang.nvim) ![](https://img.shields.io/github/commit-activity/y/suderio/autolang.nvim)
+- [sharethewisdom/detectSpellLang.nvim](https://github.com/sharethewisdom/detectSpellLang.nvim) ![](https://img.shields.io/github/stars/sharethewisdom/detectSpellLang.nvim) ![](https://img.shields.io/github/last-commit/sharethewisdom/detectSpellLang.nvim) ![](https://img.shields.io/github/commit-activity/y/sharethewisdom/detectSpellLang.nvim)
 
 ### Vale
 

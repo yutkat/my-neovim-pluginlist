@@ -254,6 +254,8 @@
     - [Rhai](#rhai)
     - [Omelette](#omelette)
     - [VerBose](#verbose)
+    - [Mond](#mond)
+    - [Ruka](#ruka)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -1426,6 +1428,14 @@
 #### VerBose
 
 - [thetrung/verbose.nvim](https://github.com/thetrung/verbose.nvim) ![](https://img.shields.io/github/stars/thetrung/verbose.nvim) ![](https://img.shields.io/github/last-commit/thetrung/verbose.nvim) ![](https://img.shields.io/github/commit-activity/y/thetrung/verbose.nvim)
+
+#### Mond
+
+- [benjaminjellis/mond.nvim](https://github.com/benjaminjellis/mond.nvim) ![](https://img.shields.io/github/stars/benjaminjellis/mond.nvim) ![](https://img.shields.io/github/last-commit/benjaminjellis/mond.nvim) ![](https://img.shields.io/github/commit-activity/y/benjaminjellis/mond.nvim)
+
+#### Ruka
+
+- [ruka-lang/ruka.nvim](https://github.com/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/stars/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/last-commit/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/commit-activity/y/ruka-lang/ruka.nvim)
 
 ## Competitive programming
 

@@ -176,6 +176,7 @@
 - [phanen/cword.nvim](https://github.com/phanen/cword.nvim) ![](https://img.shields.io/github/stars/phanen/cword.nvim) ![](https://img.shields.io/github/last-commit/phanen/cword.nvim) ![](https://img.shields.io/github/commit-activity/y/phanen/cword.nvim)
 - [mi2428/lingua-motion.nvim](https://github.com/mi2428/lingua-motion.nvim) ![](https://img.shields.io/github/stars/mi2428/lingua-motion.nvim) ![](https://img.shields.io/github/last-commit/mi2428/lingua-motion.nvim) ![](https://img.shields.io/github/commit-activity/y/mi2428/lingua-motion.nvim)
 - [lontralab/wordmotion.nvim](https://github.com/lontralab/wordmotion.nvim) ![](https://img.shields.io/github/stars/lontralab/wordmotion.nvim) ![](https://img.shields.io/github/last-commit/lontralab/wordmotion.nvim) ![](https://img.shields.io/github/commit-activity/y/lontralab/wordmotion.nvim)
+- [tianshihao/cjk-motion.nvim](https://github.com/tianshihao/cjk-motion.nvim) ![](https://img.shields.io/github/stars/tianshihao/cjk-motion.nvim) ![](https://img.shields.io/github/last-commit/tianshihao/cjk-motion.nvim) ![](https://img.shields.io/github/commit-activity/y/tianshihao/cjk-motion.nvim)
 
 ### Line Move
 
