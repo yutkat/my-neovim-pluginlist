@@ -1057,6 +1057,7 @@
 - [snesjhon/rig.nvim](https://github.com/snesjhon/rig.nvim) ![](https://img.shields.io/github/stars/snesjhon/rig.nvim) ![](https://img.shields.io/github/last-commit/snesjhon/rig.nvim) ![](https://img.shields.io/github/commit-activity/y/snesjhon/rig.nvim)
 - [jacobandresen/taskbay.nvim](https://github.com/jacobandresen/taskbay.nvim) ![](https://img.shields.io/github/stars/jacobandresen/taskbay.nvim) ![](https://img.shields.io/github/last-commit/jacobandresen/taskbay.nvim) ![](https://img.shields.io/github/commit-activity/y/jacobandresen/taskbay.nvim)
 - [arisros/ytta-porter.nvim](https://github.com/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/stars/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/last-commit/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/commit-activity/y/arisros/ytta-porter.nvim)
+- [pfesenmeier/plex.nvim](https://github.com/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/plex.nvim)
 
 ### AGENTS.md
 

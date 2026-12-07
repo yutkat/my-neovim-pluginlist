@@ -58,6 +58,7 @@
 ### .vscode
 
 - [noelmugnier/vscode-gen.nvim](https://github.com/noelmugnier/vscode-gen.nvim) ![](https://img.shields.io/github/stars/noelmugnier/vscode-gen.nvim) ![](https://img.shields.io/github/last-commit/noelmugnier/vscode-gen.nvim) ![](https://img.shields.io/github/commit-activity/y/noelmugnier/vscode-gen.nvim)
+- [ntananh/vscode-compat.nvim](https://github.com/ntananh/vscode-compat.nvim) ![](https://img.shields.io/github/stars/ntananh/vscode-compat.nvim) ![](https://img.shields.io/github/last-commit/ntananh/vscode-compat.nvim) ![](https://img.shields.io/github/commit-activity/y/ntananh/vscode-compat.nvim)
 
 ### IDE feature
 

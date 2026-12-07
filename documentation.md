@@ -96,6 +96,7 @@
   - [Textlayout](#textlayout)
   - [Wikitext](#wikitext)
   - [Structurizr](#structurizr)
+  - [Prose writing](#prose-writing)
 - [Code documentaion](#code-documentaion)
 - [Dadoot](#dadoot)
 - [Johnny Decimal](#johnny-decimal)
@@ -1009,6 +1010,10 @@
 ### Structurizr
 
 - [ca-mantis-shrimp/c4.nvim](https://github.com/ca-mantis-shrimp/c4.nvim) ![](https://img.shields.io/github/stars/ca-mantis-shrimp/c4.nvim) ![](https://img.shields.io/github/last-commit/ca-mantis-shrimp/c4.nvim) ![](https://img.shields.io/github/commit-activity/y/ca-mantis-shrimp/c4.nvim)
+
+### Prose writing
+
+- [justmytwospence/quire.nvim](https://github.com/justmytwospence/quire.nvim) ![](https://img.shields.io/github/stars/justmytwospence/quire.nvim) ![](https://img.shields.io/github/last-commit/justmytwospence/quire.nvim) ![](https://img.shields.io/github/commit-activity/y/justmytwospence/quire.nvim)
 
 ## Code documentaion
 

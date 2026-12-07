@@ -97,6 +97,7 @@
   - [brewpage.app](#brewpageapp)
   - [Datacircle](#datacircle)
   - [Boot.dev](#bootdev)
+  - [Holodex](#holodex)
 - [Web3](#web3)
 - [CI](#ci)
   - [Multi-provider](#multi-provider-1)
@@ -568,6 +569,10 @@
 ### Boot.dev
 
 - [jon-vx/bootdev.nvim](https://github.com/jon-vx/bootdev.nvim) ![](https://img.shields.io/github/stars/jon-vx/bootdev.nvim) ![](https://img.shields.io/github/last-commit/jon-vx/bootdev.nvim) ![](https://img.shields.io/github/commit-activity/y/jon-vx/bootdev.nvim)
+
+### Holodex
+
+- [toasted-cornkernels/holodex.nvim](https://github.com/toasted-cornkernels/holodex.nvim) ![](https://img.shields.io/github/stars/toasted-cornkernels/holodex.nvim) ![](https://img.shields.io/github/last-commit/toasted-cornkernels/holodex.nvim) ![](https://img.shields.io/github/commit-activity/y/toasted-cornkernels/holodex.nvim)
 
 ## Web3
 

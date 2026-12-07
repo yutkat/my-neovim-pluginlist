@@ -268,6 +268,7 @@
 - [NickTsaizer/splitasm.nvim](https://github.com/NickTsaizer/splitasm.nvim) ![](https://img.shields.io/github/stars/NickTsaizer/splitasm.nvim) ![](https://img.shields.io/github/last-commit/NickTsaizer/splitasm.nvim) ![](https://img.shields.io/github/commit-activity/y/NickTsaizer/splitasm.nvim)
 - [Antares007/vsplit_asm.nvim](https://github.com/Antares007/vsplit_asm.nvim) ![](https://img.shields.io/github/stars/Antares007/vsplit_asm.nvim) ![](https://img.shields.io/github/last-commit/Antares007/vsplit_asm.nvim) ![](https://img.shields.io/github/commit-activity/y/Antares007/vsplit_asm.nvim)
 - [Emkai/asmview.nvim](https://github.com/Emkai/asmview.nvim) ![](https://img.shields.io/github/stars/Emkai/asmview.nvim) ![](https://img.shields.io/github/last-commit/Emkai/asmview.nvim) ![](https://img.shields.io/github/commit-activity/y/Emkai/asmview.nvim)
+- [Raaikken/asmview.nvim](https://github.com/Raaikken/asmview.nvim) ![](https://img.shields.io/github/stars/Raaikken/asmview.nvim) ![](https://img.shields.io/github/last-commit/Raaikken/asmview.nvim) ![](https://img.shields.io/github/commit-activity/y/Raaikken/asmview.nvim)
 
 ### Cscope
 

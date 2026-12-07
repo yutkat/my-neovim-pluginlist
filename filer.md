@@ -170,6 +170,7 @@
 - [TimUntersberger/neofs](https://github.com/TimUntersberger/neofs) ![](https://img.shields.io/github/stars/TimUntersberger/neofs) ![](https://img.shields.io/github/last-commit/TimUntersberger/neofs) ![](https://img.shields.io/github/commit-activity/y/TimUntersberger/neofs)
 - [wingitman/listicles.nvim](https://github.com/wingitman/listicles.nvim) ![](https://img.shields.io/github/stars/wingitman/listicles.nvim) ![](https://img.shields.io/github/last-commit/wingitman/listicles.nvim) ![](https://img.shields.io/github/commit-activity/y/wingitman/listicles.nvim)
 - [fehawen/nobro.nvim](https://github.com/fehawen/nobro.nvim) ![](https://img.shields.io/github/stars/fehawen/nobro.nvim) ![](https://img.shields.io/github/last-commit/fehawen/nobro.nvim) ![](https://img.shields.io/github/commit-activity/y/fehawen/nobro.nvim)
+- [Muuuush/filess.nvim](https://github.com/Muuuush/filess.nvim) ![](https://img.shields.io/github/stars/Muuuush/filess.nvim) ![](https://img.shields.io/github/last-commit/Muuuush/filess.nvim) ![](https://img.shields.io/github/commit-activity/y/Muuuush/filess.nvim)
 
 ### FuzzyFinder Style
 
