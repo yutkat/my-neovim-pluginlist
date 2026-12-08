@@ -820,6 +820,7 @@
 #### Racket
 
 - [gordoncyu/racket-cover.nvim](https://github.com/gordoncyu/racket-cover.nvim) ![](https://img.shields.io/github/stars/gordoncyu/racket-cover.nvim) ![](https://img.shields.io/github/last-commit/gordoncyu/racket-cover.nvim) ![](https://img.shields.io/github/commit-activity/y/gordoncyu/racket-cover.nvim)
+- [aidil-sekandar/racket-lang.nvim](https://github.com/aidil-sekandar/racket-lang.nvim) ![](https://img.shields.io/github/stars/aidil-sekandar/racket-lang.nvim) ![](https://img.shields.io/github/last-commit/aidil-sekandar/racket-lang.nvim) ![](https://img.shields.io/github/commit-activity/y/aidil-sekandar/racket-lang.nvim)
 
 ##### Test
 
@@ -1464,6 +1465,7 @@
 - [hardikxk/cxp.nvim](https://github.com/hardikxk/cxp.nvim) ![](https://img.shields.io/github/stars/hardikxk/cxp.nvim) ![](https://img.shields.io/github/last-commit/hardikxk/cxp.nvim) ![](https://img.shields.io/github/commit-activity/y/hardikxk/cxp.nvim)
 - [MihneaTeodorStoica/cph-ng.nvim](https://github.com/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/stars/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/last-commit/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/commit-activity/y/MihneaTeodorStoica/cph-ng.nvim)
 - [glacerous/upsolve.nvim](https://github.com/glacerous/upsolve.nvim) ![](https://img.shields.io/github/stars/glacerous/upsolve.nvim) ![](https://img.shields.io/github/last-commit/glacerous/upsolve.nvim) ![](https://img.shields.io/github/commit-activity/y/glacerous/upsolve.nvim)
+- [aditya-nv-06/nvim-cpp](https://github.com/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/stars/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/last-commit/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/commit-activity/y/aditya-nv-06/nvim-cpp)
 
 ### ACMOJ
 

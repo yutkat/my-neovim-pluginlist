@@ -379,6 +379,8 @@
 
 - [antoni-ostrowski/md.nvim](https://github.com/antoni-ostrowski/md.nvim) ![](https://img.shields.io/github/stars/antoni-ostrowski/md.nvim) ![](https://img.shields.io/github/last-commit/antoni-ostrowski/md.nvim) ![](https://img.shields.io/github/commit-activity/y/antoni-ostrowski/md.nvim)
 - [zanexGHG/quire.nvim](https://github.com/zanexGHG/quire.nvim) ![](https://img.shields.io/github/stars/zanexGHG/quire.nvim) ![](https://img.shields.io/github/last-commit/zanexGHG/quire.nvim) ![](https://img.shields.io/github/commit-activity/y/zanexGHG/quire.nvim)
+- [lehanguyen97/mddog.nvim](https://github.com/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/stars/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/last-commit/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/commit-activity/y/lehanguyen97/mddog.nvim)
+- [zhiim/mdd.nvim](https://github.com/zhiim/mdd.nvim) ![](https://img.shields.io/github/stars/zhiim/mdd.nvim) ![](https://img.shields.io/github/last-commit/zhiim/mdd.nvim) ![](https://img.shields.io/github/commit-activity/y/zhiim/mdd.nvim)
 
 #### Pandoc Preview
 
@@ -1013,6 +1015,7 @@
 ### Prose writing
 
 - [justmytwospence/quire.nvim](https://github.com/justmytwospence/quire.nvim) ![](https://img.shields.io/github/stars/justmytwospence/quire.nvim) ![](https://img.shields.io/github/last-commit/justmytwospence/quire.nvim) ![](https://img.shields.io/github/commit-activity/y/justmytwospence/quire.nvim)
+- [MikeClintonAI/zeroshot.nvim](https://github.com/MikeClintonAI/zeroshot.nvim) ![](https://img.shields.io/github/stars/MikeClintonAI/zeroshot.nvim) ![](https://img.shields.io/github/last-commit/MikeClintonAI/zeroshot.nvim) ![](https://img.shields.io/github/commit-activity/y/MikeClintonAI/zeroshot.nvim)
 
 ## Code documentaion
 

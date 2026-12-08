@@ -59,6 +59,7 @@
 - [AH-Merii/neoblocks.nvim](https://github.com/AH-Merii/neoblocks.nvim) ![](https://img.shields.io/github/stars/AH-Merii/neoblocks.nvim) ![](https://img.shields.io/github/last-commit/AH-Merii/neoblocks.nvim) ![](https://img.shields.io/github/commit-activity/y/AH-Merii/neoblocks.nvim)
 - [Hexdigest123/slop.nvim](https://github.com/Hexdigest123/slop.nvim) ![](https://img.shields.io/github/stars/Hexdigest123/slop.nvim) ![](https://img.shields.io/github/last-commit/Hexdigest123/slop.nvim) ![](https://img.shields.io/github/commit-activity/y/Hexdigest123/slop.nvim)
 - [VerySpecificAccount/gliter.nvim](https://github.com/VerySpecificAccount/gliter.nvim) ![](https://img.shields.io/github/stars/VerySpecificAccount/gliter.nvim) ![](https://img.shields.io/github/last-commit/VerySpecificAccount/gliter.nvim) ![](https://img.shields.io/github/commit-activity/y/VerySpecificAccount/gliter.nvim)
+- [pfesenmeier/outland.nvim](https://github.com/pfesenmeier/outland.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/outland.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/outland.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/outland.nvim)
 
 ## UI
 
