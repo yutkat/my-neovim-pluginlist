@@ -652,6 +652,7 @@
 - [echaya/neowiki.nvim](https://github.com/echaya/neowiki.nvim) ![](https://img.shields.io/github/stars/echaya/neowiki.nvim) ![](https://img.shields.io/github/last-commit/echaya/neowiki.nvim) ![](https://img.shields.io/github/commit-activity/y/echaya/neowiki.nvim)
 - [anoopar112/vimwiki-render.nvim](https://github.com/anoopar112/vimwiki-render.nvim) ![](https://img.shields.io/github/stars/anoopar112/vimwiki-render.nvim) ![](https://img.shields.io/github/last-commit/anoopar112/vimwiki-render.nvim) ![](https://img.shields.io/github/commit-activity/y/anoopar112/vimwiki-render.nvim)
 - [jerri/scratchwiki.nvim](https://github.com/jerri/scratchwiki.nvim) ![](https://img.shields.io/github/stars/jerri/scratchwiki.nvim) ![](https://img.shields.io/github/last-commit/jerri/scratchwiki.nvim) ![](https://img.shields.io/github/commit-activity/y/jerri/scratchwiki.nvim)
+- [serenevoid/kiwi.nvim](https://github.com/serenevoid/kiwi.nvim) ![](https://img.shields.io/github/stars/serenevoid/kiwi.nvim) ![](https://img.shields.io/github/last-commit/serenevoid/kiwi.nvim) ![](https://img.shields.io/github/commit-activity/y/serenevoid/kiwi.nvim)
 
 ### Scratch Buffer
 

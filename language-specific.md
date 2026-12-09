@@ -441,6 +441,8 @@
 
 ##### ZIO
 
+- [olisikh/scala-hints.nvim](https://github.com/olisikh/scala-hints.nvim) ![](https://img.shields.io/github/stars/olisikh/scala-hints.nvim) ![](https://img.shields.io/github/last-commit/olisikh/scala-hints.nvim) ![](https://img.shields.io/github/commit-activity/y/olisikh/scala-hints.nvim)
+
 #### Dart, Flutter
 
 - [nvim-flutter/pubspec-assist.nvim](https://github.com/nvim-flutter/pubspec-assist.nvim) ![](https://img.shields.io/github/stars/nvim-flutter/pubspec-assist.nvim) ![](https://img.shields.io/github/last-commit/nvim-flutter/pubspec-assist.nvim) ![](https://img.shields.io/github/commit-activity/y/nvim-flutter/pubspec-assist.nvim)
