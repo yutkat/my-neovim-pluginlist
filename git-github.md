@@ -549,6 +549,7 @@
 - [tkolleh/hunknotes.nvim](https://github.com/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/stars/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/last-commit/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/commit-activity/y/tkolleh/hunknotes.nvim)
 - [LaureanoOlocco/reviewboard.nvim](https://github.com/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/stars/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/last-commit/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/commit-activity/y/LaureanoOlocco/reviewboard.nvim)
 - [Sean-Leishman/tuicr-review.nvim](https://github.com/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/stars/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/last-commit/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/commit-activity/y/Sean-Leishman/tuicr-review.nvim)
+- [DiegoSeC/rev.nvim](https://github.com/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/stars/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/last-commit/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/commit-activity/y/DiegoSeC/rev.nvim)
 
 ### git rebase
 

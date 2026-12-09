@@ -134,6 +134,7 @@
 - [snesjhon/mux.nvim](https://github.com/snesjhon/mux.nvim) ![](https://img.shields.io/github/stars/snesjhon/mux.nvim) ![](https://img.shields.io/github/last-commit/snesjhon/mux.nvim) ![](https://img.shields.io/github/commit-activity/y/snesjhon/mux.nvim)
 - [pyeprog/termode.nvim](https://github.com/pyeprog/termode.nvim) ![](https://img.shields.io/github/stars/pyeprog/termode.nvim) ![](https://img.shields.io/github/last-commit/pyeprog/termode.nvim) ![](https://img.shields.io/github/commit-activity/y/pyeprog/termode.nvim)
 - [sin1111yi/terms.nvim](https://github.com/sin1111yi/terms.nvim) ![](https://img.shields.io/github/stars/sin1111yi/terms.nvim) ![](https://img.shields.io/github/last-commit/sin1111yi/terms.nvim) ![](https://img.shields.io/github/commit-activity/y/sin1111yi/terms.nvim)
+- [alexnole/terminaut.nvim](https://github.com/alexnole/terminaut.nvim) ![](https://img.shields.io/github/stars/alexnole/terminaut.nvim) ![](https://img.shields.io/github/last-commit/alexnole/terminaut.nvim) ![](https://img.shields.io/github/commit-activity/y/alexnole/terminaut.nvim)
 
 ### Open
 

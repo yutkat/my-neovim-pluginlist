@@ -103,6 +103,7 @@
 - [dirichy/flash-any-pinyin.nvim](https://github.com/dirichy/flash-any-pinyin.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-pinyin.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-pinyin.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-pinyin.nvim)
 - [dirichy/flash-any-tiger.nvim](https://github.com/dirichy/flash-any-tiger.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-tiger.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-tiger.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-tiger.nvim)
 - [dirichy/flash-any-emoji.nvim](https://github.com/dirichy/flash-any-emoji.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-emoji.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-emoji.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-emoji.nvim)
+- [theBestPatate/squarejump.nvim](https://github.com/theBestPatate/squarejump.nvim) ![](https://img.shields.io/github/stars/theBestPatate/squarejump.nvim) ![](https://img.shields.io/github/last-commit/theBestPatate/squarejump.nvim) ![](https://img.shields.io/github/commit-activity/y/theBestPatate/squarejump.nvim)
 
 ### Horizontal Move
 

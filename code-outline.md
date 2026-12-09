@@ -90,6 +90,7 @@
 - [AgenticTimes/codegraph.nvim](https://github.com/AgenticTimes/codegraph.nvim) ![](https://img.shields.io/github/stars/AgenticTimes/codegraph.nvim) ![](https://img.shields.io/github/last-commit/AgenticTimes/codegraph.nvim) ![](https://img.shields.io/github/commit-activity/y/AgenticTimes/codegraph.nvim)
 - [samirlmahdy/call-hierarchy.nvim](https://github.com/samirlmahdy/call-hierarchy.nvim) ![](https://img.shields.io/github/stars/samirlmahdy/call-hierarchy.nvim) ![](https://img.shields.io/github/last-commit/samirlmahdy/call-hierarchy.nvim) ![](https://img.shields.io/github/commit-activity/y/samirlmahdy/call-hierarchy.nvim)
 - [Matthew-Eucaristo/spoor.nvim](https://github.com/Matthew-Eucaristo/spoor.nvim) ![](https://img.shields.io/github/stars/Matthew-Eucaristo/spoor.nvim) ![](https://img.shields.io/github/last-commit/Matthew-Eucaristo/spoor.nvim) ![](https://img.shields.io/github/commit-activity/y/Matthew-Eucaristo/spoor.nvim)
+- [e82eric/calls.nvim](https://github.com/e82eric/calls.nvim) ![](https://img.shields.io/github/stars/e82eric/calls.nvim) ![](https://img.shields.io/github/last-commit/e82eric/calls.nvim) ![](https://img.shields.io/github/commit-activity/y/e82eric/calls.nvim)
 
 ## Type Hierarchy
 
