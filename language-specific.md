@@ -821,6 +821,7 @@
 
 - [gordoncyu/racket-cover.nvim](https://github.com/gordoncyu/racket-cover.nvim) ![](https://img.shields.io/github/stars/gordoncyu/racket-cover.nvim) ![](https://img.shields.io/github/last-commit/gordoncyu/racket-cover.nvim) ![](https://img.shields.io/github/commit-activity/y/gordoncyu/racket-cover.nvim)
 - [aidil-sekandar/racket-lang.nvim](https://github.com/aidil-sekandar/racket-lang.nvim) ![](https://img.shields.io/github/stars/aidil-sekandar/racket-lang.nvim) ![](https://img.shields.io/github/last-commit/aidil-sekandar/racket-lang.nvim) ![](https://img.shields.io/github/commit-activity/y/aidil-sekandar/racket-lang.nvim)
+- [aidil-sekandar/racket-repl.nvim](https://github.com/aidil-sekandar/racket-repl.nvim) ![](https://img.shields.io/github/stars/aidil-sekandar/racket-repl.nvim) ![](https://img.shields.io/github/last-commit/aidil-sekandar/racket-repl.nvim) ![](https://img.shields.io/github/commit-activity/y/aidil-sekandar/racket-repl.nvim)
 
 ##### Test
 
