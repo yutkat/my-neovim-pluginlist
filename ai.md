@@ -300,6 +300,7 @@
 - [Showwaiyan/antigravity.nvim](https://github.com/Showwaiyan/antigravity.nvim) ![](https://img.shields.io/github/stars/Showwaiyan/antigravity.nvim) ![](https://img.shields.io/github/last-commit/Showwaiyan/antigravity.nvim) ![](https://img.shields.io/github/commit-activity/y/Showwaiyan/antigravity.nvim)
 - [NakLast/antigravity-cli.nvim](https://github.com/NakLast/antigravity-cli.nvim) ![](https://img.shields.io/github/stars/NakLast/antigravity-cli.nvim) ![](https://img.shields.io/github/last-commit/NakLast/antigravity-cli.nvim) ![](https://img.shields.io/github/commit-activity/y/NakLast/antigravity-cli.nvim)
 - [zaucy/agy.nvim](https://github.com/zaucy/agy.nvim) ![](https://img.shields.io/github/stars/zaucy/agy.nvim) ![](https://img.shields.io/github/last-commit/zaucy/agy.nvim) ![](https://img.shields.io/github/commit-activity/y/zaucy/agy.nvim)
+- [LessComplexity/antigravity.nvim](https://github.com/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/stars/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/last-commit/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/commit-activity/y/LessComplexity/antigravity.nvim)
 
 ### Grok
 
@@ -1063,6 +1064,7 @@
 
 - [agent-sh/agnix](https://github.com/agent-sh/agnix) ![](https://img.shields.io/github/stars/agent-sh/agnix) ![](https://img.shields.io/github/last-commit/agent-sh/agnix) ![](https://img.shields.io/github/commit-activity/y/agent-sh/agnix)
 - [harness-lens/harness-lens.nvim](https://github.com/harness-lens/harness-lens.nvim) ![](https://img.shields.io/github/stars/harness-lens/harness-lens.nvim) ![](https://img.shields.io/github/last-commit/harness-lens/harness-lens.nvim) ![](https://img.shields.io/github/commit-activity/y/harness-lens/harness-lens.nvim)
+- [AgenticTimes/nvim-rsi](https://github.com/AgenticTimes/nvim-rsi) ![](https://img.shields.io/github/stars/AgenticTimes/nvim-rsi) ![](https://img.shields.io/github/last-commit/AgenticTimes/nvim-rsi) ![](https://img.shields.io/github/commit-activity/y/AgenticTimes/nvim-rsi)
 
 ### Pi Coding Agent
 
@@ -1445,6 +1447,7 @@
 - [smnatale/remark.nvim](https://github.com/smnatale/remark.nvim) ![](https://img.shields.io/github/stars/smnatale/remark.nvim) ![](https://img.shields.io/github/last-commit/smnatale/remark.nvim) ![](https://img.shields.io/github/commit-activity/y/smnatale/remark.nvim)
 - [JonLD/parley.nvim](https://github.com/JonLD/parley.nvim) ![](https://img.shields.io/github/stars/JonLD/parley.nvim) ![](https://img.shields.io/github/last-commit/JonLD/parley.nvim) ![](https://img.shields.io/github/commit-activity/y/JonLD/parley.nvim)
 - [HershelShah/insight.nvim](https://github.com/HershelShah/insight.nvim) ![](https://img.shields.io/github/stars/HershelShah/insight.nvim) ![](https://img.shields.io/github/last-commit/HershelShah/insight.nvim) ![](https://img.shields.io/github/commit-activity/y/HershelShah/insight.nvim)
+- [kzzis/differ.nvim](https://github.com/kzzis/differ.nvim) ![](https://img.shields.io/github/stars/kzzis/differ.nvim) ![](https://img.shields.io/github/last-commit/kzzis/differ.nvim) ![](https://img.shields.io/github/commit-activity/y/kzzis/differ.nvim)
 
 ## Documentation
 

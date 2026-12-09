@@ -148,6 +148,7 @@
 - [nukkua/petal.nvim](https://github.com/nukkua/petal.nvim) ![](https://img.shields.io/github/stars/nukkua/petal.nvim) ![](https://img.shields.io/github/last-commit/nukkua/petal.nvim) ![](https://img.shields.io/github/commit-activity/y/nukkua/petal.nvim)
 - [AdityaArgadinata/codegit.nvim](https://github.com/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/stars/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/last-commit/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/commit-activity/y/AdityaArgadinata/codegit.nvim)
 - [moriyoshi-kasuga/kiln.nvim](https://github.com/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/stars/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/last-commit/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/commit-activity/y/moriyoshi-kasuga/kiln.nvim)
+- [ttak0422/glyph.nvim](https://github.com/ttak0422/glyph.nvim) ![](https://img.shields.io/github/stars/ttak0422/glyph.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/glyph.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/glyph.nvim)
 
 ### gitui
 
@@ -547,6 +548,7 @@
 - [El-Vitas/review-mode.nvim](https://github.com/El-Vitas/review-mode.nvim) ![](https://img.shields.io/github/stars/El-Vitas/review-mode.nvim) ![](https://img.shields.io/github/last-commit/El-Vitas/review-mode.nvim) ![](https://img.shields.io/github/commit-activity/y/El-Vitas/review-mode.nvim)
 - [tkolleh/hunknotes.nvim](https://github.com/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/stars/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/last-commit/tkolleh/hunknotes.nvim) ![](https://img.shields.io/github/commit-activity/y/tkolleh/hunknotes.nvim)
 - [LaureanoOlocco/reviewboard.nvim](https://github.com/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/stars/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/last-commit/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/commit-activity/y/LaureanoOlocco/reviewboard.nvim)
+- [Sean-Leishman/tuicr-review.nvim](https://github.com/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/stars/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/last-commit/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/commit-activity/y/Sean-Leishman/tuicr-review.nvim)
 
 ### git rebase
 
@@ -773,6 +775,7 @@
 - [whutchinson98/jj-workspaces.nvim](https://github.com/whutchinson98/jj-workspaces.nvim) ![](https://img.shields.io/github/stars/whutchinson98/jj-workspaces.nvim) ![](https://img.shields.io/github/last-commit/whutchinson98/jj-workspaces.nvim) ![](https://img.shields.io/github/commit-activity/y/whutchinson98/jj-workspaces.nvim)
 - [JulienTBoucher/jj-hunk-squash.nvim](https://github.com/JulienTBoucher/jj-hunk-squash.nvim) ![](https://img.shields.io/github/stars/JulienTBoucher/jj-hunk-squash.nvim) ![](https://img.shields.io/github/last-commit/JulienTBoucher/jj-hunk-squash.nvim) ![](https://img.shields.io/github/commit-activity/y/JulienTBoucher/jj-hunk-squash.nvim)
 - [RicardoRyn/jj-squash-hunk.nvim](https://github.com/RicardoRyn/jj-squash-hunk.nvim) ![](https://img.shields.io/github/stars/RicardoRyn/jj-squash-hunk.nvim) ![](https://img.shields.io/github/last-commit/RicardoRyn/jj-squash-hunk.nvim) ![](https://img.shields.io/github/commit-activity/y/RicardoRyn/jj-squash-hunk.nvim)
+- [linyisu/jj-bond.nvim](https://github.com/linyisu/jj-bond.nvim) ![](https://img.shields.io/github/stars/linyisu/jj-bond.nvim) ![](https://img.shields.io/github/last-commit/linyisu/jj-bond.nvim) ![](https://img.shields.io/github/commit-activity/y/linyisu/jj-bond.nvim)
 
 #### diff
 

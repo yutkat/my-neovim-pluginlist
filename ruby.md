@@ -52,6 +52,7 @@
 - [wassimk/ruby-lsp.nvim](https://github.com/wassimk/ruby-lsp.nvim) ![](https://img.shields.io/github/stars/wassimk/ruby-lsp.nvim) ![](https://img.shields.io/github/last-commit/wassimk/ruby-lsp.nvim) ![](https://img.shields.io/github/commit-activity/y/wassimk/ruby-lsp.nvim)
 - [wassimk/rails-fixture-ls.nvim](https://github.com/wassimk/rails-fixture-ls.nvim) ![](https://img.shields.io/github/stars/wassimk/rails-fixture-ls.nvim) ![](https://img.shields.io/github/last-commit/wassimk/rails-fixture-ls.nvim) ![](https://img.shields.io/github/commit-activity/y/wassimk/rails-fixture-ls.nvim)
 - [hrtsx/refract.nvim](https://github.com/hrtsx/refract.nvim) ![](https://img.shields.io/github/stars/hrtsx/refract.nvim) ![](https://img.shields.io/github/last-commit/hrtsx/refract.nvim) ![](https://img.shields.io/github/commit-activity/y/hrtsx/refract.nvim)
+- [gloom-fm/rubycritic.nvim](https://github.com/gloom-fm/rubycritic.nvim) ![](https://img.shields.io/github/stars/gloom-fm/rubycritic.nvim) ![](https://img.shields.io/github/last-commit/gloom-fm/rubycritic.nvim) ![](https://img.shields.io/github/commit-activity/y/gloom-fm/rubycritic.nvim)
 
 ### Debug
 

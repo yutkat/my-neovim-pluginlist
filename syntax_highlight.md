@@ -63,6 +63,7 @@
 ### Delimiter
 
 - [HiPhish/rainbow-delimiters.nvim](https://github.com/HiPhish/rainbow-delimiters.nvim) ![](https://img.shields.io/github/stars/HiPhish/rainbow-delimiters.nvim) ![](https://img.shields.io/github/last-commit/HiPhish/rainbow-delimiters.nvim) ![](https://img.shields.io/github/commit-activity/y/HiPhish/rainbow-delimiters.nvim)
+- [beixiyo/vv-rainbow.nvim](https://github.com/beixiyo/vv-rainbow.nvim) ![](https://img.shields.io/github/stars/beixiyo/vv-rainbow.nvim) ![](https://img.shields.io/github/last-commit/beixiyo/vv-rainbow.nvim) ![](https://img.shields.io/github/commit-activity/y/beixiyo/vv-rainbow.nvim)
 
 ### Arguments
 

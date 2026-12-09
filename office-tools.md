@@ -90,6 +90,7 @@
 - [ResiDev/nvim-tour](https://github.com/ResiDev/nvim-tour) ![](https://img.shields.io/github/stars/ResiDev/nvim-tour) ![](https://img.shields.io/github/last-commit/ResiDev/nvim-tour) ![](https://img.shields.io/github/commit-activity/y/ResiDev/nvim-tour)
 - [git-emran/slides.nvim](https://github.com/git-emran/slides.nvim) ![](https://img.shields.io/github/stars/git-emran/slides.nvim) ![](https://img.shields.io/github/last-commit/git-emran/slides.nvim) ![](https://img.shields.io/github/commit-activity/y/git-emran/slides.nvim)
 - [Eric-the-Geric/presentation.nvim](https://github.com/Eric-the-Geric/presentation.nvim) ![](https://img.shields.io/github/stars/Eric-the-Geric/presentation.nvim) ![](https://img.shields.io/github/last-commit/Eric-the-Geric/presentation.nvim) ![](https://img.shields.io/github/commit-activity/y/Eric-the-Geric/presentation.nvim)
+- [pfesenmeier/slidedeck.nvim](https://github.com/pfesenmeier/slidedeck.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/slidedeck.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/slidedeck.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/slidedeck.nvim)
 
 ### Slidev
 

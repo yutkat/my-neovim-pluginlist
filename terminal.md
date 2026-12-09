@@ -190,6 +190,7 @@
 - [xb-bx/editable-term.nvim](https://github.com/xb-bx/editable-term.nvim) ![](https://img.shields.io/github/stars/xb-bx/editable-term.nvim) ![](https://img.shields.io/github/last-commit/xb-bx/editable-term.nvim) ![](https://img.shields.io/github/commit-activity/y/xb-bx/editable-term.nvim)
 - [kalomak/termio.nvim](https://github.com/kalomak/termio.nvim) ![](https://img.shields.io/github/stars/kalomak/termio.nvim) ![](https://img.shields.io/github/last-commit/kalomak/termio.nvim) ![](https://img.shields.io/github/commit-activity/y/kalomak/termio.nvim)
 - [brookhong/foyer.nvim](https://github.com/brookhong/foyer.nvim) ![](https://img.shields.io/github/stars/brookhong/foyer.nvim) ![](https://img.shields.io/github/last-commit/brookhong/foyer.nvim) ![](https://img.shields.io/github/commit-activity/y/brookhong/foyer.nvim)
+- [yukimemi/noren.nvim](https://github.com/yukimemi/noren.nvim) ![](https://img.shields.io/github/stars/yukimemi/noren.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/noren.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/noren.nvim)
 
 ### Save
 
