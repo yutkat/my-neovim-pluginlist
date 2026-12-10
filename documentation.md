@@ -407,6 +407,7 @@
 - [ttw1018/markdown-preview.nvim](https://github.com/ttw1018/markdown-preview.nvim) ![](https://img.shields.io/github/stars/ttw1018/markdown-preview.nvim) ![](https://img.shields.io/github/last-commit/ttw1018/markdown-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/ttw1018/markdown-preview.nvim)
 - [rogue-sly/inlyne.nvim](https://github.com/rogue-sly/inlyne.nvim) ![](https://img.shields.io/github/stars/rogue-sly/inlyne.nvim) ![](https://img.shields.io/github/last-commit/rogue-sly/inlyne.nvim) ![](https://img.shields.io/github/commit-activity/y/rogue-sly/inlyne.nvim)
 - [tkmpypy/utushi.nvim](https://github.com/tkmpypy/utushi.nvim) ![](https://img.shields.io/github/stars/tkmpypy/utushi.nvim) ![](https://img.shields.io/github/last-commit/tkmpypy/utushi.nvim) ![](https://img.shields.io/github/commit-activity/y/tkmpypy/utushi.nvim)
+- [mbrea-c/docshow.nvim](https://github.com/mbrea-c/docshow.nvim) ![](https://img.shields.io/github/stars/mbrea-c/docshow.nvim) ![](https://img.shields.io/github/last-commit/mbrea-c/docshow.nvim) ![](https://img.shields.io/github/commit-activity/y/mbrea-c/docshow.nvim)
 
 #### Markdown code block
 
@@ -705,6 +706,7 @@
 - [neo-f/beautiful-mermaid.nvim](https://github.com/neo-f/beautiful-mermaid.nvim) ![](https://img.shields.io/github/stars/neo-f/beautiful-mermaid.nvim) ![](https://img.shields.io/github/last-commit/neo-f/beautiful-mermaid.nvim) ![](https://img.shields.io/github/commit-activity/y/neo-f/beautiful-mermaid.nvim)
 - [StudentWeis/render-markdown-mermaid.nvim](https://github.com/StudentWeis/render-markdown-mermaid.nvim) ![](https://img.shields.io/github/stars/StudentWeis/render-markdown-mermaid.nvim) ![](https://img.shields.io/github/last-commit/StudentWeis/render-markdown-mermaid.nvim) ![](https://img.shields.io/github/commit-activity/y/StudentWeis/render-markdown-mermaid.nvim)
 - [ambit418/mermaid-inline.nvim](https://github.com/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/stars/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/last-commit/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/commit-activity/y/ambit418/mermaid-inline.nvim)
+- [goddamnparticle/merma.nvim](https://github.com/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/stars/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/last-commit/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/commit-activity/y/goddamnparticle/merma.nvim)
 
 ### pikchr
 
@@ -783,6 +785,7 @@
 - [pranphy/pamdex.nvim](https://github.com/pranphy/pamdex.nvim) ![](https://img.shields.io/github/stars/pranphy/pamdex.nvim) ![](https://img.shields.io/github/last-commit/pranphy/pamdex.nvim) ![](https://img.shields.io/github/commit-activity/y/pranphy/pamdex.nvim)
 - [StBreuer/docs_dispenser.nvim](https://github.com/StBreuer/docs_dispenser.nvim) ![](https://img.shields.io/github/stars/StBreuer/docs_dispenser.nvim) ![](https://img.shields.io/github/last-commit/StBreuer/docs_dispenser.nvim) ![](https://img.shields.io/github/commit-activity/y/StBreuer/docs_dispenser.nvim)
 - [ciocapiat02/pandoc.nvim](https://github.com/ciocapiat02/pandoc.nvim) ![](https://img.shields.io/github/stars/ciocapiat02/pandoc.nvim) ![](https://img.shields.io/github/last-commit/ciocapiat02/pandoc.nvim) ![](https://img.shields.io/github/commit-activity/y/ciocapiat02/pandoc.nvim)
+- [ansuzgs/pandoc-dispatch.nvim](https://github.com/ansuzgs/pandoc-dispatch.nvim) ![](https://img.shields.io/github/stars/ansuzgs/pandoc-dispatch.nvim) ![](https://img.shields.io/github/last-commit/ansuzgs/pandoc-dispatch.nvim) ![](https://img.shields.io/github/commit-activity/y/ansuzgs/pandoc-dispatch.nvim)
 
 ### Vimdoc
 

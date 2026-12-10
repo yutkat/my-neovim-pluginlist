@@ -641,6 +641,7 @@
 - [CDimonaco/slopsplain.nvim](https://github.com/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/stars/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/last-commit/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/commit-activity/y/CDimonaco/slopsplain.nvim)
 - [zhliau/agent-feed.nvim](https://github.com/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/stars/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/last-commit/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/agent-feed.nvim)
 - [zach-short/agent-status.nvim](https://github.com/zach-short/agent-status.nvim) ![](https://img.shields.io/github/stars/zach-short/agent-status.nvim) ![](https://img.shields.io/github/last-commit/zach-short/agent-status.nvim) ![](https://img.shields.io/github/commit-activity/y/zach-short/agent-status.nvim)
+- [crisecheverria/titan.nvim](https://github.com/crisecheverria/titan.nvim) ![](https://img.shields.io/github/stars/crisecheverria/titan.nvim) ![](https://img.shields.io/github/last-commit/crisecheverria/titan.nvim) ![](https://img.shields.io/github/commit-activity/y/crisecheverria/titan.nvim)
 
 ### Amazon Q
 
@@ -1061,6 +1062,7 @@
 - [jacobandresen/taskbay.nvim](https://github.com/jacobandresen/taskbay.nvim) ![](https://img.shields.io/github/stars/jacobandresen/taskbay.nvim) ![](https://img.shields.io/github/last-commit/jacobandresen/taskbay.nvim) ![](https://img.shields.io/github/commit-activity/y/jacobandresen/taskbay.nvim)
 - [arisros/ytta-porter.nvim](https://github.com/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/stars/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/last-commit/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/commit-activity/y/arisros/ytta-porter.nvim)
 - [pfesenmeier/plex.nvim](https://github.com/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/plex.nvim)
+- [ST3ALT4/wisp.nvim](https://github.com/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/stars/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/last-commit/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/commit-activity/y/ST3ALT4/wisp.nvim)
 
 ### AGENTS.md
 
@@ -1568,6 +1570,7 @@
 - [ryoeuyo/copy-code-location.nvim](https://github.com/ryoeuyo/copy-code-location.nvim) ![](https://img.shields.io/github/stars/ryoeuyo/copy-code-location.nvim) ![](https://img.shields.io/github/last-commit/ryoeuyo/copy-code-location.nvim) ![](https://img.shields.io/github/commit-activity/y/ryoeuyo/copy-code-location.nvim)
 - [calvinchoy/nvim-ask-context](https://github.com/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/stars/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/last-commit/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/commit-activity/y/calvinchoy/nvim-ask-context)
 - [saiashirwad/brief.nvim](https://github.com/saiashirwad/brief.nvim) ![](https://img.shields.io/github/stars/saiashirwad/brief.nvim) ![](https://img.shields.io/github/last-commit/saiashirwad/brief.nvim) ![](https://img.shields.io/github/commit-activity/y/saiashirwad/brief.nvim)
+- [peterstorm/relay.nvim](https://github.com/peterstorm/relay.nvim) ![](https://img.shields.io/github/stars/peterstorm/relay.nvim) ![](https://img.shields.io/github/last-commit/peterstorm/relay.nvim) ![](https://img.shields.io/github/commit-activity/y/peterstorm/relay.nvim)
 
 ## LLM context
 

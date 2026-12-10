@@ -149,6 +149,7 @@
 - [AdityaArgadinata/codegit.nvim](https://github.com/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/stars/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/last-commit/AdityaArgadinata/codegit.nvim) ![](https://img.shields.io/github/commit-activity/y/AdityaArgadinata/codegit.nvim)
 - [moriyoshi-kasuga/kiln.nvim](https://github.com/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/stars/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/last-commit/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/commit-activity/y/moriyoshi-kasuga/kiln.nvim)
 - [ttak0422/glyph.nvim](https://github.com/ttak0422/glyph.nvim) ![](https://img.shields.io/github/stars/ttak0422/glyph.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/glyph.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/glyph.nvim)
+- [FarahaniMehrshad/git-workbench.nvim](https://github.com/FarahaniMehrshad/git-workbench.nvim) ![](https://img.shields.io/github/stars/FarahaniMehrshad/git-workbench.nvim) ![](https://img.shields.io/github/last-commit/FarahaniMehrshad/git-workbench.nvim) ![](https://img.shields.io/github/commit-activity/y/FarahaniMehrshad/git-workbench.nvim)
 
 ### gitui
 
@@ -550,6 +551,7 @@
 - [LaureanoOlocco/reviewboard.nvim](https://github.com/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/stars/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/last-commit/LaureanoOlocco/reviewboard.nvim) ![](https://img.shields.io/github/commit-activity/y/LaureanoOlocco/reviewboard.nvim)
 - [Sean-Leishman/tuicr-review.nvim](https://github.com/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/stars/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/last-commit/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/commit-activity/y/Sean-Leishman/tuicr-review.nvim)
 - [DiegoSeC/rev.nvim](https://github.com/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/stars/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/last-commit/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/commit-activity/y/DiegoSeC/rev.nvim)
+- [julio-Cortes/opendiff.nvim](https://github.com/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/stars/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/last-commit/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/commit-activity/y/julio-Cortes/opendiff.nvim)
 
 ### git rebase
 

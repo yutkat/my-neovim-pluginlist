@@ -202,6 +202,7 @@
 - [Raaghav-Arya/no-comments-please.nvim](https://github.com/Raaghav-Arya/no-comments-please.nvim) ![](https://img.shields.io/github/stars/Raaghav-Arya/no-comments-please.nvim) ![](https://img.shields.io/github/last-commit/Raaghav-Arya/no-comments-please.nvim) ![](https://img.shields.io/github/commit-activity/y/Raaghav-Arya/no-comments-please.nvim)
 - [cutehax0r/hide-comment.nvim](https://github.com/cutehax0r/hide-comment.nvim) ![](https://img.shields.io/github/stars/cutehax0r/hide-comment.nvim) ![](https://img.shields.io/github/last-commit/cutehax0r/hide-comment.nvim) ![](https://img.shields.io/github/commit-activity/y/cutehax0r/hide-comment.nvim)
 - [z1g-zag-zoomer/nvim-comment-hider](https://github.com/z1g-zag-zoomer/nvim-comment-hider) ![](https://img.shields.io/github/stars/z1g-zag-zoomer/nvim-comment-hider) ![](https://img.shields.io/github/last-commit/z1g-zag-zoomer/nvim-comment-hider) ![](https://img.shields.io/github/commit-activity/y/z1g-zag-zoomer/nvim-comment-hider)
+- [dunestorm333/hide-comments.nvim](https://github.com/dunestorm333/hide-comments.nvim) ![](https://img.shields.io/github/stars/dunestorm333/hide-comments.nvim) ![](https://img.shields.io/github/last-commit/dunestorm333/hide-comments.nvim) ![](https://img.shields.io/github/commit-activity/y/dunestorm333/hide-comments.nvim)
 
 ### AI comment
 
