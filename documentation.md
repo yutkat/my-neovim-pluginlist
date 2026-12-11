@@ -862,7 +862,7 @@
 - [merv1n34k/marksetta.nvim](https://github.com/merv1n34k/marksetta.nvim) ![](https://img.shields.io/github/stars/merv1n34k/marksetta.nvim) ![](https://img.shields.io/github/last-commit/merv1n34k/marksetta.nvim) ![](https://img.shields.io/github/commit-activity/y/merv1n34k/marksetta.nvim)
 - [sonv/latex-preview.nvim](https://github.com/sonv/latex-preview.nvim) ![](https://img.shields.io/github/stars/sonv/latex-preview.nvim) ![](https://img.shields.io/github/last-commit/sonv/latex-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/sonv/latex-preview.nvim)
 - [techwizrd/render-latex.nvim](https://github.com/techwizrd/render-latex.nvim) ![](https://img.shields.io/github/stars/techwizrd/render-latex.nvim) ![](https://img.shields.io/github/last-commit/techwizrd/render-latex.nvim) ![](https://img.shields.io/github/commit-activity/y/techwizrd/render-latex.nvim)
-- [AsynchronousAI/nvim-latex](https://github.com/AsynchronousAI/nvim-latex) ![](https://img.shields.io/github/stars/AsynchronousAI/nvim-latex) ![](https://img.shields.io/github/last-commit/AsynchronousAI/nvim-latex) ![](https://img.shields.io/github/commit-activity/y/AsynchronousAI/nvim-latex)
+- [coolpro200021/nvim-latex](https://github.com/coolpro200021/nvim-latex) ![](https://img.shields.io/github/stars/coolpro200021/nvim-latex) ![](https://img.shields.io/github/last-commit/coolpro200021/nvim-latex) ![](https://img.shields.io/github/commit-activity/y/coolpro200021/nvim-latex)
 
 #### Image
 
