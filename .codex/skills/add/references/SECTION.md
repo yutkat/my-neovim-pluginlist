@@ -1397,12 +1397,14 @@
 #### VerBose
 #### Mond
 #### Ruka
+#### Wire
 ## Competitive programming
 ### ACMOJ
 ### Codeforces
 ### Project Euler
 ### Template
 ## Computer science
+### Machine learning
 ## Technical interviews
 ### LeetCode
 ### AtCoder

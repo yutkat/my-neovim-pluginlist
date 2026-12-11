@@ -706,6 +706,7 @@
 - [StudentWeis/render-markdown-mermaid.nvim](https://github.com/StudentWeis/render-markdown-mermaid.nvim) ![](https://img.shields.io/github/stars/StudentWeis/render-markdown-mermaid.nvim) ![](https://img.shields.io/github/last-commit/StudentWeis/render-markdown-mermaid.nvim) ![](https://img.shields.io/github/commit-activity/y/StudentWeis/render-markdown-mermaid.nvim)
 - [ambit418/mermaid-inline.nvim](https://github.com/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/stars/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/last-commit/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/commit-activity/y/ambit418/mermaid-inline.nvim)
 - [goddamnparticle/merma.nvim](https://github.com/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/stars/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/last-commit/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/commit-activity/y/goddamnparticle/merma.nvim)
+- [SpechtLabs/mermaid.nvim](https://github.com/SpechtLabs/mermaid.nvim) ![](https://img.shields.io/github/stars/SpechtLabs/mermaid.nvim) ![](https://img.shields.io/github/last-commit/SpechtLabs/mermaid.nvim) ![](https://img.shields.io/github/commit-activity/y/SpechtLabs/mermaid.nvim)
 
 ### pikchr
 
