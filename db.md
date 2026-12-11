@@ -63,7 +63,6 @@
 - [dizzi1222/dbtui.nvim](https://github.com/dizzi1222/dbtui.nvim) ![](https://img.shields.io/github/stars/dizzi1222/dbtui.nvim) ![](https://img.shields.io/github/last-commit/dizzi1222/dbtui.nvim) ![](https://img.shields.io/github/commit-activity/y/dizzi1222/dbtui.nvim)
 - [lindezhong/dbdash.nvim](https://github.com/lindezhong/dbdash.nvim) ![](https://img.shields.io/github/stars/lindezhong/dbdash.nvim) ![](https://img.shields.io/github/last-commit/lindezhong/dbdash.nvim) ![](https://img.shields.io/github/commit-activity/y/lindezhong/dbdash.nvim)
 - [LucasAVasco/dbms-ui.nvim](https://github.com/LucasAVasco/dbms-ui.nvim) ![](https://img.shields.io/github/stars/LucasAVasco/dbms-ui.nvim) ![](https://img.shields.io/github/last-commit/LucasAVasco/dbms-ui.nvim) ![](https://img.shields.io/github/commit-activity/y/LucasAVasco/dbms-ui.nvim)
-- [vchernetskyi993/dadbod-ui-pickers.nvim](https://github.com/vchernetskyi993/dadbod-ui-pickers.nvim) ![](https://img.shields.io/github/stars/vchernetskyi993/dadbod-ui-pickers.nvim) ![](https://img.shields.io/github/last-commit/vchernetskyi993/dadbod-ui-pickers.nvim) ![](https://img.shields.io/github/commit-activity/y/vchernetskyi993/dadbod-ui-pickers.nvim)
 - [vchernetskyi993/dadbod-usql.nvim](https://github.com/vchernetskyi993/dadbod-usql.nvim) ![](https://img.shields.io/github/stars/vchernetskyi993/dadbod-usql.nvim) ![](https://img.shields.io/github/last-commit/vchernetskyi993/dadbod-usql.nvim) ![](https://img.shields.io/github/commit-activity/y/vchernetskyi993/dadbod-usql.nvim)
 
 ### BigQuery
