@@ -52,6 +52,7 @@
 - [tya5/almanac.nvim](https://github.com/tya5/almanac.nvim) ![](https://img.shields.io/github/stars/tya5/almanac.nvim) ![](https://img.shields.io/github/last-commit/tya5/almanac.nvim) ![](https://img.shields.io/github/commit-activity/y/tya5/almanac.nvim)
 - [atiladefreitas/bloocky](https://github.com/atiladefreitas/bloocky) ![](https://img.shields.io/github/stars/atiladefreitas/bloocky) ![](https://img.shields.io/github/last-commit/atiladefreitas/bloocky) ![](https://img.shields.io/github/commit-activity/y/atiladefreitas/bloocky)
 - [skanehira/google-calendar.nvim](https://github.com/skanehira/google-calendar.nvim) ![](https://img.shields.io/github/stars/skanehira/google-calendar.nvim) ![](https://img.shields.io/github/last-commit/skanehira/google-calendar.nvim) ![](https://img.shields.io/github/commit-activity/y/skanehira/google-calendar.nvim)
+- [jhimcras/calendric.nvim](https://github.com/jhimcras/calendric.nvim) ![](https://img.shields.io/github/stars/jhimcras/calendric.nvim) ![](https://img.shields.io/github/last-commit/jhimcras/calendric.nvim) ![](https://img.shields.io/github/commit-activity/y/jhimcras/calendric.nvim)
 
 ## MS Word
 
@@ -91,6 +92,7 @@
 - [git-emran/slides.nvim](https://github.com/git-emran/slides.nvim) ![](https://img.shields.io/github/stars/git-emran/slides.nvim) ![](https://img.shields.io/github/last-commit/git-emran/slides.nvim) ![](https://img.shields.io/github/commit-activity/y/git-emran/slides.nvim)
 - [Eric-the-Geric/presentation.nvim](https://github.com/Eric-the-Geric/presentation.nvim) ![](https://img.shields.io/github/stars/Eric-the-Geric/presentation.nvim) ![](https://img.shields.io/github/last-commit/Eric-the-Geric/presentation.nvim) ![](https://img.shields.io/github/commit-activity/y/Eric-the-Geric/presentation.nvim)
 - [pfesenmeier/slidedeck.nvim](https://github.com/pfesenmeier/slidedeck.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/slidedeck.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/slidedeck.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/slidedeck.nvim)
+- [aguiar-arthur/org-present.nvim](https://github.com/aguiar-arthur/org-present.nvim) ![](https://img.shields.io/github/stars/aguiar-arthur/org-present.nvim) ![](https://img.shields.io/github/last-commit/aguiar-arthur/org-present.nvim) ![](https://img.shields.io/github/commit-activity/y/aguiar-arthur/org-present.nvim)
 
 ### Slidev
 

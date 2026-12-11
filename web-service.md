@@ -401,6 +401,7 @@
 ### pastebin
 
 - [KoolieAid/pastevim.nvim](https://github.com/KoolieAid/pastevim.nvim) ![](https://img.shields.io/github/stars/KoolieAid/pastevim.nvim) ![](https://img.shields.io/github/last-commit/KoolieAid/pastevim.nvim) ![](https://img.shields.io/github/commit-activity/y/KoolieAid/pastevim.nvim)
+- [lleixat/privatebin.nvim](https://github.com/lleixat/privatebin.nvim) ![](https://img.shields.io/github/stars/lleixat/privatebin.nvim) ![](https://img.shields.io/github/last-commit/lleixat/privatebin.nvim) ![](https://img.shields.io/github/commit-activity/y/lleixat/privatebin.nvim)
 
 ### Meilisearch
 
