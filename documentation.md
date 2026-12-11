@@ -412,7 +412,6 @@
 #### Markdown code block
 
 - [AckslD/nvim-FeMaco.lua](https://github.com/AckslD/nvim-FeMaco.lua) ![](https://img.shields.io/github/stars/AckslD/nvim-FeMaco.lua) ![](https://img.shields.io/github/last-commit/AckslD/nvim-FeMaco.lua) ![](https://img.shields.io/github/commit-activity/y/AckslD/nvim-FeMaco.lua)
-- [chip/telescope-code-fence.nvim](https://github.com/chip/telescope-code-fence.nvim) ![](https://img.shields.io/github/stars/chip/telescope-code-fence.nvim) ![](https://img.shields.io/github/last-commit/chip/telescope-code-fence.nvim) ![](https://img.shields.io/github/commit-activity/y/chip/telescope-code-fence.nvim)
 - [jbyuki/carrot.nvim](https://github.com/jbyuki/carrot.nvim) ![](https://img.shields.io/github/stars/jbyuki/carrot.nvim) ![](https://img.shields.io/github/last-commit/jbyuki/carrot.nvim) ![](https://img.shields.io/github/commit-activity/y/jbyuki/carrot.nvim)
 - [Mr-Destructive/markrunner.nvim](https://github.com/Mr-Destructive/markrunner.nvim) ![](https://img.shields.io/github/stars/Mr-Destructive/markrunner.nvim) ![](https://img.shields.io/github/last-commit/Mr-Destructive/markrunner.nvim) ![](https://img.shields.io/github/commit-activity/y/Mr-Destructive/markrunner.nvim)
 - [kokardy/md-codeblock-loader.nvim](https://github.com/kokardy/md-codeblock-loader.nvim) ![](https://img.shields.io/github/stars/kokardy/md-codeblock-loader.nvim) ![](https://img.shields.io/github/last-commit/kokardy/md-codeblock-loader.nvim) ![](https://img.shields.io/github/commit-activity/y/kokardy/md-codeblock-loader.nvim)
@@ -863,7 +862,7 @@
 - [merv1n34k/marksetta.nvim](https://github.com/merv1n34k/marksetta.nvim) ![](https://img.shields.io/github/stars/merv1n34k/marksetta.nvim) ![](https://img.shields.io/github/last-commit/merv1n34k/marksetta.nvim) ![](https://img.shields.io/github/commit-activity/y/merv1n34k/marksetta.nvim)
 - [sonv/latex-preview.nvim](https://github.com/sonv/latex-preview.nvim) ![](https://img.shields.io/github/stars/sonv/latex-preview.nvim) ![](https://img.shields.io/github/last-commit/sonv/latex-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/sonv/latex-preview.nvim)
 - [techwizrd/render-latex.nvim](https://github.com/techwizrd/render-latex.nvim) ![](https://img.shields.io/github/stars/techwizrd/render-latex.nvim) ![](https://img.shields.io/github/last-commit/techwizrd/render-latex.nvim) ![](https://img.shields.io/github/commit-activity/y/techwizrd/render-latex.nvim)
-- [AsynchronousAI/nvim-latex](https://github.com/AsynchronousAI/nvim-latex) ![](https://img.shields.io/github/stars/AsynchronousAI/nvim-latex) ![](https://img.shields.io/github/last-commit/AsynchronousAI/nvim-latex) ![](https://img.shields.io/github/commit-activity/y/AsynchronousAI/nvim-latex)
+- [coolpro200021/nvim-latex](https://github.com/coolpro200021/nvim-latex) ![](https://img.shields.io/github/stars/coolpro200021/nvim-latex) ![](https://img.shields.io/github/last-commit/coolpro200021/nvim-latex) ![](https://img.shields.io/github/commit-activity/y/coolpro200021/nvim-latex)
 
 #### Image
 
