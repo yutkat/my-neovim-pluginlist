@@ -357,6 +357,7 @@
 - [CAMELNINJA/rex.nvim](https://github.com/CAMELNINJA/rex.nvim) ![](https://img.shields.io/github/stars/CAMELNINJA/rex.nvim) ![](https://img.shields.io/github/last-commit/CAMELNINJA/rex.nvim) ![](https://img.shields.io/github/commit-activity/y/CAMELNINJA/rex.nvim)
 - [IloveNooodles/rex-navigator.nvim](https://github.com/IloveNooodles/rex-navigator.nvim) ![](https://img.shields.io/github/stars/IloveNooodles/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/IloveNooodles/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/IloveNooodles/rex-navigator.nvim)
 - [airRnot1106/rex-status.nvim](https://github.com/airRnot1106/rex-status.nvim) ![](https://img.shields.io/github/stars/airRnot1106/rex-status.nvim) ![](https://img.shields.io/github/last-commit/airRnot1106/rex-status.nvim) ![](https://img.shields.io/github/commit-activity/y/airRnot1106/rex-status.nvim)
+- [diwash007/rex-nav.nvim](https://github.com/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/stars/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/diwash007/rex-nav.nvim)
 
 ### Infra
 

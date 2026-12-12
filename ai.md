@@ -1335,6 +1335,7 @@
 - [zhliau/codecompanion-notify.nvim](https://github.com/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/stars/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/last-commit/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/codecompanion-notify.nvim)
 - [malibu-integrations/codecompanion-malibu.nvim](https://github.com/malibu-integrations/codecompanion-malibu.nvim) ![](https://img.shields.io/github/stars/malibu-integrations/codecompanion-malibu.nvim) ![](https://img.shields.io/github/last-commit/malibu-integrations/codecompanion-malibu.nvim) ![](https://img.shields.io/github/commit-activity/y/malibu-integrations/codecompanion-malibu.nvim)
 - [yongLivelo/codecompanion-agents.nvim](https://github.com/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/stars/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/last-commit/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/commit-activity/y/yongLivelo/codecompanion-agents.nvim)
+- [BF16-AI/codecompanion-bf16.nvim](https://github.com/BF16-AI/codecompanion-bf16.nvim) ![](https://img.shields.io/github/stars/BF16-AI/codecompanion-bf16.nvim) ![](https://img.shields.io/github/last-commit/BF16-AI/codecompanion-bf16.nvim) ![](https://img.shields.io/github/commit-activity/y/BF16-AI/codecompanion-bf16.nvim)
 
 ### GitLab Guo
 

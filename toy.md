@@ -138,6 +138,7 @@
 
 - [kiyoon/nvim-hand-gesture](https://github.com/kiyoon/nvim-hand-gesture) ![](https://img.shields.io/github/stars/kiyoon/nvim-hand-gesture) ![](https://img.shields.io/github/last-commit/kiyoon/nvim-hand-gesture) ![](https://img.shields.io/github/commit-activity/y/kiyoon/nvim-hand-gesture)
 - [duncanlutz/smack.nvim](https://github.com/duncanlutz/smack.nvim) ![](https://img.shields.io/github/stars/duncanlutz/smack.nvim) ![](https://img.shields.io/github/last-commit/duncanlutz/smack.nvim) ![](https://img.shields.io/github/commit-activity/y/duncanlutz/smack.nvim)
+- [stasontorr-oss/six-seven.nvim](https://github.com/stasontorr-oss/six-seven.nvim) ![](https://img.shields.io/github/stars/stasontorr-oss/six-seven.nvim) ![](https://img.shields.io/github/last-commit/stasontorr-oss/six-seven.nvim) ![](https://img.shields.io/github/commit-activity/y/stasontorr-oss/six-seven.nvim)
 
 ### Weather
 
