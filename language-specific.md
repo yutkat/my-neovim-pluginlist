@@ -290,6 +290,7 @@
 - [benomahony/ziglings.nvim](https://github.com/benomahony/ziglings.nvim) ![](https://img.shields.io/github/stars/benomahony/ziglings.nvim) ![](https://img.shields.io/github/last-commit/benomahony/ziglings.nvim) ![](https://img.shields.io/github/commit-activity/y/benomahony/ziglings.nvim)
 - [CWood-sdf/zigthing.nvim](https://github.com/CWood-sdf/zigthing.nvim) ![](https://img.shields.io/github/stars/CWood-sdf/zigthing.nvim) ![](https://img.shields.io/github/last-commit/CWood-sdf/zigthing.nvim) ![](https://img.shields.io/github/commit-activity/y/CWood-sdf/zigthing.nvim)
 - [jinzhongjia/zig-analyzer.nvim](https://github.com/jinzhongjia/zig-analyzer.nvim) ![](https://img.shields.io/github/stars/jinzhongjia/zig-analyzer.nvim) ![](https://img.shields.io/github/last-commit/jinzhongjia/zig-analyzer.nvim) ![](https://img.shields.io/github/commit-activity/y/jinzhongjia/zig-analyzer.nvim)
+- [eddygarcas/zig-did-you-mean.nvim](https://github.com/eddygarcas/zig-did-you-mean.nvim) ![](https://img.shields.io/github/stars/eddygarcas/zig-did-you-mean.nvim) ![](https://img.shields.io/github/last-commit/eddygarcas/zig-did-you-mean.nvim) ![](https://img.shields.io/github/commit-activity/y/eddygarcas/zig-did-you-mean.nvim)
 
 #### Nix
 

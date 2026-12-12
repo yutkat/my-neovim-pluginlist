@@ -499,6 +499,7 @@
 - [PedroPM-775/lumen.nvim](https://github.com/PedroPM-775/lumen.nvim) ![](https://img.shields.io/github/stars/PedroPM-775/lumen.nvim) ![](https://img.shields.io/github/last-commit/PedroPM-775/lumen.nvim) ![](https://img.shields.io/github/commit-activity/y/PedroPM-775/lumen.nvim)
 - [MasterTemple/hindsight.nvim](https://github.com/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/stars/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/hindsight.nvim)
 - [tea-baron/differentiator.nvim](https://github.com/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/stars/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/differentiator.nvim)
+- [darfire/rediff.nvim](https://github.com/darfire/rediff.nvim) ![](https://img.shields.io/github/stars/darfire/rediff.nvim) ![](https://img.shields.io/github/last-commit/darfire/rediff.nvim) ![](https://img.shields.io/github/commit-activity/y/darfire/rediff.nvim)
 
 #### image diff
 
@@ -552,6 +553,7 @@
 - [Sean-Leishman/tuicr-review.nvim](https://github.com/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/stars/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/last-commit/Sean-Leishman/tuicr-review.nvim) ![](https://img.shields.io/github/commit-activity/y/Sean-Leishman/tuicr-review.nvim)
 - [DiegoSeC/rev.nvim](https://github.com/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/stars/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/last-commit/DiegoSeC/rev.nvim) ![](https://img.shields.io/github/commit-activity/y/DiegoSeC/rev.nvim)
 - [julio-Cortes/opendiff.nvim](https://github.com/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/stars/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/last-commit/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/commit-activity/y/julio-Cortes/opendiff.nvim)
+- [darfire/xamine.nvim](https://github.com/darfire/xamine.nvim) ![](https://img.shields.io/github/stars/darfire/xamine.nvim) ![](https://img.shields.io/github/last-commit/darfire/xamine.nvim) ![](https://img.shields.io/github/commit-activity/y/darfire/xamine.nvim)
 
 ### git rebase
 
@@ -743,6 +745,7 @@
 - [suraj16thjan/gitsmith.nvim](https://github.com/suraj16thjan/gitsmith.nvim) ![](https://img.shields.io/github/stars/suraj16thjan/gitsmith.nvim) ![](https://img.shields.io/github/last-commit/suraj16thjan/gitsmith.nvim) ![](https://img.shields.io/github/commit-activity/y/suraj16thjan/gitsmith.nvim)
 - [yelog/igit.nvim](https://github.com/yelog/igit.nvim) ![](https://img.shields.io/github/stars/yelog/igit.nvim) ![](https://img.shields.io/github/last-commit/yelog/igit.nvim) ![](https://img.shields.io/github/commit-activity/y/yelog/igit.nvim)
 - [JosefLundqvist/ziggity.nvim](https://github.com/JosefLundqvist/ziggity.nvim) ![](https://img.shields.io/github/stars/JosefLundqvist/ziggity.nvim) ![](https://img.shields.io/github/last-commit/JosefLundqvist/ziggity.nvim) ![](https://img.shields.io/github/commit-activity/y/JosefLundqvist/ziggity.nvim)
+- [alexnakagama/branchy.nvim](https://github.com/alexnakagama/branchy.nvim) ![](https://img.shields.io/github/stars/alexnakagama/branchy.nvim) ![](https://img.shields.io/github/last-commit/alexnakagama/branchy.nvim) ![](https://img.shields.io/github/commit-activity/y/alexnakagama/branchy.nvim)
 
 ## Darcs
 

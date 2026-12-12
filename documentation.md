@@ -139,6 +139,8 @@
 - [rsmenon/inline-review.nvim](https://github.com/rsmenon/inline-review.nvim) ![](https://img.shields.io/github/stars/rsmenon/inline-review.nvim) ![](https://img.shields.io/github/last-commit/rsmenon/inline-review.nvim) ![](https://img.shields.io/github/commit-activity/y/rsmenon/inline-review.nvim)
 - [WKDSteve/markdown.nvim](https://github.com/WKDSteve/markdown.nvim) ![](https://img.shields.io/github/stars/WKDSteve/markdown.nvim) ![](https://img.shields.io/github/last-commit/WKDSteve/markdown.nvim) ![](https://img.shields.io/github/commit-activity/y/WKDSteve/markdown.nvim)
 - [denilson020898/markpreview.nvim](https://github.com/denilson020898/markpreview.nvim) ![](https://img.shields.io/github/stars/denilson020898/markpreview.nvim) ![](https://img.shields.io/github/last-commit/denilson020898/markpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/denilson020898/markpreview.nvim)
+- [paulpage/md-utils.nvim](https://github.com/paulpage/md-utils.nvim) ![](https://img.shields.io/github/stars/paulpage/md-utils.nvim) ![](https://img.shields.io/github/last-commit/paulpage/md-utils.nvim) ![](https://img.shields.io/github/commit-activity/y/paulpage/md-utils.nvim)
+- [simplesaurus/simplesaurus.nvim](https://github.com/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/stars/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/last-commit/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/commit-activity/y/simplesaurus/simplesaurus.nvim)
 
 #### Markdown link
 

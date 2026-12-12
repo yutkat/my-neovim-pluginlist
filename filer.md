@@ -297,6 +297,7 @@
 - [statiolake/nvim-tree-ui.devhub](https://github.com/statiolake/nvim-tree-ui.devhub) ![](https://img.shields.io/github/stars/statiolake/nvim-tree-ui.devhub) ![](https://img.shields.io/github/last-commit/statiolake/nvim-tree-ui.devhub) ![](https://img.shields.io/github/commit-activity/y/statiolake/nvim-tree-ui.devhub)
 - [aferro-dev/nvim-pathfinder](https://github.com/aferro-dev/nvim-pathfinder) ![](https://img.shields.io/github/stars/aferro-dev/nvim-pathfinder) ![](https://img.shields.io/github/last-commit/aferro-dev/nvim-pathfinder) ![](https://img.shields.io/github/commit-activity/y/aferro-dev/nvim-pathfinder)
 - [nyatsui/luafx.nvim](https://github.com/nyatsui/luafx.nvim) ![](https://img.shields.io/github/stars/nyatsui/luafx.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/luafx.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/luafx.nvim)
+- [tyzerrr/sap.nvim](https://github.com/tyzerrr/sap.nvim) ![](https://img.shields.io/github/stars/tyzerrr/sap.nvim) ![](https://img.shields.io/github/last-commit/tyzerrr/sap.nvim) ![](https://img.shields.io/github/commit-activity/y/tyzerrr/sap.nvim)
 
 ### File rename
 
