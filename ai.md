@@ -1334,6 +1334,8 @@
 - [kissyagni/codecompanion-titlestring.nvim](https://github.com/kissyagni/codecompanion-titlestring.nvim) ![](https://img.shields.io/github/stars/kissyagni/codecompanion-titlestring.nvim) ![](https://img.shields.io/github/last-commit/kissyagni/codecompanion-titlestring.nvim) ![](https://img.shields.io/github/commit-activity/y/kissyagni/codecompanion-titlestring.nvim)
 - [double12gzh/cc-workspace.nvim](https://github.com/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/stars/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/last-commit/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/commit-activity/y/double12gzh/cc-workspace.nvim)
 - [zhliau/codecompanion-notify.nvim](https://github.com/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/stars/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/last-commit/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/codecompanion-notify.nvim)
+- [malibu-integrations/codecompanion-malibu.nvim](https://github.com/malibu-integrations/codecompanion-malibu.nvim) ![](https://img.shields.io/github/stars/malibu-integrations/codecompanion-malibu.nvim) ![](https://img.shields.io/github/last-commit/malibu-integrations/codecompanion-malibu.nvim) ![](https://img.shields.io/github/commit-activity/y/malibu-integrations/codecompanion-malibu.nvim)
+- [yongLivelo/codecompanion-agents.nvim](https://github.com/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/stars/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/last-commit/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/commit-activity/y/yongLivelo/codecompanion-agents.nvim)
 
 ### GitLab Guo
 
@@ -1451,6 +1453,7 @@
 - [JonLD/parley.nvim](https://github.com/JonLD/parley.nvim) ![](https://img.shields.io/github/stars/JonLD/parley.nvim) ![](https://img.shields.io/github/last-commit/JonLD/parley.nvim) ![](https://img.shields.io/github/commit-activity/y/JonLD/parley.nvim)
 - [HershelShah/insight.nvim](https://github.com/HershelShah/insight.nvim) ![](https://img.shields.io/github/stars/HershelShah/insight.nvim) ![](https://img.shields.io/github/last-commit/HershelShah/insight.nvim) ![](https://img.shields.io/github/commit-activity/y/HershelShah/insight.nvim)
 - [kzzis/differ.nvim](https://github.com/kzzis/differ.nvim) ![](https://img.shields.io/github/stars/kzzis/differ.nvim) ![](https://img.shields.io/github/last-commit/kzzis/differ.nvim) ![](https://img.shields.io/github/commit-activity/y/kzzis/differ.nvim)
+- [LucasAVasco/punctilious-ai.nvim](https://github.com/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/stars/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/last-commit/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/LucasAVasco/punctilious-ai.nvim)
 
 ## Documentation
 

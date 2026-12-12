@@ -256,12 +256,14 @@
     - [VerBose](#verbose)
     - [Mond](#mond)
     - [Ruka](#ruka)
+    - [Wire](#wire)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
   - [Project Euler](#project-euler)
   - [Template](#template)
 - [Computer science](#computer-science)
+  - [Machine learning](#machine-learning)
 - [Technical interviews](#technical-interviews)
   - [LeetCode](#leetcode)
   - [AtCoder](#atcoder)
@@ -488,6 +490,7 @@
 - [AdeAttwood/nrepl.nvim](https://github.com/AdeAttwood/nrepl.nvim) ![](https://img.shields.io/github/stars/AdeAttwood/nrepl.nvim) ![](https://img.shields.io/github/last-commit/AdeAttwood/nrepl.nvim) ![](https://img.shields.io/github/commit-activity/y/AdeAttwood/nrepl.nvim)
 - [PaterJason/nvim-nrepl](https://github.com/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/stars/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/last-commit/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/commit-activity/y/PaterJason/nvim-nrepl)
 - [dkarvik/campfire.nvim](https://github.com/dkarvik/campfire.nvim) ![](https://img.shields.io/github/stars/dkarvik/campfire.nvim) ![](https://img.shields.io/github/last-commit/dkarvik/campfire.nvim) ![](https://img.shields.io/github/commit-activity/y/dkarvik/campfire.nvim)
+- [bbatsov/cider.nvim](https://github.com/bbatsov/cider.nvim) ![](https://img.shields.io/github/stars/bbatsov/cider.nvim) ![](https://img.shields.io/github/last-commit/bbatsov/cider.nvim) ![](https://img.shields.io/github/commit-activity/y/bbatsov/cider.nvim)
 
 ##### test
 
@@ -1439,6 +1442,10 @@
 
 - [ruka-lang/ruka.nvim](https://github.com/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/stars/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/last-commit/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/commit-activity/y/ruka-lang/ruka.nvim)
 
+#### Wire
+
+- [wire-lang/wire.nvim](https://github.com/wire-lang/wire.nvim) ![](https://img.shields.io/github/stars/wire-lang/wire.nvim) ![](https://img.shields.io/github/last-commit/wire-lang/wire.nvim) ![](https://img.shields.io/github/commit-activity/y/wire-lang/wire.nvim)
+
 ## Competitive programming
 
 - [dchinmay2/cphelper.nvim](https://github.com/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/stars/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/last-commit/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/commit-activity/y/dchinmay2/cphelper.nvim)
@@ -1491,6 +1498,10 @@
 - [sportshead/cie.nvim](https://github.com/sportshead/cie.nvim) ![](https://img.shields.io/github/stars/sportshead/cie.nvim) ![](https://img.shields.io/github/last-commit/sportshead/cie.nvim) ![](https://img.shields.io/github/commit-activity/y/sportshead/cie.nvim)
 - [den-tanui/kata.nvim](https://github.com/den-tanui/kata.nvim) ![](https://img.shields.io/github/stars/den-tanui/kata.nvim) ![](https://img.shields.io/github/last-commit/den-tanui/kata.nvim) ![](https://img.shields.io/github/commit-activity/y/den-tanui/kata.nvim)
 - [bemulima/codechuman.nvim](https://github.com/bemulima/codechuman.nvim) ![](https://img.shields.io/github/stars/bemulima/codechuman.nvim) ![](https://img.shields.io/github/last-commit/bemulima/codechuman.nvim) ![](https://img.shields.io/github/commit-activity/y/bemulima/codechuman.nvim)
+
+### Machine learning
+
+- [nabii-nguyenn213/deepml.nvim](https://github.com/nabii-nguyenn213/deepml.nvim) ![](https://img.shields.io/github/stars/nabii-nguyenn213/deepml.nvim) ![](https://img.shields.io/github/last-commit/nabii-nguyenn213/deepml.nvim) ![](https://img.shields.io/github/commit-activity/y/nabii-nguyenn213/deepml.nvim)
 
 ## Technical interviews
 

@@ -120,6 +120,7 @@
 - [sh1Nome/yank-file-path.nvim](https://github.com/sh1Nome/yank-file-path.nvim) ![](https://img.shields.io/github/stars/sh1Nome/yank-file-path.nvim) ![](https://img.shields.io/github/last-commit/sh1Nome/yank-file-path.nvim) ![](https://img.shields.io/github/commit-activity/y/sh1Nome/yank-file-path.nvim)
 - [MasterTemple/pathkit.nvim](https://github.com/MasterTemple/pathkit.nvim) ![](https://img.shields.io/github/stars/MasterTemple/pathkit.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/pathkit.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/pathkit.nvim)
 - [lucasgrvarela/pathpick.nvim](https://github.com/lucasgrvarela/pathpick.nvim) ![](https://img.shields.io/github/stars/lucasgrvarela/pathpick.nvim) ![](https://img.shields.io/github/last-commit/lucasgrvarela/pathpick.nvim) ![](https://img.shields.io/github/commit-activity/y/lucasgrvarela/pathpick.nvim)
+- [westend-hideout/westend.nvim](https://github.com/westend-hideout/westend.nvim) ![](https://img.shields.io/github/stars/westend-hideout/westend.nvim) ![](https://img.shields.io/github/last-commit/westend-hideout/westend.nvim) ![](https://img.shields.io/github/commit-activity/y/westend-hideout/westend.nvim)
 
 ### Register Selector
 
