@@ -1400,6 +1400,7 @@
 - [gureckis/overlai.nvim](https://github.com/gureckis/overlai.nvim) ![](https://img.shields.io/github/stars/gureckis/overlai.nvim) ![](https://img.shields.io/github/last-commit/gureckis/overlai.nvim) ![](https://img.shields.io/github/commit-activity/y/gureckis/overlai.nvim)
 - [Sammybro11/critic.nvim](https://github.com/Sammybro11/critic.nvim) ![](https://img.shields.io/github/stars/Sammybro11/critic.nvim) ![](https://img.shields.io/github/last-commit/Sammybro11/critic.nvim) ![](https://img.shields.io/github/commit-activity/y/Sammybro11/critic.nvim)
 - [sorcererdev/sorcerer.nvim](https://github.com/sorcererdev/sorcerer.nvim) ![](https://img.shields.io/github/stars/sorcererdev/sorcerer.nvim) ![](https://img.shields.io/github/last-commit/sorcererdev/sorcerer.nvim) ![](https://img.shields.io/github/commit-activity/y/sorcererdev/sorcerer.nvim)
+- [IlyasYOY/agent-review.nvim](https://github.com/IlyasYOY/agent-review.nvim) ![](https://img.shields.io/github/stars/IlyasYOY/agent-review.nvim) ![](https://img.shields.io/github/last-commit/IlyasYOY/agent-review.nvim) ![](https://img.shields.io/github/commit-activity/y/IlyasYOY/agent-review.nvim)
 
 ### crit
 
