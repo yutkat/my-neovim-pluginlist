@@ -71,6 +71,7 @@
 - [willyelm/clasp.nvim](https://github.com/willyelm/clasp.nvim) ![](https://img.shields.io/github/stars/willyelm/clasp.nvim) ![](https://img.shields.io/github/last-commit/willyelm/clasp.nvim) ![](https://img.shields.io/github/commit-activity/y/willyelm/clasp.nvim)
 - [Jacky-Lzx/pairs.nvim](https://github.com/Jacky-Lzx/pairs.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/pairs.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/pairs.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/pairs.nvim)
 - [Imngzx/futa-ri.nvim](https://github.com/Imngzx/futa-ri.nvim) ![](https://img.shields.io/github/stars/Imngzx/futa-ri.nvim) ![](https://img.shields.io/github/last-commit/Imngzx/futa-ri.nvim) ![](https://img.shields.io/github/commit-activity/y/Imngzx/futa-ri.nvim)
+- [Muecheack/smart-curly-braces.nvim](https://github.com/Muecheack/smart-curly-braces.nvim) ![](https://img.shields.io/github/stars/Muecheack/smart-curly-braces.nvim) ![](https://img.shields.io/github/last-commit/Muecheack/smart-curly-braces.nvim) ![](https://img.shields.io/github/commit-activity/y/Muecheack/smart-curly-braces.nvim)
 
 ### escape pairs
 

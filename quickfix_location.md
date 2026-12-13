@@ -71,6 +71,7 @@
 - [leolaurindo/quickfix-persist.nvim](https://github.com/leolaurindo/quickfix-persist.nvim) ![](https://img.shields.io/github/stars/leolaurindo/quickfix-persist.nvim) ![](https://img.shields.io/github/last-commit/leolaurindo/quickfix-persist.nvim) ![](https://img.shields.io/github/commit-activity/y/leolaurindo/quickfix-persist.nvim)
 - [donatomartin/qfedit.nvim](https://github.com/donatomartin/qfedit.nvim) ![](https://img.shields.io/github/stars/donatomartin/qfedit.nvim) ![](https://img.shields.io/github/last-commit/donatomartin/qfedit.nvim) ![](https://img.shields.io/github/commit-activity/y/donatomartin/qfedit.nvim)
 - [rashedInt32/quilt.nvim](https://github.com/rashedInt32/quilt.nvim) ![](https://img.shields.io/github/stars/rashedInt32/quilt.nvim) ![](https://img.shields.io/github/last-commit/rashedInt32/quilt.nvim) ![](https://img.shields.io/github/commit-activity/y/rashedInt32/quilt.nvim)
+- [Luks17/qfloat.nvim](https://github.com/Luks17/qfloat.nvim) ![](https://img.shields.io/github/stars/Luks17/qfloat.nvim) ![](https://img.shields.io/github/last-commit/Luks17/qfloat.nvim) ![](https://img.shields.io/github/commit-activity/y/Luks17/qfloat.nvim)
 
 ## Location
 
