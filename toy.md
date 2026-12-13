@@ -131,6 +131,7 @@
 - [andradev-io/nvim-skill-arcade](https://github.com/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/stars/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/last-commit/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/commit-activity/y/andradev-io/nvim-skill-arcade)
 - [turbogoomba/vimtrain.nvim](https://github.com/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/stars/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/last-commit/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/commit-activity/y/turbogoomba/vimtrain.nvim)
 - [mmarinovic/wov.nvim](https://github.com/mmarinovic/wov.nvim) ![](https://img.shields.io/github/stars/mmarinovic/wov.nvim) ![](https://img.shields.io/github/last-commit/mmarinovic/wov.nvim) ![](https://img.shields.io/github/commit-activity/y/mmarinovic/wov.nvim)
+- [jaipandya/vimninja.nvim](https://github.com/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/stars/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/last-commit/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/commit-activity/y/jaipandya/vimninja.nvim)
 
 ### Turing path
 

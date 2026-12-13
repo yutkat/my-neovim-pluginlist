@@ -1454,6 +1454,7 @@
 - [HershelShah/insight.nvim](https://github.com/HershelShah/insight.nvim) ![](https://img.shields.io/github/stars/HershelShah/insight.nvim) ![](https://img.shields.io/github/last-commit/HershelShah/insight.nvim) ![](https://img.shields.io/github/commit-activity/y/HershelShah/insight.nvim)
 - [kzzis/differ.nvim](https://github.com/kzzis/differ.nvim) ![](https://img.shields.io/github/stars/kzzis/differ.nvim) ![](https://img.shields.io/github/last-commit/kzzis/differ.nvim) ![](https://img.shields.io/github/commit-activity/y/kzzis/differ.nvim)
 - [LucasAVasco/punctilious-ai.nvim](https://github.com/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/stars/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/last-commit/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/LucasAVasco/punctilious-ai.nvim)
+- [therestlesscat/agent-review.nvim](https://github.com/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/stars/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/last-commit/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/commit-activity/y/therestlesscat/agent-review.nvim)
 
 ## Documentation
 

@@ -110,6 +110,7 @@
 - [todesking/telescope-highlight-common-prefix.nvim](https://github.com/todesking/telescope-highlight-common-prefix.nvim) ![](https://img.shields.io/github/stars/todesking/telescope-highlight-common-prefix.nvim) ![](https://img.shields.io/github/last-commit/todesking/telescope-highlight-common-prefix.nvim) ![](https://img.shields.io/github/commit-activity/y/todesking/telescope-highlight-common-prefix.nvim)
 - [DomizianoScarcelli/metascope.nvim](https://github.com/DomizianoScarcelli/metascope.nvim) ![](https://img.shields.io/github/stars/DomizianoScarcelli/metascope.nvim) ![](https://img.shields.io/github/last-commit/DomizianoScarcelli/metascope.nvim) ![](https://img.shields.io/github/commit-activity/y/DomizianoScarcelli/metascope.nvim)
 - [tox2ik/genja-finder.nvim](https://github.com/tox2ik/genja-finder.nvim) ![](https://img.shields.io/github/stars/tox2ik/genja-finder.nvim) ![](https://img.shields.io/github/last-commit/tox2ik/genja-finder.nvim) ![](https://img.shields.io/github/commit-activity/y/tox2ik/genja-finder.nvim)
+- [hebercosfer/telescope-controlk.nvim](https://github.com/hebercosfer/telescope-controlk.nvim) ![](https://img.shields.io/github/stars/hebercosfer/telescope-controlk.nvim) ![](https://img.shields.io/github/last-commit/hebercosfer/telescope-controlk.nvim) ![](https://img.shields.io/github/commit-activity/y/hebercosfer/telescope-controlk.nvim)
 
 ### Snacks Extensions
 
