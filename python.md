@@ -315,6 +315,8 @@
 - [estherjk/nbx.nvim](https://github.com/estherjk/nbx.nvim) ![](https://img.shields.io/github/stars/estherjk/nbx.nvim) ![](https://img.shields.io/github/last-commit/estherjk/nbx.nvim) ![](https://img.shields.io/github/commit-activity/y/estherjk/nbx.nvim)
 - [da-the-dev/nbedit.nvim](https://github.com/da-the-dev/nbedit.nvim) ![](https://img.shields.io/github/stars/da-the-dev/nbedit.nvim) ![](https://img.shields.io/github/last-commit/da-the-dev/nbedit.nvim) ![](https://img.shields.io/github/commit-activity/y/da-the-dev/nbedit.nvim)
 - [georgeamccarthy/mo.nvim](https://github.com/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/stars/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/last-commit/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/commit-activity/y/georgeamccarthy/mo.nvim)
+- [GeorgeKiritsis/folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim) ![](https://img.shields.io/github/stars/GeorgeKiritsis/folio.nvim) ![](https://img.shields.io/github/last-commit/GeorgeKiritsis/folio.nvim) ![](https://img.shields.io/github/commit-activity/y/GeorgeKiritsis/folio.nvim)
+- [nolanmccleary/pyo.nvim](https://github.com/nolanmccleary/pyo.nvim) ![](https://img.shields.io/github/stars/nolanmccleary/pyo.nvim) ![](https://img.shields.io/github/last-commit/nolanmccleary/pyo.nvim) ![](https://img.shields.io/github/commit-activity/y/nolanmccleary/pyo.nvim)
 
 ### Google Colab
 

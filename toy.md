@@ -131,6 +131,7 @@
 - [andradev-io/nvim-skill-arcade](https://github.com/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/stars/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/last-commit/andradev-io/nvim-skill-arcade) ![](https://img.shields.io/github/commit-activity/y/andradev-io/nvim-skill-arcade)
 - [turbogoomba/vimtrain.nvim](https://github.com/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/stars/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/last-commit/turbogoomba/vimtrain.nvim) ![](https://img.shields.io/github/commit-activity/y/turbogoomba/vimtrain.nvim)
 - [mmarinovic/wov.nvim](https://github.com/mmarinovic/wov.nvim) ![](https://img.shields.io/github/stars/mmarinovic/wov.nvim) ![](https://img.shields.io/github/last-commit/mmarinovic/wov.nvim) ![](https://img.shields.io/github/commit-activity/y/mmarinovic/wov.nvim)
+- [jaipandya/vimninja.nvim](https://github.com/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/stars/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/last-commit/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/commit-activity/y/jaipandya/vimninja.nvim)
 
 ### Turing path
 
@@ -138,6 +139,7 @@
 
 - [kiyoon/nvim-hand-gesture](https://github.com/kiyoon/nvim-hand-gesture) ![](https://img.shields.io/github/stars/kiyoon/nvim-hand-gesture) ![](https://img.shields.io/github/last-commit/kiyoon/nvim-hand-gesture) ![](https://img.shields.io/github/commit-activity/y/kiyoon/nvim-hand-gesture)
 - [duncanlutz/smack.nvim](https://github.com/duncanlutz/smack.nvim) ![](https://img.shields.io/github/stars/duncanlutz/smack.nvim) ![](https://img.shields.io/github/last-commit/duncanlutz/smack.nvim) ![](https://img.shields.io/github/commit-activity/y/duncanlutz/smack.nvim)
+- [stasontorr-oss/six-seven.nvim](https://github.com/stasontorr-oss/six-seven.nvim) ![](https://img.shields.io/github/stars/stasontorr-oss/six-seven.nvim) ![](https://img.shields.io/github/last-commit/stasontorr-oss/six-seven.nvim) ![](https://img.shields.io/github/commit-activity/y/stasontorr-oss/six-seven.nvim)
 
 ### Weather
 

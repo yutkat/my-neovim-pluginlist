@@ -76,6 +76,7 @@
 - [kupych/crib.nvim](https://github.com/kupych/crib.nvim) ![](https://img.shields.io/github/stars/kupych/crib.nvim) ![](https://img.shields.io/github/last-commit/kupych/crib.nvim) ![](https://img.shields.io/github/commit-activity/y/kupych/crib.nvim)
 - [bwot/nvim-cheatsheet](https://github.com/bwot/nvim-cheatsheet) ![](https://img.shields.io/github/stars/bwot/nvim-cheatsheet) ![](https://img.shields.io/github/last-commit/bwot/nvim-cheatsheet) ![](https://img.shields.io/github/commit-activity/y/bwot/nvim-cheatsheet)
 - [FlipLucky/howto.nvim](https://github.com/FlipLucky/howto.nvim) ![](https://img.shields.io/github/stars/FlipLucky/howto.nvim) ![](https://img.shields.io/github/last-commit/FlipLucky/howto.nvim) ![](https://img.shields.io/github/commit-activity/y/FlipLucky/howto.nvim)
+- [jimmynando/compass.nvim](https://github.com/jimmynando/compass.nvim) ![](https://img.shields.io/github/stars/jimmynando/compass.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/compass.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/compass.nvim)
 
 ### Tips
 
