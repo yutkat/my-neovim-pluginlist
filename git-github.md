@@ -500,6 +500,7 @@
 - [MasterTemple/hindsight.nvim](https://github.com/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/stars/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/hindsight.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/hindsight.nvim)
 - [tea-baron/differentiator.nvim](https://github.com/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/stars/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/differentiator.nvim)
 - [darfire/rediff.nvim](https://github.com/darfire/rediff.nvim) ![](https://img.shields.io/github/stars/darfire/rediff.nvim) ![](https://img.shields.io/github/last-commit/darfire/rediff.nvim) ![](https://img.shields.io/github/commit-activity/y/darfire/rediff.nvim)
+- [hl037/filetreeasy-vdiff3-adapter.nvim](https://github.com/hl037/filetreeasy-vdiff3-adapter.nvim) ![](https://img.shields.io/github/stars/hl037/filetreeasy-vdiff3-adapter.nvim) ![](https://img.shields.io/github/last-commit/hl037/filetreeasy-vdiff3-adapter.nvim) ![](https://img.shields.io/github/commit-activity/y/hl037/filetreeasy-vdiff3-adapter.nvim)
 
 #### image diff
 

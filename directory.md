@@ -41,6 +41,7 @@
 - [lexay/telescope-buffers-zoxide.nvim](https://github.com/lexay/telescope-buffers-zoxide.nvim) ![](https://img.shields.io/github/stars/lexay/telescope-buffers-zoxide.nvim) ![](https://img.shields.io/github/last-commit/lexay/telescope-buffers-zoxide.nvim) ![](https://img.shields.io/github/commit-activity/y/lexay/telescope-buffers-zoxide.nvim)
 - [n1kica/zoxide.nvim](https://github.com/n1kica/zoxide.nvim) ![](https://img.shields.io/github/stars/n1kica/zoxide.nvim) ![](https://img.shields.io/github/last-commit/n1kica/zoxide.nvim) ![](https://img.shields.io/github/commit-activity/y/n1kica/zoxide.nvim)
 - [lexay/telescope-buffers-zoxide.nvim](https://github.com/lexay/telescope-buffers-zoxide.nvim) ![](https://img.shields.io/github/stars/lexay/telescope-buffers-zoxide.nvim) ![](https://img.shields.io/github/last-commit/lexay/telescope-buffers-zoxide.nvim) ![](https://img.shields.io/github/commit-activity/y/lexay/telescope-buffers-zoxide.nvim)
+- [bryanmcnulty/nvim-zoxide](https://github.com/bryanmcnulty/nvim-zoxide) ![](https://img.shields.io/github/stars/bryanmcnulty/nvim-zoxide) ![](https://img.shields.io/github/last-commit/bryanmcnulty/nvim-zoxide) ![](https://img.shields.io/github/commit-activity/y/bryanmcnulty/nvim-zoxide)
 
 ### z
 

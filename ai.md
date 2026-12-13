@@ -1062,6 +1062,7 @@
 - [arisros/ytta-porter.nvim](https://github.com/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/stars/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/last-commit/arisros/ytta-porter.nvim) ![](https://img.shields.io/github/commit-activity/y/arisros/ytta-porter.nvim)
 - [pfesenmeier/plex.nvim](https://github.com/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/plex.nvim)
 - [ST3ALT4/wisp.nvim](https://github.com/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/stars/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/last-commit/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/commit-activity/y/ST3ALT4/wisp.nvim)
+- [schleg/agent-send.nvim](https://github.com/schleg/agent-send.nvim) ![](https://img.shields.io/github/stars/schleg/agent-send.nvim) ![](https://img.shields.io/github/last-commit/schleg/agent-send.nvim) ![](https://img.shields.io/github/commit-activity/y/schleg/agent-send.nvim)
 
 ### AGENTS.md
 
@@ -1293,6 +1294,7 @@
 - [Thi0x40go/kiro-cli.nvim](https://github.com/Thi0x40go/kiro-cli.nvim) ![](https://img.shields.io/github/stars/Thi0x40go/kiro-cli.nvim) ![](https://img.shields.io/github/last-commit/Thi0x40go/kiro-cli.nvim) ![](https://img.shields.io/github/commit-activity/y/Thi0x40go/kiro-cli.nvim)
 - [yanralapdy/kiro.nvim](https://github.com/yanralapdy/kiro.nvim) ![](https://img.shields.io/github/stars/yanralapdy/kiro.nvim) ![](https://img.shields.io/github/last-commit/yanralapdy/kiro.nvim) ![](https://img.shields.io/github/commit-activity/y/yanralapdy/kiro.nvim)
 - [greggthomason/kiro.nvim](https://github.com/greggthomason/kiro.nvim) ![](https://img.shields.io/github/stars/greggthomason/kiro.nvim) ![](https://img.shields.io/github/last-commit/greggthomason/kiro.nvim) ![](https://img.shields.io/github/commit-activity/y/greggthomason/kiro.nvim)
+- [maxdlr/kcrew.nvim](https://github.com/maxdlr/kcrew.nvim) ![](https://img.shields.io/github/stars/maxdlr/kcrew.nvim) ![](https://img.shields.io/github/last-commit/maxdlr/kcrew.nvim) ![](https://img.shields.io/github/commit-activity/y/maxdlr/kcrew.nvim)
 
 ## CodeCompanion
 

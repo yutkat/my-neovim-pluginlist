@@ -207,6 +207,8 @@
 - [marixc/fzf-bookmarks.nvim](https://github.com/marixc/fzf-bookmarks.nvim) ![](https://img.shields.io/github/stars/marixc/fzf-bookmarks.nvim) ![](https://img.shields.io/github/last-commit/marixc/fzf-bookmarks.nvim) ![](https://img.shields.io/github/commit-activity/y/marixc/fzf-bookmarks.nvim)
 - [cRhettiarachchi/nvim-c-bookmarks](https://github.com/cRhettiarachchi/nvim-c-bookmarks) ![](https://img.shields.io/github/stars/cRhettiarachchi/nvim-c-bookmarks) ![](https://img.shields.io/github/last-commit/cRhettiarachchi/nvim-c-bookmarks) ![](https://img.shields.io/github/commit-activity/y/cRhettiarachchi/nvim-c-bookmarks)
 - [huayue5201/exec-flow.nvim](https://github.com/huayue5201/exec-flow.nvim) ![](https://img.shields.io/github/stars/huayue5201/exec-flow.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/exec-flow.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/exec-flow.nvim)
+- [pushtov/jetmarks.nvim](https://github.com/pushtov/jetmarks.nvim) ![](https://img.shields.io/github/stars/pushtov/jetmarks.nvim) ![](https://img.shields.io/github/last-commit/pushtov/jetmarks.nvim) ![](https://img.shields.io/github/commit-activity/y/pushtov/jetmarks.nvim)
+- [superarsenic/shackle.nvim](https://github.com/superarsenic/shackle.nvim) ![](https://img.shields.io/github/stars/superarsenic/shackle.nvim) ![](https://img.shields.io/github/last-commit/superarsenic/shackle.nvim) ![](https://img.shields.io/github/commit-activity/y/superarsenic/shackle.nvim)
 
 ### etc
 

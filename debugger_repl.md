@@ -162,6 +162,7 @@
 - [ThePrimeagen/refactoring.nvim](https://github.com/ThePrimeagen/refactoring.nvim) ![](https://img.shields.io/github/stars/ThePrimeagen/refactoring.nvim) ![](https://img.shields.io/github/last-commit/ThePrimeagen/refactoring.nvim) ![](https://img.shields.io/github/commit-activity/y/ThePrimeagen/refactoring.nvim)
 - [ShifatHasanGNS/refactor.nvim](https://github.com/ShifatHasanGNS/refactor.nvim) ![](https://img.shields.io/github/stars/ShifatHasanGNS/refactor.nvim) ![](https://img.shields.io/github/last-commit/ShifatHasanGNS/refactor.nvim) ![](https://img.shields.io/github/commit-activity/y/ShifatHasanGNS/refactor.nvim)
 - [WKDSteve/debugging.nvim](https://github.com/WKDSteve/debugging.nvim) ![](https://img.shields.io/github/stars/WKDSteve/debugging.nvim) ![](https://img.shields.io/github/last-commit/WKDSteve/debugging.nvim) ![](https://img.shields.io/github/commit-activity/y/WKDSteve/debugging.nvim)
+- [stmo8555/refactorer.nvim](https://github.com/stmo8555/refactorer.nvim) ![](https://img.shields.io/github/stars/stmo8555/refactorer.nvim) ![](https://img.shields.io/github/last-commit/stmo8555/refactorer.nvim) ![](https://img.shields.io/github/commit-activity/y/stmo8555/refactorer.nvim)
 
 #### print debug
 

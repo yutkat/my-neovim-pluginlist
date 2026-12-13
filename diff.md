@@ -67,6 +67,7 @@
 - [djakidjo/diffedit.nvim](https://github.com/djakidjo/diffedit.nvim) ![](https://img.shields.io/github/stars/djakidjo/diffedit.nvim) ![](https://img.shields.io/github/last-commit/djakidjo/diffedit.nvim) ![](https://img.shields.io/github/commit-activity/y/djakidjo/diffedit.nvim)
 - [unixsuperhero/ddir.nvim](https://github.com/unixsuperhero/ddir.nvim) ![](https://img.shields.io/github/stars/unixsuperhero/ddir.nvim) ![](https://img.shields.io/github/last-commit/unixsuperhero/ddir.nvim) ![](https://img.shields.io/github/commit-activity/y/unixsuperhero/ddir.nvim)
 - [nukkua/diff-ribbons.nvim](https://github.com/nukkua/diff-ribbons.nvim) ![](https://img.shields.io/github/stars/nukkua/diff-ribbons.nvim) ![](https://img.shields.io/github/last-commit/nukkua/diff-ribbons.nvim) ![](https://img.shields.io/github/commit-activity/y/nukkua/diff-ribbons.nvim)
+- [hl037/vdiff3.nvim](https://github.com/hl037/vdiff3.nvim) ![](https://img.shields.io/github/stars/hl037/vdiff3.nvim) ![](https://img.shields.io/github/last-commit/hl037/vdiff3.nvim) ![](https://img.shields.io/github/commit-activity/y/hl037/vdiff3.nvim)
 
 ### Diff Register
 
