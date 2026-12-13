@@ -53,6 +53,7 @@ Use this format for plugin entries:
 ## IMPORTANT
 
 - Do not ask for confirmation. This task is running on CI.
+- Never use `git add -f` or `git add --force`. Leave `.reason.md` unstaged. The workflow reads it directly for the PR body.
 - **New plugins MUST be appended at the bottom of the chosen section/subsection — never at the top.** If you find yourself inserting near the top of a section, stop and move the entry to the end.
 - If you cannot specify a category, keep it as is.
 - Keep categorization rules in `references/PLACEMENT_RULES.md` when they are specific enough to reuse.
