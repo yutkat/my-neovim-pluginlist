@@ -869,7 +869,7 @@
 
 ### Issue
 
-- [devopsfortunato/telescope-ghissue.nvim](https://github.com/devopsfortunato/telescope-ghissue.nvim) ![](https://img.shields.io/github/stars/devopsfortunato/telescope-ghissue.nvim) ![](https://img.shields.io/github/last-commit/devopsfortunato/telescope-ghissue.nvim) ![](https://img.shields.io/github/commit-activity/y/devopsfortunato/telescope-ghissue.nvim)
+- [Haki0x/telescope-ghissue.nvim](https://github.com/Haki0x/telescope-ghissue.nvim) ![](https://img.shields.io/github/stars/Haki0x/telescope-ghissue.nvim) ![](https://img.shields.io/github/last-commit/Haki0x/telescope-ghissue.nvim) ![](https://img.shields.io/github/commit-activity/y/Haki0x/telescope-ghissue.nvim)
 - [OwlfaceGames/issue-from-comment.nvim](https://github.com/OwlfaceGames/issue-from-comment.nvim) ![](https://img.shields.io/github/stars/OwlfaceGames/issue-from-comment.nvim) ![](https://img.shields.io/github/last-commit/OwlfaceGames/issue-from-comment.nvim) ![](https://img.shields.io/github/commit-activity/y/OwlfaceGames/issue-from-comment.nvim)
 - [MarvinHauke/tickets.nvim](https://github.com/MarvinHauke/tickets.nvim) ![](https://img.shields.io/github/stars/MarvinHauke/tickets.nvim) ![](https://img.shields.io/github/last-commit/MarvinHauke/tickets.nvim) ![](https://img.shields.io/github/commit-activity/y/MarvinHauke/tickets.nvim)
 - [jjholt/gh-issues.nvim](https://github.com/jjholt/gh-issues.nvim) ![](https://img.shields.io/github/stars/jjholt/gh-issues.nvim) ![](https://img.shields.io/github/last-commit/jjholt/gh-issues.nvim) ![](https://img.shields.io/github/commit-activity/y/jjholt/gh-issues.nvim)
