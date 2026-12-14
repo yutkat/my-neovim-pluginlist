@@ -438,6 +438,7 @@
 - [joakimmj/md-tangle.nvim](https://github.com/joakimmj/md-tangle.nvim) ![](https://img.shields.io/github/stars/joakimmj/md-tangle.nvim) ![](https://img.shields.io/github/last-commit/joakimmj/md-tangle.nvim) ![](https://img.shields.io/github/commit-activity/y/joakimmj/md-tangle.nvim)
 - [mracos/markdown-fence-view.nvim](https://github.com/mracos/markdown-fence-view.nvim) ![](https://img.shields.io/github/stars/mracos/markdown-fence-view.nvim) ![](https://img.shields.io/github/last-commit/mracos/markdown-fence-view.nvim) ![](https://img.shields.io/github/commit-activity/y/mracos/markdown-fence-view.nvim)
 - [wheat-thin-wiens/treegen.nvim](https://github.com/wheat-thin-wiens/treegen.nvim) ![](https://img.shields.io/github/stars/wheat-thin-wiens/treegen.nvim) ![](https://img.shields.io/github/last-commit/wheat-thin-wiens/treegen.nvim) ![](https://img.shields.io/github/commit-activity/y/wheat-thin-wiens/treegen.nvim)
+- [RagePly/readme-run-notebook.nvim](https://github.com/RagePly/readme-run-notebook.nvim) ![](https://img.shields.io/github/stars/RagePly/readme-run-notebook.nvim) ![](https://img.shields.io/github/last-commit/RagePly/readme-run-notebook.nvim) ![](https://img.shields.io/github/commit-activity/y/RagePly/readme-run-notebook.nvim)
 
 #### Markdown table
 
@@ -568,6 +569,7 @@
 - [logannday/md_concealer.nvim](https://github.com/logannday/md_concealer.nvim) ![](https://img.shields.io/github/stars/logannday/md_concealer.nvim) ![](https://img.shields.io/github/last-commit/logannday/md_concealer.nvim) ![](https://img.shields.io/github/commit-activity/y/logannday/md_concealer.nvim)
 - [bobjansen/nvim-mdview](https://github.com/bobjansen/nvim-mdview) ![](https://img.shields.io/github/stars/bobjansen/nvim-mdview) ![](https://img.shields.io/github/last-commit/bobjansen/nvim-mdview) ![](https://img.shields.io/github/commit-activity/y/bobjansen/nvim-mdview)
 - [jimmynando/nanquim.nvim](https://github.com/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/stars/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/nanquim.nvim)
+- [ducharmemp/straps-render.nvim](https://github.com/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/stars/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/last-commit/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/commit-activity/y/ducharmemp/straps-render.nvim)
 
 #### Markdown graph
 
