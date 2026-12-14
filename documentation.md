@@ -289,6 +289,7 @@
 - [ga2631/markflow.nvim](https://github.com/ga2631/markflow.nvim) ![](https://img.shields.io/github/stars/ga2631/markflow.nvim) ![](https://img.shields.io/github/last-commit/ga2631/markflow.nvim) ![](https://img.shields.io/github/commit-activity/y/ga2631/markflow.nvim)
 - [tea-baron/markings.nvim](https://github.com/tea-baron/markings.nvim) ![](https://img.shields.io/github/stars/tea-baron/markings.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/markings.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/markings.nvim)
 - [sigurdurf/md-render.nvim](https://github.com/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/stars/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/last-commit/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/commit-activity/y/sigurdurf/md-render.nvim)
+- [stellarjmr/typeset.nvim](https://github.com/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/stars/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/last-commit/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/stellarjmr/typeset.nvim)
 
 ##### Python
 
