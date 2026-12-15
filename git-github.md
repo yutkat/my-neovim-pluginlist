@@ -370,7 +370,6 @@
 - [markmarkoh/code-age.nvim](https://github.com/markmarkoh/code-age.nvim) ![](https://img.shields.io/github/stars/markmarkoh/code-age.nvim) ![](https://img.shields.io/github/last-commit/markmarkoh/code-age.nvim) ![](https://img.shields.io/github/commit-activity/y/markmarkoh/code-age.nvim)
 - [undont/mugshot.nvim](https://github.com/undont/mugshot.nvim) ![](https://img.shields.io/github/stars/undont/mugshot.nvim) ![](https://img.shields.io/github/last-commit/undont/mugshot.nvim) ![](https://img.shields.io/github/commit-activity/y/undont/mugshot.nvim)
 - [theammir/vibesigns.nvim](https://github.com/theammir/vibesigns.nvim) ![](https://img.shields.io/github/stars/theammir/vibesigns.nvim) ![](https://img.shields.io/github/last-commit/theammir/vibesigns.nvim) ![](https://img.shields.io/github/commit-activity/y/theammir/vibesigns.nvim)
-- [fionn/nvim-gitrevlist](https://github.com/fionn/nvim-gitrevlist) ![](https://img.shields.io/github/stars/fionn/nvim-gitrevlist) ![](https://img.shields.io/github/last-commit/fionn/nvim-gitrevlist) ![](https://img.shields.io/github/commit-activity/y/fionn/nvim-gitrevlist)
 
 ### git log
 
