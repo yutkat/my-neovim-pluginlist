@@ -135,6 +135,7 @@
 - [Mjoyufull/Handcode.nvim](https://github.com/Mjoyufull/Handcode.nvim) ![](https://img.shields.io/github/stars/Mjoyufull/Handcode.nvim) ![](https://img.shields.io/github/last-commit/Mjoyufull/Handcode.nvim) ![](https://img.shields.io/github/commit-activity/y/Mjoyufull/Handcode.nvim)
 - [wtg42/ai-summary.nvim](https://github.com/wtg42/ai-summary.nvim) ![](https://img.shields.io/github/stars/wtg42/ai-summary.nvim) ![](https://img.shields.io/github/last-commit/wtg42/ai-summary.nvim) ![](https://img.shields.io/github/commit-activity/y/wtg42/ai-summary.nvim)
 - [matthis-k/phenix-ai.nvim](https://github.com/matthis-k/phenix-ai.nvim) ![](https://img.shields.io/github/stars/matthis-k/phenix-ai.nvim) ![](https://img.shields.io/github/last-commit/matthis-k/phenix-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/matthis-k/phenix-ai.nvim)
+- [m4r1vs/nvim-hey-computer](https://github.com/m4r1vs/nvim-hey-computer) ![](https://img.shields.io/github/stars/m4r1vs/nvim-hey-computer) ![](https://img.shields.io/github/last-commit/m4r1vs/nvim-hey-computer) ![](https://img.shields.io/github/commit-activity/y/m4r1vs/nvim-hey-computer)
 
 ### OpenAI(ChatGPT)
 
@@ -1063,6 +1064,7 @@
 - [pfesenmeier/plex.nvim](https://github.com/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/stars/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/last-commit/pfesenmeier/plex.nvim) ![](https://img.shields.io/github/commit-activity/y/pfesenmeier/plex.nvim)
 - [ST3ALT4/wisp.nvim](https://github.com/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/stars/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/last-commit/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/commit-activity/y/ST3ALT4/wisp.nvim)
 - [schleg/agent-send.nvim](https://github.com/schleg/agent-send.nvim) ![](https://img.shields.io/github/stars/schleg/agent-send.nvim) ![](https://img.shields.io/github/last-commit/schleg/agent-send.nvim) ![](https://img.shields.io/github/commit-activity/y/schleg/agent-send.nvim)
+- [nolanmccleary/munchkin.nvim](https://github.com/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/stars/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/last-commit/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/commit-activity/y/nolanmccleary/munchkin.nvim)
 
 ### AGENTS.md
 

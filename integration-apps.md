@@ -312,6 +312,7 @@
 - [WorksOnMyVM/herdr-agent-bridge.nvim](https://github.com/WorksOnMyVM/herdr-agent-bridge.nvim) ![](https://img.shields.io/github/stars/WorksOnMyVM/herdr-agent-bridge.nvim) ![](https://img.shields.io/github/last-commit/WorksOnMyVM/herdr-agent-bridge.nvim) ![](https://img.shields.io/github/commit-activity/y/WorksOnMyVM/herdr-agent-bridge.nvim)
 - [mcuste/herdr-context.nvim](https://github.com/mcuste/herdr-context.nvim) ![](https://img.shields.io/github/stars/mcuste/herdr-context.nvim) ![](https://img.shields.io/github/last-commit/mcuste/herdr-context.nvim) ![](https://img.shields.io/github/commit-activity/y/mcuste/herdr-context.nvim)
 - [raymondware/herdr.nvim](https://github.com/raymondware/herdr.nvim) ![](https://img.shields.io/github/stars/raymondware/herdr.nvim) ![](https://img.shields.io/github/last-commit/raymondware/herdr.nvim) ![](https://img.shields.io/github/commit-activity/y/raymondware/herdr.nvim)
+- [kamakwazee/herdr-hypr.nvim](https://github.com/kamakwazee/herdr-hypr.nvim) ![](https://img.shields.io/github/stars/kamakwazee/herdr-hypr.nvim) ![](https://img.shields.io/github/last-commit/kamakwazee/herdr-hypr.nvim) ![](https://img.shields.io/github/commit-activity/y/kamakwazee/herdr-hypr.nvim)
 
 #### ZenTerm
 
@@ -424,6 +425,7 @@
 #### Observability
 
 - [Gyandeep09/live-telemetry.nvim](https://github.com/Gyandeep09/live-telemetry.nvim) ![](https://img.shields.io/github/stars/Gyandeep09/live-telemetry.nvim) ![](https://img.shields.io/github/last-commit/Gyandeep09/live-telemetry.nvim) ![](https://img.shields.io/github/commit-activity/y/Gyandeep09/live-telemetry.nvim)
+- [led0nk/telemetry.nvim](https://github.com/led0nk/telemetry.nvim) ![](https://img.shields.io/github/stars/led0nk/telemetry.nvim) ![](https://img.shields.io/github/last-commit/led0nk/telemetry.nvim) ![](https://img.shields.io/github/commit-activity/y/led0nk/telemetry.nvim)
 
 ### DataDog
 
