@@ -193,6 +193,7 @@
 - [drusmanbashir/yana-ui.nvim](https://github.com/drusmanbashir/yana-ui.nvim) ![](https://img.shields.io/github/stars/drusmanbashir/yana-ui.nvim) ![](https://img.shields.io/github/last-commit/drusmanbashir/yana-ui.nvim) ![](https://img.shields.io/github/commit-activity/y/drusmanbashir/yana-ui.nvim)
 - [muryp/muryp-ui.nvim](https://github.com/muryp/muryp-ui.nvim) ![](https://img.shields.io/github/stars/muryp/muryp-ui.nvim) ![](https://img.shields.io/github/last-commit/muryp/muryp-ui.nvim) ![](https://img.shields.io/github/commit-activity/y/muryp/muryp-ui.nvim)
 - [CarsonSlovoka/form.nvim](https://github.com/CarsonSlovoka/form.nvim) ![](https://img.shields.io/github/stars/CarsonSlovoka/form.nvim) ![](https://img.shields.io/github/last-commit/CarsonSlovoka/form.nvim) ![](https://img.shields.io/github/commit-activity/y/CarsonSlovoka/form.nvim)
+- [Propheci/nvim-ui](https://github.com/Propheci/nvim-ui) ![](https://img.shields.io/github/stars/Propheci/nvim-ui) ![](https://img.shields.io/github/last-commit/Propheci/nvim-ui) ![](https://img.shields.io/github/commit-activity/y/Propheci/nvim-ui)
 
 ### Window
 

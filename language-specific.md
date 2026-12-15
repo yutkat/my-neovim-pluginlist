@@ -540,6 +540,7 @@
 - [carlinigraphy/elixir-repl.nvim](https://github.com/carlinigraphy/elixir-repl.nvim) ![](https://img.shields.io/github/stars/carlinigraphy/elixir-repl.nvim) ![](https://img.shields.io/github/last-commit/carlinigraphy/elixir-repl.nvim) ![](https://img.shields.io/github/commit-activity/y/carlinigraphy/elixir-repl.nvim)
 - [victor23k/iex.nvim](https://github.com/victor23k/iex.nvim) ![](https://img.shields.io/github/stars/victor23k/iex.nvim) ![](https://img.shields.io/github/last-commit/victor23k/iex.nvim) ![](https://img.shields.io/github/commit-activity/y/victor23k/iex.nvim)
 - [jesseleite/iex.nvim](https://github.com/jesseleite/iex.nvim) ![](https://img.shields.io/github/stars/jesseleite/iex.nvim) ![](https://img.shields.io/github/last-commit/jesseleite/iex.nvim) ![](https://img.shields.io/github/commit-activity/y/jesseleite/iex.nvim)
+- [kennethito/kube-iex.nvim](https://github.com/kennethito/kube-iex.nvim) ![](https://img.shields.io/github/stars/kennethito/kube-iex.nvim) ![](https://img.shields.io/github/last-commit/kennethito/kube-iex.nvim) ![](https://img.shields.io/github/commit-activity/y/kennethito/kube-iex.nvim)
 
 #### Haskell
 
@@ -997,6 +998,7 @@
 - [PatrickMassot/lean-lsp-experiments.nvim](https://github.com/PatrickMassot/lean-lsp-experiments.nvim) ![](https://img.shields.io/github/stars/PatrickMassot/lean-lsp-experiments.nvim) ![](https://img.shields.io/github/last-commit/PatrickMassot/lean-lsp-experiments.nvim) ![](https://img.shields.io/github/commit-activity/y/PatrickMassot/lean-lsp-experiments.nvim)
 - [tlehman/lean-tex.nvim](https://github.com/tlehman/lean-tex.nvim) ![](https://img.shields.io/github/stars/tlehman/lean-tex.nvim) ![](https://img.shields.io/github/last-commit/tlehman/lean-tex.nvim) ![](https://img.shields.io/github/commit-activity/y/tlehman/lean-tex.nvim)
 - [riccardo-enr/lean2md.nvim](https://github.com/riccardo-enr/lean2md.nvim) ![](https://img.shields.io/github/stars/riccardo-enr/lean2md.nvim) ![](https://img.shields.io/github/last-commit/riccardo-enr/lean2md.nvim) ![](https://img.shields.io/github/commit-activity/y/riccardo-enr/lean2md.nvim)
+- [ricfulop/gigalean.nvim](https://github.com/ricfulop/gigalean.nvim) ![](https://img.shields.io/github/stars/ricfulop/gigalean.nvim) ![](https://img.shields.io/github/last-commit/ricfulop/gigalean.nvim) ![](https://img.shields.io/github/commit-activity/y/ricfulop/gigalean.nvim)
 
 #### Lina
 
@@ -1475,6 +1477,7 @@
 - [MihneaTeodorStoica/cph-ng.nvim](https://github.com/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/stars/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/last-commit/MihneaTeodorStoica/cph-ng.nvim) ![](https://img.shields.io/github/commit-activity/y/MihneaTeodorStoica/cph-ng.nvim)
 - [glacerous/upsolve.nvim](https://github.com/glacerous/upsolve.nvim) ![](https://img.shields.io/github/stars/glacerous/upsolve.nvim) ![](https://img.shields.io/github/last-commit/glacerous/upsolve.nvim) ![](https://img.shields.io/github/commit-activity/y/glacerous/upsolve.nvim)
 - [aditya-nv-06/nvim-cpp](https://github.com/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/stars/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/last-commit/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/commit-activity/y/aditya-nv-06/nvim-cpp)
+- [AlexanderTemp/ronin-code.nvim](https://github.com/AlexanderTemp/ronin-code.nvim) ![](https://img.shields.io/github/stars/AlexanderTemp/ronin-code.nvim) ![](https://img.shields.io/github/last-commit/AlexanderTemp/ronin-code.nvim) ![](https://img.shields.io/github/commit-activity/y/AlexanderTemp/ronin-code.nvim)
 
 ### ACMOJ
 

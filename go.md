@@ -64,6 +64,7 @@
 - [fahmiauliarahman/goctl.nvim](https://github.com/fahmiauliarahman/goctl.nvim) ![](https://img.shields.io/github/stars/fahmiauliarahman/goctl.nvim) ![](https://img.shields.io/github/last-commit/fahmiauliarahman/goctl.nvim) ![](https://img.shields.io/github/commit-activity/y/fahmiauliarahman/goctl.nvim)
 - [akaptelinin/go-unfucked.nvim](https://github.com/akaptelinin/go-unfucked.nvim) ![](https://img.shields.io/github/stars/akaptelinin/go-unfucked.nvim) ![](https://img.shields.io/github/last-commit/akaptelinin/go-unfucked.nvim) ![](https://img.shields.io/github/commit-activity/y/akaptelinin/go-unfucked.nvim)
 - [abhipranay/nvim-go-sigrefactor](https://github.com/abhipranay/nvim-go-sigrefactor) ![](https://img.shields.io/github/stars/abhipranay/nvim-go-sigrefactor) ![](https://img.shields.io/github/last-commit/abhipranay/nvim-go-sigrefactor) ![](https://img.shields.io/github/commit-activity/y/abhipranay/nvim-go-sigrefactor)
+- [mcesar/go-sugar.nvim](https://github.com/mcesar/go-sugar.nvim) ![](https://img.shields.io/github/stars/mcesar/go-sugar.nvim) ![](https://img.shields.io/github/last-commit/mcesar/go-sugar.nvim) ![](https://img.shields.io/github/commit-activity/y/mcesar/go-sugar.nvim)
 
 ### Complexity
 
