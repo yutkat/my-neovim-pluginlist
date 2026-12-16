@@ -302,6 +302,7 @@
 - [NakLast/antigravity-cli.nvim](https://github.com/NakLast/antigravity-cli.nvim) ![](https://img.shields.io/github/stars/NakLast/antigravity-cli.nvim) ![](https://img.shields.io/github/last-commit/NakLast/antigravity-cli.nvim) ![](https://img.shields.io/github/commit-activity/y/NakLast/antigravity-cli.nvim)
 - [zaucy/agy.nvim](https://github.com/zaucy/agy.nvim) ![](https://img.shields.io/github/stars/zaucy/agy.nvim) ![](https://img.shields.io/github/last-commit/zaucy/agy.nvim) ![](https://img.shields.io/github/commit-activity/y/zaucy/agy.nvim)
 - [LessComplexity/antigravity.nvim](https://github.com/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/stars/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/last-commit/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/commit-activity/y/LessComplexity/antigravity.nvim)
+- [Garfield247/agy.nvim](https://github.com/Garfield247/agy.nvim) ![](https://img.shields.io/github/stars/Garfield247/agy.nvim) ![](https://img.shields.io/github/last-commit/Garfield247/agy.nvim) ![](https://img.shields.io/github/commit-activity/y/Garfield247/agy.nvim)
 
 ### Grok
 
@@ -1169,6 +1170,7 @@
 - [Jecrevin/herdr-nav.nvim](https://github.com/Jecrevin/herdr-nav.nvim) ![](https://img.shields.io/github/stars/Jecrevin/herdr-nav.nvim) ![](https://img.shields.io/github/last-commit/Jecrevin/herdr-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/Jecrevin/herdr-nav.nvim)
 - [takagiy/herdr-core.nvim](https://github.com/takagiy/herdr-core.nvim) ![](https://img.shields.io/github/stars/takagiy/herdr-core.nvim) ![](https://img.shields.io/github/last-commit/takagiy/herdr-core.nvim) ![](https://img.shields.io/github/commit-activity/y/takagiy/herdr-core.nvim)
 - [marcoshack/herdr-send.nvim](https://github.com/marcoshack/herdr-send.nvim) ![](https://img.shields.io/github/stars/marcoshack/herdr-send.nvim) ![](https://img.shields.io/github/last-commit/marcoshack/herdr-send.nvim) ![](https://img.shields.io/github/commit-activity/y/marcoshack/herdr-send.nvim)
+- [ancsingabor/specforge.nvim](https://github.com/ancsingabor/specforge.nvim) ![](https://img.shields.io/github/stars/ancsingabor/specforge.nvim) ![](https://img.shields.io/github/last-commit/ancsingabor/specforge.nvim) ![](https://img.shields.io/github/commit-activity/y/ancsingabor/specforge.nvim)
 
 ### omp
 
@@ -1211,6 +1213,7 @@
 - [tkyc/ham.nvim](https://github.com/tkyc/ham.nvim) ![](https://img.shields.io/github/stars/tkyc/ham.nvim) ![](https://img.shields.io/github/last-commit/tkyc/ham.nvim) ![](https://img.shields.io/github/commit-activity/y/tkyc/ham.nvim)
 - [poste-nvim/poste-ai.nvim](https://github.com/poste-nvim/poste-ai.nvim) ![](https://img.shields.io/github/stars/poste-nvim/poste-ai.nvim) ![](https://img.shields.io/github/last-commit/poste-nvim/poste-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/poste-nvim/poste-ai.nvim)
 - [tox2ik/genja-ask.nvim](https://github.com/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/stars/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/last-commit/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/commit-activity/y/tox2ik/genja-ask.nvim)
+- [koneho-ai/muse.nvim](https://github.com/koneho-ai/muse.nvim) ![](https://img.shields.io/github/stars/koneho-ai/muse.nvim) ![](https://img.shields.io/github/last-commit/koneho-ai/muse.nvim) ![](https://img.shields.io/github/commit-activity/y/koneho-ai/muse.nvim)
 
 ## AI Terminal
 
@@ -1579,6 +1582,7 @@
 - [calvinchoy/nvim-ask-context](https://github.com/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/stars/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/last-commit/calvinchoy/nvim-ask-context) ![](https://img.shields.io/github/commit-activity/y/calvinchoy/nvim-ask-context)
 - [saiashirwad/brief.nvim](https://github.com/saiashirwad/brief.nvim) ![](https://img.shields.io/github/stars/saiashirwad/brief.nvim) ![](https://img.shields.io/github/last-commit/saiashirwad/brief.nvim) ![](https://img.shields.io/github/commit-activity/y/saiashirwad/brief.nvim)
 - [peterstorm/relay.nvim](https://github.com/peterstorm/relay.nvim) ![](https://img.shields.io/github/stars/peterstorm/relay.nvim) ![](https://img.shields.io/github/last-commit/peterstorm/relay.nvim) ![](https://img.shields.io/github/commit-activity/y/peterstorm/relay.nvim)
+- [toyseed/file-ref.nvim](https://github.com/toyseed/file-ref.nvim) ![](https://img.shields.io/github/stars/toyseed/file-ref.nvim) ![](https://img.shields.io/github/last-commit/toyseed/file-ref.nvim) ![](https://img.shields.io/github/commit-activity/y/toyseed/file-ref.nvim)
 
 ## LLM context
 

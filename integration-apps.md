@@ -360,6 +360,7 @@
 - [airRnot1106/rex-status.nvim](https://github.com/airRnot1106/rex-status.nvim) ![](https://img.shields.io/github/stars/airRnot1106/rex-status.nvim) ![](https://img.shields.io/github/last-commit/airRnot1106/rex-status.nvim) ![](https://img.shields.io/github/commit-activity/y/airRnot1106/rex-status.nvim)
 - [diwash007/rex-nav.nvim](https://github.com/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/stars/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/diwash007/rex-nav.nvim)
 - [dgabka/rex-nav.nvim](https://github.com/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/stars/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/dgabka/rex-nav.nvim)
+- [relausen/rex-navigator.nvim](https://github.com/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/stars/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/relausen/rex-navigator.nvim)
 
 ### Infra
 

@@ -501,6 +501,7 @@
 - [tea-baron/differentiator.nvim](https://github.com/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/stars/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/differentiator.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/differentiator.nvim)
 - [darfire/rediff.nvim](https://github.com/darfire/rediff.nvim) ![](https://img.shields.io/github/stars/darfire/rediff.nvim) ![](https://img.shields.io/github/last-commit/darfire/rediff.nvim) ![](https://img.shields.io/github/commit-activity/y/darfire/rediff.nvim)
 - [hl037/filetreeasy-vdiff3-adapter.nvim](https://github.com/hl037/filetreeasy-vdiff3-adapter.nvim) ![](https://img.shields.io/github/stars/hl037/filetreeasy-vdiff3-adapter.nvim) ![](https://img.shields.io/github/last-commit/hl037/filetreeasy-vdiff3-adapter.nvim) ![](https://img.shields.io/github/commit-activity/y/hl037/filetreeasy-vdiff3-adapter.nvim)
+- [adotew/diffr.nvim](https://github.com/adotew/diffr.nvim) ![](https://img.shields.io/github/stars/adotew/diffr.nvim) ![](https://img.shields.io/github/last-commit/adotew/diffr.nvim) ![](https://img.shields.io/github/commit-activity/y/adotew/diffr.nvim)
 
 #### image diff
 
