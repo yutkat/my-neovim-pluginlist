@@ -610,7 +610,6 @@
 #### General
 
 - [IlyasYOY/markdown-tools.nvim](https://github.com/IlyasYOY/markdown-tools.nvim) ![](https://img.shields.io/github/stars/IlyasYOY/markdown-tools.nvim) ![](https://img.shields.io/github/last-commit/IlyasYOY/markdown-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/IlyasYOY/markdown-tools.nvim)
-- [hongyx11/mymarkview.nvim](https://github.com/hongyx11/mymarkview.nvim) ![](https://img.shields.io/github/stars/hongyx11/mymarkview.nvim) ![](https://img.shields.io/github/last-commit/hongyx11/mymarkview.nvim) ![](https://img.shields.io/github/commit-activity/y/hongyx11/mymarkview.nvim)
 - [inwonakng/nvim-extras](https://github.com/inwonakng/nvim-extras) ![](https://img.shields.io/github/stars/inwonakng/nvim-extras) ![](https://img.shields.io/github/last-commit/inwonakng/nvim-extras) ![](https://img.shields.io/github/commit-activity/y/inwonakng/nvim-extras)
 - [takeshiD/md-readable.nvim](https://github.com/takeshiD/md-readable.nvim) ![](https://img.shields.io/github/stars/takeshiD/md-readable.nvim) ![](https://img.shields.io/github/last-commit/takeshiD/md-readable.nvim) ![](https://img.shields.io/github/commit-activity/y/takeshiD/md-readable.nvim)
 - [zeemeng/markdown-thread.nvim](https://github.com/zeemeng/markdown-thread.nvim) ![](https://img.shields.io/github/stars/zeemeng/markdown-thread.nvim) ![](https://img.shields.io/github/last-commit/zeemeng/markdown-thread.nvim) ![](https://img.shields.io/github/commit-activity/y/zeemeng/markdown-thread.nvim)
