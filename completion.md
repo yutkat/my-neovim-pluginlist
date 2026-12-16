@@ -53,7 +53,7 @@
 
 ### nvim-cmp extension
 
-- [gitaarik/nvim-cmp-toggle](https://github.com/gitaarik/nvim-cmp-toggle) ![](https://img.shields.io/github/stars/gitaarik/nvim-cmp-toggle) ![](https://img.shields.io/github/last-commit/gitaarik/nvim-cmp-toggle) ![](https://img.shields.io/github/commit-activity/y/gitaarik/nvim-cmp-toggle)
+- [rikwandersdev/nvim-cmp-toggle](https://github.com/rikwandersdev/nvim-cmp-toggle) ![](https://img.shields.io/github/stars/rikwandersdev/nvim-cmp-toggle) ![](https://img.shields.io/github/last-commit/rikwandersdev/nvim-cmp-toggle) ![](https://img.shields.io/github/commit-activity/y/rikwandersdev/nvim-cmp-toggle)
 
 #### nvim-cmp sources
 
