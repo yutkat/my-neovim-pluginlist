@@ -107,6 +107,7 @@
 - [Jacky-Lzx/dap-tools.nvim](https://github.com/Jacky-Lzx/dap-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/dap-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/dap-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/dap-tools.nvim)
 - [urtzienriquez/nvim-dapper](https://github.com/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/stars/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/last-commit/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/commit-activity/y/urtzienriquez/nvim-dapper)
 - [mgukowsky/nvim-dap-memory](https://github.com/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/stars/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/last-commit/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/commit-activity/y/mgukowsky/nvim-dap-memory)
+- [pyxyzc/mochidap.nvim](https://github.com/pyxyzc/mochidap.nvim) ![](https://img.shields.io/github/stars/pyxyzc/mochidap.nvim) ![](https://img.shields.io/github/last-commit/pyxyzc/mochidap.nvim) ![](https://img.shields.io/github/commit-activity/y/pyxyzc/mochidap.nvim)
 
 #### Launch.json
 
