@@ -290,6 +290,7 @@
 - [tea-baron/markings.nvim](https://github.com/tea-baron/markings.nvim) ![](https://img.shields.io/github/stars/tea-baron/markings.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/markings.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/markings.nvim)
 - [sigurdurf/md-render.nvim](https://github.com/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/stars/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/last-commit/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/commit-activity/y/sigurdurf/md-render.nvim)
 - [stellarjmr/typeset.nvim](https://github.com/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/stars/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/last-commit/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/stellarjmr/typeset.nvim)
+- [nyatsui/mdpreview.nvim](https://github.com/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/stars/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/mdpreview.nvim)
 
 ##### Python
 
@@ -317,6 +318,7 @@
 - [rafaelraba/mdscope.nvim](https://github.com/rafaelraba/mdscope.nvim) ![](https://img.shields.io/github/stars/rafaelraba/mdscope.nvim) ![](https://img.shields.io/github/last-commit/rafaelraba/mdscope.nvim) ![](https://img.shields.io/github/commit-activity/y/rafaelraba/mdscope.nvim)
 - [aurora0x27/markdown-preview2.nvim](https://github.com/aurora0x27/markdown-preview2.nvim) ![](https://img.shields.io/github/stars/aurora0x27/markdown-preview2.nvim) ![](https://img.shields.io/github/last-commit/aurora0x27/markdown-preview2.nvim) ![](https://img.shields.io/github/commit-activity/y/aurora0x27/markdown-preview2.nvim)
 - [II-777/markdown-preview.nvim](https://github.com/II-777/markdown-preview.nvim) ![](https://img.shields.io/github/stars/II-777/markdown-preview.nvim) ![](https://img.shields.io/github/last-commit/II-777/markdown-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/II-777/markdown-preview.nvim)
+- [darcsix-systems/lore.nvim](https://github.com/darcsix-systems/lore.nvim) ![](https://img.shields.io/github/stars/darcsix-systems/lore.nvim) ![](https://img.shields.io/github/last-commit/darcsix-systems/lore.nvim) ![](https://img.shields.io/github/commit-activity/y/darcsix-systems/lore.nvim)
 
 ##### Deno
 
@@ -348,6 +350,7 @@
 - [AlexTSPower/StackReader.nvim](https://github.com/AlexTSPower/StackReader.nvim) ![](https://img.shields.io/github/stars/AlexTSPower/StackReader.nvim) ![](https://img.shields.io/github/last-commit/AlexTSPower/StackReader.nvim) ![](https://img.shields.io/github/commit-activity/y/AlexTSPower/StackReader.nvim)
 - [linrongbin16/mo-markdown-preview.nvim](https://github.com/linrongbin16/mo-markdown-preview.nvim) ![](https://img.shields.io/github/stars/linrongbin16/mo-markdown-preview.nvim) ![](https://img.shields.io/github/last-commit/linrongbin16/mo-markdown-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/linrongbin16/mo-markdown-preview.nvim)
 - [adammccartney/nvim-ox](https://github.com/adammccartney/nvim-ox) ![](https://img.shields.io/github/stars/adammccartney/nvim-ox) ![](https://img.shields.io/github/last-commit/adammccartney/nvim-ox) ![](https://img.shields.io/github/commit-activity/y/adammccartney/nvim-ox)
+- [nxkh4ng/phantasia.nvim](https://github.com/nxkh4ng/phantasia.nvim) ![](https://img.shields.io/github/stars/nxkh4ng/phantasia.nvim) ![](https://img.shields.io/github/last-commit/nxkh4ng/phantasia.nvim) ![](https://img.shields.io/github/commit-activity/y/nxkh4ng/phantasia.nvim)
 
 ##### Bun
 
@@ -649,6 +652,7 @@
 - [davidmh/mdx.nvim](https://github.com/davidmh/mdx.nvim) ![](https://img.shields.io/github/stars/davidmh/mdx.nvim) ![](https://img.shields.io/github/last-commit/davidmh/mdx.nvim) ![](https://img.shields.io/github/commit-activity/y/davidmh/mdx.nvim)
 - [trendcreate/mdxsnap.nvim](https://github.com/trendcreate/mdxsnap.nvim) ![](https://img.shields.io/github/stars/trendcreate/mdxsnap.nvim) ![](https://img.shields.io/github/last-commit/trendcreate/mdxsnap.nvim) ![](https://img.shields.io/github/commit-activity/y/trendcreate/mdxsnap.nvim)
 - [daltonkyemiller/mdx-preview.nvim](https://github.com/daltonkyemiller/mdx-preview.nvim) ![](https://img.shields.io/github/stars/daltonkyemiller/mdx-preview.nvim) ![](https://img.shields.io/github/last-commit/daltonkyemiller/mdx-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/daltonkyemiller/mdx-preview.nvim)
+- [egel/nvim-treesitter-mdx](https://github.com/egel/nvim-treesitter-mdx) ![](https://img.shields.io/github/stars/egel/nvim-treesitter-mdx) ![](https://img.shields.io/github/last-commit/egel/nvim-treesitter-mdx) ![](https://img.shields.io/github/commit-activity/y/egel/nvim-treesitter-mdx)
 
 #### Marp
 

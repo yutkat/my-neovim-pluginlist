@@ -179,6 +179,7 @@
 - [mi2428/lingua-motion.nvim](https://github.com/mi2428/lingua-motion.nvim) ![](https://img.shields.io/github/stars/mi2428/lingua-motion.nvim) ![](https://img.shields.io/github/last-commit/mi2428/lingua-motion.nvim) ![](https://img.shields.io/github/commit-activity/y/mi2428/lingua-motion.nvim)
 - [lontralab/wordmotion.nvim](https://github.com/lontralab/wordmotion.nvim) ![](https://img.shields.io/github/stars/lontralab/wordmotion.nvim) ![](https://img.shields.io/github/last-commit/lontralab/wordmotion.nvim) ![](https://img.shields.io/github/commit-activity/y/lontralab/wordmotion.nvim)
 - [tianshihao/cjk-motion.nvim](https://github.com/tianshihao/cjk-motion.nvim) ![](https://img.shields.io/github/stars/tianshihao/cjk-motion.nvim) ![](https://img.shields.io/github/last-commit/tianshihao/cjk-motion.nvim) ![](https://img.shields.io/github/commit-activity/y/tianshihao/cjk-motion.nvim)
+- [waku1123/smartword.nvim](https://github.com/waku1123/smartword.nvim) ![](https://img.shields.io/github/stars/waku1123/smartword.nvim) ![](https://img.shields.io/github/last-commit/waku1123/smartword.nvim) ![](https://img.shields.io/github/commit-activity/y/waku1123/smartword.nvim)
 
 ### Line Move
 

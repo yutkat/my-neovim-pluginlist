@@ -106,6 +106,7 @@
 - [Foxinio/nvim-dap-extra.nvim](https://github.com/Foxinio/nvim-dap-extra.nvim) ![](https://img.shields.io/github/stars/Foxinio/nvim-dap-extra.nvim) ![](https://img.shields.io/github/last-commit/Foxinio/nvim-dap-extra.nvim) ![](https://img.shields.io/github/commit-activity/y/Foxinio/nvim-dap-extra.nvim)
 - [Jacky-Lzx/dap-tools.nvim](https://github.com/Jacky-Lzx/dap-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/dap-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/dap-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/dap-tools.nvim)
 - [urtzienriquez/nvim-dapper](https://github.com/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/stars/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/last-commit/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/commit-activity/y/urtzienriquez/nvim-dapper)
+- [mgukowsky/nvim-dap-memory](https://github.com/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/stars/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/last-commit/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/commit-activity/y/mgukowsky/nvim-dap-memory)
 
 #### Launch.json
 

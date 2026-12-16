@@ -632,6 +632,7 @@
 - [spyue/habit.nvim](https://github.com/spyue/habit.nvim) ![](https://img.shields.io/github/stars/spyue/habit.nvim) ![](https://img.shields.io/github/last-commit/spyue/habit.nvim) ![](https://img.shields.io/github/commit-activity/y/spyue/habit.nvim)
 - [thamouda/deskboard.nvim](https://github.com/thamouda/deskboard.nvim) ![](https://img.shields.io/github/stars/thamouda/deskboard.nvim) ![](https://img.shields.io/github/last-commit/thamouda/deskboard.nvim) ![](https://img.shields.io/github/commit-activity/y/thamouda/deskboard.nvim)
 - [muzomer/beads.nvim](https://github.com/muzomer/beads.nvim) ![](https://img.shields.io/github/stars/muzomer/beads.nvim) ![](https://img.shields.io/github/last-commit/muzomer/beads.nvim) ![](https://img.shields.io/github/commit-activity/y/muzomer/beads.nvim)
+- [anoopkcn/lorebin.nvim](https://github.com/anoopkcn/lorebin.nvim) ![](https://img.shields.io/github/stars/anoopkcn/lorebin.nvim) ![](https://img.shields.io/github/last-commit/anoopkcn/lorebin.nvim) ![](https://img.shields.io/github/commit-activity/y/anoopkcn/lorebin.nvim)
 
 ### Wiki
 

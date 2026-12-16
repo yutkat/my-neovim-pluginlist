@@ -1398,6 +1398,7 @@
 #### Mond
 #### Ruka
 #### Wire
+#### Dyno-IR
 ## Competitive programming
 ### ACMOJ
 ### Codeforces

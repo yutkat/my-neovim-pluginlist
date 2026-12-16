@@ -257,6 +257,7 @@
     - [Mond](#mond)
     - [Ruka](#ruka)
     - [Wire](#wire)
+    - [Dyno-IR](#dyno-ir)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -1448,6 +1449,10 @@
 #### Wire
 
 - [wire-lang/wire.nvim](https://github.com/wire-lang/wire.nvim) ![](https://img.shields.io/github/stars/wire-lang/wire.nvim) ![](https://img.shields.io/github/last-commit/wire-lang/wire.nvim) ![](https://img.shields.io/github/commit-activity/y/wire-lang/wire.nvim)
+
+#### Dyno-IR
+
+- [dyno-ir/dyno.nvim](https://github.com/dyno-ir/dyno.nvim) ![](https://img.shields.io/github/stars/dyno-ir/dyno.nvim) ![](https://img.shields.io/github/last-commit/dyno-ir/dyno.nvim) ![](https://img.shields.io/github/commit-activity/y/dyno-ir/dyno.nvim)
 
 ## Competitive programming
 
