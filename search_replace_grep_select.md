@@ -271,6 +271,7 @@
 - [AlexandrosAlexiou/sakuin.nvim](https://github.com/AlexandrosAlexiou/sakuin.nvim) ![](https://img.shields.io/github/stars/AlexandrosAlexiou/sakuin.nvim) ![](https://img.shields.io/github/last-commit/AlexandrosAlexiou/sakuin.nvim) ![](https://img.shields.io/github/commit-activity/y/AlexandrosAlexiou/sakuin.nvim)
 - [sh1Nome/mini-pick-tgrep.nvim](https://github.com/sh1Nome/mini-pick-tgrep.nvim) ![](https://img.shields.io/github/stars/sh1Nome/mini-pick-tgrep.nvim) ![](https://img.shields.io/github/last-commit/sh1Nome/mini-pick-tgrep.nvim) ![](https://img.shields.io/github/commit-activity/y/sh1Nome/mini-pick-tgrep.nvim)
 - [hood/trig.nvim](https://github.com/hood/trig.nvim) ![](https://img.shields.io/github/stars/hood/trig.nvim) ![](https://img.shields.io/github/last-commit/hood/trig.nvim) ![](https://img.shields.io/github/commit-activity/y/hood/trig.nvim)
+- [4thwithme/ss.nvim](https://github.com/4thwithme/ss.nvim) ![](https://img.shields.io/github/stars/4thwithme/ss.nvim) ![](https://img.shields.io/github/last-commit/4thwithme/ss.nvim) ![](https://img.shields.io/github/commit-activity/y/4thwithme/ss.nvim)
 
 ### AST (Semantic search)
 
