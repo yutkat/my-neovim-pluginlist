@@ -108,6 +108,7 @@
 - [devdammit/openapi.nvim](https://github.com/devdammit/openapi.nvim) ![](https://img.shields.io/github/stars/devdammit/openapi.nvim) ![](https://img.shields.io/github/last-commit/devdammit/openapi.nvim) ![](https://img.shields.io/github/commit-activity/y/devdammit/openapi.nvim)
 - [Alnoir-0011/scalar-preview.nvim](https://github.com/Alnoir-0011/scalar-preview.nvim) ![](https://img.shields.io/github/stars/Alnoir-0011/scalar-preview.nvim) ![](https://img.shields.io/github/last-commit/Alnoir-0011/scalar-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/Alnoir-0011/scalar-preview.nvim)
 - [rinsyan0518/oas-glance.nvim](https://github.com/rinsyan0518/oas-glance.nvim) ![](https://img.shields.io/github/stars/rinsyan0518/oas-glance.nvim) ![](https://img.shields.io/github/last-commit/rinsyan0518/oas-glance.nvim) ![](https://img.shields.io/github/commit-activity/y/rinsyan0518/oas-glance.nvim)
+- [rusagaib/oas-preview.nvim](https://github.com/rusagaib/oas-preview.nvim) ![](https://img.shields.io/github/stars/rusagaib/oas-preview.nvim) ![](https://img.shields.io/github/last-commit/rusagaib/oas-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/rusagaib/oas-preview.nvim)
 
 ### Protocol buffer
 
