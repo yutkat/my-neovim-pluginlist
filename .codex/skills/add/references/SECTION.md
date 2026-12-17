@@ -1,32 +1,38 @@
 # ai.md
 ## AI Coding
-### OpenAI(ChatGPT)
+### OpenAI (ChatGPT)
 #### Codex
 #### Whisper
+### GPT4All
 ### Gemini
 #### Gemini CLI
 ### Antigravity
 ### Grok
 ### Multi LLM
-#### crush
+#### Avante
+#### gp.nvim
+#### Chatty AI
+#### Crush
 #### mods
-#### Generate Doc
-##### Mintlify Writer
 #### OpenAI-compatible API
 ### Llama
 ### Ollama
 ### Claude
 ### Claude Code
+#### Claude Code Sessions
+#### Claude Code Context
+#### Claude Code Review
+#### Claude Code Usage
 ### Amazon Q
 ### JetBrains AI
 ### DeepSeek
+#### DeepSeek Harness
 ### Devstral
 ### Devin
 ### OpenRouter
 ### Supermaven
-### greptile
+### Greptile
 ### Aider
-### CodeGate
 ### Otter
 ### CodeGemma
 ### Goose
@@ -36,18 +42,13 @@
 ### Codeium
 ### Continue
 ### Compass
-### Zeke
 ### Groq
-### Gen42 AI
 ### FastGPT Kagi
-### Codegeex
+### CodeGeeX
 ### forkyou
-### Bedrock
-### Blink AI
 ### tgpt
-### LiteLLM
 ### lsp-ai
-### LMStudio
+### LM Studio
 ### Machine Learning
 ### Fitten Code
 ### Giant AI
@@ -63,57 +64,61 @@
 ### Nanocoder
 ## AI Completion
 ### Claude
-### Copilot
-### Genie CLI
 ### DeepSeek
 ### Codex
+### Ollama
+### Llama
+### Sweep
+## Copilot
+### Copilot Chat
+### Copilot CLI
 ## Agent
 ### AGENTS.md
 ### Pi Coding Agent
-### Amp
+### omp
 ### Hermes
 ### Orca
 ### Herdr
-### omp
+### Rex
+### T3 Code
+### Factory Droid
 ## Agent Skills
 ## Chat
 ## AI Terminal
 ## ECA
 ## Cursor
+### Configuration File (.cursor)
 ## Kiro
 ## CodeCompanion
-### GitLab Guo
-### Chatblade
+### Adapters
+#### Copilot Enterprise
+#### GitLab Duo
 ## Error Fix Support
 ## Review
-### crit
-### Code review
+### Crit
 ## Documentation
 ## Pair Programming
 ## Token Count
-## log
+## Log
 ## Plan
 ## REPL
 ## Writefull
 ## Neovim Command
 ## Copy File Context
-## LLM context
+## LLM Context
 ## RAG
-## Model Context Protocol(MCP)
-### MCP SDK
-#### Stainless
-#### Server
+## Model Context Protocol (MCP)
+### MCP Client
+### MCP Server
 ## ACP
-## ignore
-## Hallucination
-## Configuration File (.cursor)
+## Ignore
 ## AI Content Detection
 ## Integration
 ### Linkup
 ### LLM CLI
+### Genie CLI
 ### Gennie CLI
 ### llmcat
-### Whisper Transcribe
 ### SeaGOAT
 
 # analytics.md
