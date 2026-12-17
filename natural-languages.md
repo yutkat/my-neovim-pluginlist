@@ -24,6 +24,7 @@
 - [confusedkernel/elicit.nvim](https://github.com/confusedkernel/elicit.nvim) ![](https://img.shields.io/github/stars/confusedkernel/elicit.nvim) ![](https://img.shields.io/github/last-commit/confusedkernel/elicit.nvim) ![](https://img.shields.io/github/commit-activity/y/confusedkernel/elicit.nvim)
 - [maxonvim/hi-pos.nvim](https://github.com/maxonvim/hi-pos.nvim) ![](https://img.shields.io/github/stars/maxonvim/hi-pos.nvim) ![](https://img.shields.io/github/last-commit/maxonvim/hi-pos.nvim) ![](https://img.shields.io/github/commit-activity/y/maxonvim/hi-pos.nvim)
 - [JWShaw/nvim-m17n](https://github.com/JWShaw/nvim-m17n) ![](https://img.shields.io/github/stars/JWShaw/nvim-m17n) ![](https://img.shields.io/github/last-commit/JWShaw/nvim-m17n) ![](https://img.shields.io/github/commit-activity/y/JWShaw/nvim-m17n)
+- [chenasraf/inline-bidi.nvim](https://github.com/chenasraf/inline-bidi.nvim) ![](https://img.shields.io/github/stars/chenasraf/inline-bidi.nvim) ![](https://img.shields.io/github/last-commit/chenasraf/inline-bidi.nvim) ![](https://img.shields.io/github/commit-activity/y/chenasraf/inline-bidi.nvim)
 
 ### CJK
 

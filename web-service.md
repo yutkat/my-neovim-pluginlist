@@ -98,6 +98,7 @@
   - [Datacircle](#datacircle)
   - [Boot.dev](#bootdev)
   - [Holodex](#holodex)
+  - [Autotouch](#autotouch)
 - [Web3](#web3)
 - [CI](#ci)
   - [Multi-provider](#multi-provider-1)
@@ -575,6 +576,10 @@
 ### Holodex
 
 - [toasted-cornkernels/holodex.nvim](https://github.com/toasted-cornkernels/holodex.nvim) ![](https://img.shields.io/github/stars/toasted-cornkernels/holodex.nvim) ![](https://img.shields.io/github/last-commit/toasted-cornkernels/holodex.nvim) ![](https://img.shields.io/github/commit-activity/y/toasted-cornkernels/holodex.nvim)
+
+### Autotouch
+
+- [Autotouch-AI/autotouch.nvim](https://github.com/Autotouch-AI/autotouch.nvim) ![](https://img.shields.io/github/stars/Autotouch-AI/autotouch.nvim) ![](https://img.shields.io/github/last-commit/Autotouch-AI/autotouch.nvim) ![](https://img.shields.io/github/commit-activity/y/Autotouch-AI/autotouch.nvim)
 
 ## Web3
 

@@ -39,6 +39,7 @@
       - [format](#format)
     - [Crystal](#crystal)
     - [Erlang](#erlang)
+    - [Gleam](#gleam)
       - [hex](#hex)
     - [Elixir](#elixir)
       - [Hex](#hex)
@@ -302,6 +303,7 @@
 - [irohn/nix.nvim](https://github.com/irohn/nix.nvim) ![](https://img.shields.io/github/stars/irohn/nix.nvim) ![](https://img.shields.io/github/last-commit/irohn/nix.nvim) ![](https://img.shields.io/github/commit-activity/y/irohn/nix.nvim)
 - [skyethepinkcat/nvim-nixmodules](https://github.com/skyethepinkcat/nvim-nixmodules) ![](https://img.shields.io/github/stars/skyethepinkcat/nvim-nixmodules) ![](https://img.shields.io/github/last-commit/skyethepinkcat/nvim-nixmodules) ![](https://img.shields.io/github/commit-activity/y/skyethepinkcat/nvim-nixmodules)
 - [JHolba/conform-nix.nvim](https://github.com/JHolba/conform-nix.nvim) ![](https://img.shields.io/github/stars/JHolba/conform-nix.nvim) ![](https://img.shields.io/github/last-commit/JHolba/conform-nix.nvim) ![](https://img.shields.io/github/commit-activity/y/JHolba/conform-nix.nvim)
+- [sergioia-dev/nix.nvim](https://github.com/sergioia-dev/nix.nvim) ![](https://img.shields.io/github/stars/sergioia-dev/nix.nvim) ![](https://img.shields.io/github/last-commit/sergioia-dev/nix.nvim) ![](https://img.shields.io/github/commit-activity/y/sergioia-dev/nix.nvim)
 
 #### Noir
 
@@ -508,6 +510,10 @@
 - [lost22git/crystal.nvim](https://github.com/lost22git/crystal.nvim) ![](https://img.shields.io/github/stars/lost22git/crystal.nvim) ![](https://img.shields.io/github/last-commit/lost22git/crystal.nvim) ![](https://img.shields.io/github/commit-activity/y/lost22git/crystal.nvim)
 - [LolsonX/crystal.nvim](https://github.com/LolsonX/crystal.nvim) ![](https://img.shields.io/github/stars/LolsonX/crystal.nvim) ![](https://img.shields.io/github/last-commit/LolsonX/crystal.nvim) ![](https://img.shields.io/github/commit-activity/y/LolsonX/crystal.nvim)
 - [andrius/crystal.nvim](https://github.com/andrius/crystal.nvim) ![](https://img.shields.io/github/stars/andrius/crystal.nvim) ![](https://img.shields.io/github/last-commit/andrius/crystal.nvim) ![](https://img.shields.io/github/commit-activity/y/andrius/crystal.nvim)
+
+#### Gleam
+
+- [RudolfVonKrugstein/gleam-lookup.nvim](https://github.com/RudolfVonKrugstein/gleam-lookup.nvim) ![](https://img.shields.io/github/stars/RudolfVonKrugstein/gleam-lookup.nvim) ![](https://img.shields.io/github/last-commit/RudolfVonKrugstein/gleam-lookup.nvim) ![](https://img.shields.io/github/commit-activity/y/RudolfVonKrugstein/gleam-lookup.nvim)
 
 #### Erlang
 

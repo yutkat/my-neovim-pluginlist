@@ -133,6 +133,7 @@
 
 - [niels4/websocket-text-relay.nvim](https://github.com/niels4/websocket-text-relay.nvim) ![](https://img.shields.io/github/stars/niels4/websocket-text-relay.nvim) ![](https://img.shields.io/github/last-commit/niels4/websocket-text-relay.nvim) ![](https://img.shields.io/github/commit-activity/y/niels4/websocket-text-relay.nvim)
 - [mtkld/wswrite.nvim](https://github.com/mtkld/wswrite.nvim) ![](https://img.shields.io/github/stars/mtkld/wswrite.nvim) ![](https://img.shields.io/github/last-commit/mtkld/wswrite.nvim) ![](https://img.shields.io/github/commit-activity/y/mtkld/wswrite.nvim)
+- [age15abhi/socketio.nvim](https://github.com/age15abhi/socketio.nvim) ![](https://img.shields.io/github/stars/age15abhi/socketio.nvim) ![](https://img.shields.io/github/last-commit/age15abhi/socketio.nvim) ![](https://img.shields.io/github/commit-activity/y/age15abhi/socketio.nvim)
 
 ### MQTT
 
@@ -148,6 +149,7 @@
 - [abidibo/nvim-httpyac](https://github.com/abidibo/nvim-httpyac) ![](https://img.shields.io/github/stars/abidibo/nvim-httpyac) ![](https://img.shields.io/github/last-commit/abidibo/nvim-httpyac) ![](https://img.shields.io/github/commit-activity/y/abidibo/nvim-httpyac)
 - [SuriyaRuk/httpyac.nvim](https://github.com/SuriyaRuk/httpyac.nvim) ![](https://img.shields.io/github/stars/SuriyaRuk/httpyac.nvim) ![](https://img.shields.io/github/last-commit/SuriyaRuk/httpyac.nvim) ![](https://img.shields.io/github/commit-activity/y/SuriyaRuk/httpyac.nvim)
 - [cristianradulescu/httpfly.nvim](https://github.com/cristianradulescu/httpfly.nvim) ![](https://img.shields.io/github/stars/cristianradulescu/httpfly.nvim) ![](https://img.shields.io/github/last-commit/cristianradulescu/httpfly.nvim) ![](https://img.shields.io/github/commit-activity/y/cristianradulescu/httpfly.nvim)
+- [19bischof/nvim-httpyac-runner](https://github.com/19bischof/nvim-httpyac-runner) ![](https://img.shields.io/github/stars/19bischof/nvim-httpyac-runner) ![](https://img.shields.io/github/last-commit/19bischof/nvim-httpyac-runner) ![](https://img.shields.io/github/commit-activity/y/19bischof/nvim-httpyac-runner)
 
 ### HL7
 
