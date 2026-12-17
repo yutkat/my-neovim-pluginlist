@@ -291,6 +291,7 @@
 - [sigurdurf/md-render.nvim](https://github.com/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/stars/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/last-commit/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/commit-activity/y/sigurdurf/md-render.nvim)
 - [stellarjmr/typeset.nvim](https://github.com/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/stars/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/last-commit/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/stellarjmr/typeset.nvim)
 - [nyatsui/mdpreview.nvim](https://github.com/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/stars/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/mdpreview.nvim)
+- [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/stars/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/last-commit/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/commit-activity/y/WINSDK/leaf-md.nvim)
 
 ##### Python
 
@@ -619,6 +620,7 @@
 #### Markdown review
 
 - [esivres/mdrev.nvim](https://github.com/esivres/mdrev.nvim) ![](https://img.shields.io/github/stars/esivres/mdrev.nvim) ![](https://img.shields.io/github/last-commit/esivres/mdrev.nvim) ![](https://img.shields.io/github/commit-activity/y/esivres/mdrev.nvim)
+- [IdoKendo/mrsf.nvim](https://github.com/IdoKendo/mrsf.nvim) ![](https://img.shields.io/github/stars/IdoKendo/mrsf.nvim) ![](https://img.shields.io/github/last-commit/IdoKendo/mrsf.nvim) ![](https://img.shields.io/github/commit-activity/y/IdoKendo/mrsf.nvim)
 
 ### Documentation viewer
 

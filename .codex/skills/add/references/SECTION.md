@@ -1179,6 +1179,7 @@
 ##### test
 ##### format
 #### Crystal
+#### Gleam
 #### Erlang
 ##### hex
 #### Elixir
@@ -2520,6 +2521,7 @@
 ### Datacircle
 ### Boot.dev
 ### Holodex
+### Autotouch
 ## Web3
 ## CI
 ### Multi-provider

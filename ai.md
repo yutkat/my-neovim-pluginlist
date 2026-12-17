@@ -642,6 +642,7 @@
 - [zhliau/agent-feed.nvim](https://github.com/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/stars/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/last-commit/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/agent-feed.nvim)
 - [zach-short/agent-status.nvim](https://github.com/zach-short/agent-status.nvim) ![](https://img.shields.io/github/stars/zach-short/agent-status.nvim) ![](https://img.shields.io/github/last-commit/zach-short/agent-status.nvim) ![](https://img.shields.io/github/commit-activity/y/zach-short/agent-status.nvim)
 - [crisecheverria/titan.nvim](https://github.com/crisecheverria/titan.nvim) ![](https://img.shields.io/github/stars/crisecheverria/titan.nvim) ![](https://img.shields.io/github/last-commit/crisecheverria/titan.nvim) ![](https://img.shields.io/github/commit-activity/y/crisecheverria/titan.nvim)
+- [yashanand1910/handy.nvim](https://github.com/yashanand1910/handy.nvim) ![](https://img.shields.io/github/stars/yashanand1910/handy.nvim) ![](https://img.shields.io/github/last-commit/yashanand1910/handy.nvim) ![](https://img.shields.io/github/commit-activity/y/yashanand1910/handy.nvim)
 
 ### Amazon Q
 
@@ -1065,6 +1066,7 @@
 - [ST3ALT4/wisp.nvim](https://github.com/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/stars/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/last-commit/ST3ALT4/wisp.nvim) ![](https://img.shields.io/github/commit-activity/y/ST3ALT4/wisp.nvim)
 - [schleg/agent-send.nvim](https://github.com/schleg/agent-send.nvim) ![](https://img.shields.io/github/stars/schleg/agent-send.nvim) ![](https://img.shields.io/github/last-commit/schleg/agent-send.nvim) ![](https://img.shields.io/github/commit-activity/y/schleg/agent-send.nvim)
 - [nolanmccleary/munchkin.nvim](https://github.com/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/stars/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/last-commit/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/commit-activity/y/nolanmccleary/munchkin.nvim)
+- [LoneWolfHT/t3courier.nvim](https://github.com/LoneWolfHT/t3courier.nvim) ![](https://img.shields.io/github/stars/LoneWolfHT/t3courier.nvim) ![](https://img.shields.io/github/last-commit/LoneWolfHT/t3courier.nvim) ![](https://img.shields.io/github/commit-activity/y/LoneWolfHT/t3courier.nvim)
 
 ### AGENTS.md
 
@@ -1260,6 +1262,7 @@
 - [PrashanthShetty/rex-ai.nvim](https://github.com/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/stars/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/last-commit/PrashanthShetty/rex-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/PrashanthShetty/rex-ai.nvim)
 - [pyman666/agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/stars/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/last-commit/pyman666/agent-buffer.nvim) ![](https://img.shields.io/github/commit-activity/y/pyman666/agent-buffer.nvim)
 - [catvitalio/agent-tabs.nvim](https://github.com/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/stars/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/last-commit/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/commit-activity/y/catvitalio/agent-tabs.nvim)
+- [alesima/ai-terminals.nvim](https://github.com/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/stars/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/last-commit/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/commit-activity/y/alesima/ai-terminals.nvim)
 
 ## ECA
 
@@ -1459,6 +1462,7 @@
 - [kzzis/differ.nvim](https://github.com/kzzis/differ.nvim) ![](https://img.shields.io/github/stars/kzzis/differ.nvim) ![](https://img.shields.io/github/last-commit/kzzis/differ.nvim) ![](https://img.shields.io/github/commit-activity/y/kzzis/differ.nvim)
 - [LucasAVasco/punctilious-ai.nvim](https://github.com/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/stars/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/last-commit/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/LucasAVasco/punctilious-ai.nvim)
 - [therestlesscat/agent-review.nvim](https://github.com/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/stars/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/last-commit/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/commit-activity/y/therestlesscat/agent-review.nvim)
+- [brbrr/bailiff.nvim](https://github.com/brbrr/bailiff.nvim) ![](https://img.shields.io/github/stars/brbrr/bailiff.nvim) ![](https://img.shields.io/github/last-commit/brbrr/bailiff.nvim) ![](https://img.shields.io/github/commit-activity/y/brbrr/bailiff.nvim)
 
 ## Documentation
 

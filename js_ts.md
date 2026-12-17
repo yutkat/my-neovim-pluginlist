@@ -90,6 +90,7 @@
 - [roycrippen4/webdev.nvim](https://github.com/roycrippen4/webdev.nvim) ![](https://img.shields.io/github/stars/roycrippen4/webdev.nvim) ![](https://img.shields.io/github/last-commit/roycrippen4/webdev.nvim) ![](https://img.shields.io/github/commit-activity/y/roycrippen4/webdev.nvim)
 - [diananem/ascend.nvim](https://github.com/diananem/ascend.nvim) ![](https://img.shields.io/github/stars/diananem/ascend.nvim) ![](https://img.shields.io/github/last-commit/diananem/ascend.nvim) ![](https://img.shields.io/github/commit-activity/y/diananem/ascend.nvim)
 - [RielJ/ts-sql.nvim](https://github.com/RielJ/ts-sql.nvim) ![](https://img.shields.io/github/stars/RielJ/ts-sql.nvim) ![](https://img.shields.io/github/last-commit/RielJ/ts-sql.nvim) ![](https://img.shields.io/github/commit-activity/y/RielJ/ts-sql.nvim)
+- [rashedInt32/hitch.nvim](https://github.com/rashedInt32/hitch.nvim) ![](https://img.shields.io/github/stars/rashedInt32/hitch.nvim) ![](https://img.shields.io/github/last-commit/rashedInt32/hitch.nvim) ![](https://img.shields.io/github/commit-activity/y/rashedInt32/hitch.nvim)
 
 ### string
 

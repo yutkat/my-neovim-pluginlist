@@ -94,6 +94,7 @@
 - [KaySum/lazygit-icons.nvim](https://github.com/KaySum/lazygit-icons.nvim) ![](https://img.shields.io/github/stars/KaySum/lazygit-icons.nvim) ![](https://img.shields.io/github/last-commit/KaySum/lazygit-icons.nvim) ![](https://img.shields.io/github/commit-activity/y/KaySum/lazygit-icons.nvim)
 - [mrumpelnik/sfsymbols.nvim](https://github.com/mrumpelnik/sfsymbols.nvim) ![](https://img.shields.io/github/stars/mrumpelnik/sfsymbols.nvim) ![](https://img.shields.io/github/last-commit/mrumpelnik/sfsymbols.nvim) ![](https://img.shields.io/github/commit-activity/y/mrumpelnik/sfsymbols.nvim)
 - [dirichy/flash-any-nerdfont.nvim](https://github.com/dirichy/flash-any-nerdfont.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-nerdfont.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-nerdfont.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-nerdfont.nvim)
+- [prjctimg/icons.nvim](https://github.com/prjctimg/icons.nvim) ![](https://img.shields.io/github/stars/prjctimg/icons.nvim) ![](https://img.shields.io/github/last-commit/prjctimg/icons.nvim) ![](https://img.shields.io/github/commit-activity/y/prjctimg/icons.nvim)
 
 ### Devicon color
 

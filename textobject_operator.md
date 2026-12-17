@@ -37,6 +37,7 @@
 - [abhinavnatarajan/onword.nvim](https://github.com/abhinavnatarajan/onword.nvim) ![](https://img.shields.io/github/stars/abhinavnatarajan/onword.nvim) ![](https://img.shields.io/github/last-commit/abhinavnatarajan/onword.nvim) ![](https://img.shields.io/github/commit-activity/y/abhinavnatarajan/onword.nvim)
 - [janecodelife/tiny-textobject.nvim](https://github.com/janecodelife/tiny-textobject.nvim) ![](https://img.shields.io/github/stars/janecodelife/tiny-textobject.nvim) ![](https://img.shields.io/github/last-commit/janecodelife/tiny-textobject.nvim) ![](https://img.shields.io/github/commit-activity/y/janecodelife/tiny-textobject.nvim)
 - [gw31415/commentobj.nvim](https://github.com/gw31415/commentobj.nvim) ![](https://img.shields.io/github/stars/gw31415/commentobj.nvim) ![](https://img.shields.io/github/last-commit/gw31415/commentobj.nvim) ![](https://img.shields.io/github/commit-activity/y/gw31415/commentobj.nvim)
+- [Chiarandini/textobjects-extras.nvim](https://github.com/Chiarandini/textobjects-extras.nvim) ![](https://img.shields.io/github/stars/Chiarandini/textobjects-extras.nvim) ![](https://img.shields.io/github/last-commit/Chiarandini/textobjects-extras.nvim) ![](https://img.shields.io/github/commit-activity/y/Chiarandini/textobjects-extras.nvim)
 
 ### Unit
 

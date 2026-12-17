@@ -162,11 +162,13 @@
 - [XXiaoA/cell.nvim](https://github.com/XXiaoA/cell.nvim) ![](https://img.shields.io/github/stars/XXiaoA/cell.nvim) ![](https://img.shields.io/github/last-commit/XXiaoA/cell.nvim) ![](https://img.shields.io/github/commit-activity/y/XXiaoA/cell.nvim)
 - [ga2631/csvsql.nvim](https://github.com/ga2631/csvsql.nvim) ![](https://img.shields.io/github/stars/ga2631/csvsql.nvim) ![](https://img.shields.io/github/last-commit/ga2631/csvsql.nvim) ![](https://img.shields.io/github/commit-activity/y/ga2631/csvsql.nvim)
 - [gen4438/masu.nvim](https://github.com/gen4438/masu.nvim) ![](https://img.shields.io/github/stars/gen4438/masu.nvim) ![](https://img.shields.io/github/last-commit/gen4438/masu.nvim) ![](https://img.shields.io/github/commit-activity/y/gen4438/masu.nvim)
+- [wumuzi918-del/csv-ocr-audit.nvim](https://github.com/wumuzi918-del/csv-ocr-audit.nvim) ![](https://img.shields.io/github/stars/wumuzi918-del/csv-ocr-audit.nvim) ![](https://img.shields.io/github/last-commit/wumuzi918-del/csv-ocr-audit.nvim) ![](https://img.shields.io/github/commit-activity/y/wumuzi918-del/csv-ocr-audit.nvim)
 
 ### Turtle / SPARQL
 
 - [SemanticWebLanguageServer/swls.nvim](https://github.com/SemanticWebLanguageServer/swls.nvim) ![](https://img.shields.io/github/stars/SemanticWebLanguageServer/swls.nvim) ![](https://img.shields.io/github/last-commit/SemanticWebLanguageServer/swls.nvim) ![](https://img.shields.io/github/commit-activity/y/SemanticWebLanguageServer/swls.nvim)
 - [simanga-dev/rdf-graph.nvim](https://github.com/simanga-dev/rdf-graph.nvim) ![](https://img.shields.io/github/stars/simanga-dev/rdf-graph.nvim) ![](https://img.shields.io/github/last-commit/simanga-dev/rdf-graph.nvim) ![](https://img.shields.io/github/commit-activity/y/simanga-dev/rdf-graph.nvim)
+- [knowboard/knowboard.nvim](https://github.com/knowboard/knowboard.nvim) ![](https://img.shields.io/github/stars/knowboard/knowboard.nvim) ![](https://img.shields.io/github/last-commit/knowboard/knowboard.nvim) ![](https://img.shields.io/github/commit-activity/y/knowboard/knowboard.nvim)
 
 ### Cron
 
