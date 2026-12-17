@@ -205,8 +205,6 @@
 
 #### Karabiner
 
-- [Gai-H/karabiner-active-variable.nvim](https://github.com/Gai-H/karabiner-active-variable.nvim) ![](https://img.shields.io/github/stars/Gai-H/karabiner-active-variable.nvim) ![](https://img.shields.io/github/last-commit/Gai-H/karabiner-active-variable.nvim) ![](https://img.shields.io/github/commit-activity/y/Gai-H/karabiner-active-variable.nvim)
-
 #### Theme
 
 - [twenty9-labs/neotone.nvim](https://github.com/twenty9-labs/neotone.nvim) ![](https://img.shields.io/github/stars/twenty9-labs/neotone.nvim) ![](https://img.shields.io/github/last-commit/twenty9-labs/neotone.nvim) ![](https://img.shields.io/github/commit-activity/y/twenty9-labs/neotone.nvim)
