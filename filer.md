@@ -76,6 +76,7 @@
   - [malewicz1337/oil-git.nvim](https://github.com/malewicz1337/oil-git.nvim) ![](https://img.shields.io/github/stars/malewicz1337/oil-git.nvim) ![](https://img.shields.io/github/last-commit/malewicz1337/oil-git.nvim) ![](https://img.shields.io/github/commit-activity/y/malewicz1337/oil-git.nvim)
   - [lukaszmoskwa/oil-command.nvim](https://github.com/lukaszmoskwa/oil-command.nvim) ![](https://img.shields.io/github/stars/lukaszmoskwa/oil-command.nvim) ![](https://img.shields.io/github/last-commit/lukaszmoskwa/oil-command.nvim) ![](https://img.shields.io/github/commit-activity/y/lukaszmoskwa/oil-command.nvim)
   - [0x0003/oil-grapple.nvim](https://github.com/0x0003/oil-grapple.nvim) ![](https://img.shields.io/github/stars/0x0003/oil-grapple.nvim) ![](https://img.shields.io/github/last-commit/0x0003/oil-grapple.nvim) ![](https://img.shields.io/github/commit-activity/y/0x0003/oil-grapple.nvim)
+  - [Aethar01/oil-columns.nvim](https://github.com/Aethar01/oil-columns.nvim) ![](https://img.shields.io/github/stars/Aethar01/oil-columns.nvim) ![](https://img.shields.io/github/last-commit/Aethar01/oil-columns.nvim) ![](https://img.shields.io/github/commit-activity/y/Aethar01/oil-columns.nvim)
 - [ms-jpq/chadtree](https://github.com/ms-jpq/chadtree) ![](https://img.shields.io/github/stars/ms-jpq/chadtree) ![](https://img.shields.io/github/last-commit/ms-jpq/chadtree) ![](https://img.shields.io/github/commit-activity/y/ms-jpq/chadtree)
 - [tamago324/lir.nvim](https://github.com/tamago324/lir.nvim) ![](https://img.shields.io/github/stars/tamago324/lir.nvim) ![](https://img.shields.io/github/last-commit/tamago324/lir.nvim) ![](https://img.shields.io/github/commit-activity/y/tamago324/lir.nvim)
 - [Xuyuanp/yanil](https://github.com/Xuyuanp/yanil) ![](https://img.shields.io/github/stars/Xuyuanp/yanil) ![](https://img.shields.io/github/last-commit/Xuyuanp/yanil) ![](https://img.shields.io/github/commit-activity/y/Xuyuanp/yanil)
@@ -148,6 +149,7 @@
 - [tox2ik/genja-oily.nvim](https://github.com/tox2ik/genja-oily.nvim) ![](https://img.shields.io/github/stars/tox2ik/genja-oily.nvim) ![](https://img.shields.io/github/last-commit/tox2ik/genja-oily.nvim) ![](https://img.shields.io/github/commit-activity/y/tox2ik/genja-oily.nvim)
 - [jceb/directory-mappings.nvim](https://github.com/jceb/directory-mappings.nvim) ![](https://img.shields.io/github/stars/jceb/directory-mappings.nvim) ![](https://img.shields.io/github/last-commit/jceb/directory-mappings.nvim) ![](https://img.shields.io/github/commit-activity/y/jceb/directory-mappings.nvim)
 - [lewis262626/dirtree.nvim](https://github.com/lewis262626/dirtree.nvim) ![](https://img.shields.io/github/stars/lewis262626/dirtree.nvim) ![](https://img.shields.io/github/last-commit/lewis262626/dirtree.nvim) ![](https://img.shields.io/github/commit-activity/y/lewis262626/dirtree.nvim)
+- [dalmurii/RdSh5.nvim](https://github.com/dalmurii/RdSh5.nvim) ![](https://img.shields.io/github/stars/dalmurii/RdSh5.nvim) ![](https://img.shields.io/github/last-commit/dalmurii/RdSh5.nvim) ![](https://img.shields.io/github/commit-activity/y/dalmurii/RdSh5.nvim)
 
 ### Simple
 

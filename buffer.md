@@ -320,6 +320,7 @@
 - [jgYro/watcher.nvim](https://github.com/jgYro/watcher.nvim) ![](https://img.shields.io/github/stars/jgYro/watcher.nvim) ![](https://img.shields.io/github/last-commit/jgYro/watcher.nvim) ![](https://img.shields.io/github/commit-activity/y/jgYro/watcher.nvim)
 - [micampe/autoread-diff.nvim](https://github.com/micampe/autoread-diff.nvim) ![](https://img.shields.io/github/stars/micampe/autoread-diff.nvim) ![](https://img.shields.io/github/last-commit/micampe/autoread-diff.nvim) ![](https://img.shields.io/github/commit-activity/y/micampe/autoread-diff.nvim)
 - [skhan75/tailf.nvim](https://github.com/skhan75/tailf.nvim) ![](https://img.shields.io/github/stars/skhan75/tailf.nvim) ![](https://img.shields.io/github/last-commit/skhan75/tailf.nvim) ![](https://img.shields.io/github/commit-activity/y/skhan75/tailf.nvim)
+- [rabirabirara/autoread.nvim](https://github.com/rabirabirara/autoread.nvim) ![](https://img.shields.io/github/stars/rabirabirara/autoread.nvim) ![](https://img.shields.io/github/last-commit/rabirabirara/autoread.nvim) ![](https://img.shields.io/github/commit-activity/y/rabirabirara/autoread.nvim)
 
 #### access control
 

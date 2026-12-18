@@ -986,6 +986,7 @@
 #### VPN
 #### JFrog Artifactory
 #### Observability
+#### Loki and Prometheus
 ### DataDog
 #### Terraform
 ##### atmos

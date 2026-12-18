@@ -1680,6 +1680,7 @@
 - [nolleh/omniac.nvim](https://github.com/nolleh/omniac.nvim) ![](https://img.shields.io/github/stars/nolleh/omniac.nvim) ![](https://img.shields.io/github/last-commit/nolleh/omniac.nvim) ![](https://img.shields.io/github/commit-activity/y/nolleh/omniac.nvim)
 - [zenodea/quickask.nvim](https://github.com/zenodea/quickask.nvim) ![](https://img.shields.io/github/stars/zenodea/quickask.nvim) ![](https://img.shields.io/github/last-commit/zenodea/quickask.nvim) ![](https://img.shields.io/github/commit-activity/y/zenodea/quickask.nvim)
 - [anonymous-dev-org/0x0.nvim](https://github.com/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/stars/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/last-commit/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/commit-activity/y/anonymous-dev-org/0x0.nvim)
+- [kristijanhusak/acp-agent.nvim](https://github.com/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/stars/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/last-commit/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/kristijanhusak/acp-agent.nvim)
 
 ## Ignore
 

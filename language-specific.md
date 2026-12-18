@@ -536,6 +536,7 @@
 - [aerosol/nvim-exunit](https://github.com/aerosol/nvim-exunit) ![](https://img.shields.io/github/stars/aerosol/nvim-exunit) ![](https://img.shields.io/github/last-commit/aerosol/nvim-exunit) ![](https://img.shields.io/github/commit-activity/y/aerosol/nvim-exunit)
 - [JustSomeContent/elixir-gaps.nvim](https://github.com/JustSomeContent/elixir-gaps.nvim) ![](https://img.shields.io/github/stars/JustSomeContent/elixir-gaps.nvim) ![](https://img.shields.io/github/last-commit/JustSomeContent/elixir-gaps.nvim) ![](https://img.shields.io/github/commit-activity/y/JustSomeContent/elixir-gaps.nvim)
 - [jacobat/exjmp.nvim](https://github.com/jacobat/exjmp.nvim) ![](https://img.shields.io/github/stars/jacobat/exjmp.nvim) ![](https://img.shields.io/github/last-commit/jacobat/exjmp.nvim) ![](https://img.shields.io/github/commit-activity/y/jacobat/exjmp.nvim)
+- [kartacze/livebook.nvim](https://github.com/kartacze/livebook.nvim) ![](https://img.shields.io/github/stars/kartacze/livebook.nvim) ![](https://img.shields.io/github/last-commit/kartacze/livebook.nvim) ![](https://img.shields.io/github/commit-activity/y/kartacze/livebook.nvim)
 
 ##### Hex
 
@@ -813,6 +814,7 @@
 #### Cedar
 
 - [edmondop/cedar.nvim](https://github.com/edmondop/cedar.nvim) ![](https://img.shields.io/github/stars/edmondop/cedar.nvim) ![](https://img.shields.io/github/last-commit/edmondop/cedar.nvim) ![](https://img.shields.io/github/commit-activity/y/edmondop/cedar.nvim)
+- [micahhausler/cedar.nvim](https://github.com/micahhausler/cedar.nvim) ![](https://img.shields.io/github/stars/micahhausler/cedar.nvim) ![](https://img.shields.io/github/last-commit/micahhausler/cedar.nvim) ![](https://img.shields.io/github/commit-activity/y/micahhausler/cedar.nvim)
 
 #### Processing
 
