@@ -292,6 +292,7 @@
 - [stellarjmr/typeset.nvim](https://github.com/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/stars/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/last-commit/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/stellarjmr/typeset.nvim)
 - [nyatsui/mdpreview.nvim](https://github.com/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/stars/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/mdpreview.nvim)
 - [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/stars/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/last-commit/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/commit-activity/y/WINSDK/leaf-md.nvim)
+- [caenrique/markdown-browser.nvim](https://github.com/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/stars/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/last-commit/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/commit-activity/y/caenrique/markdown-browser.nvim)
 
 ##### Python
 

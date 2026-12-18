@@ -335,6 +335,7 @@
 - [dommcdev/s16.nvim](https://github.com/dommcdev/s16.nvim) ![](https://img.shields.io/github/stars/dommcdev/s16.nvim) ![](https://img.shields.io/github/last-commit/dommcdev/s16.nvim) ![](https://img.shields.io/github/commit-activity/y/dommcdev/s16.nvim)
 - [simd-labs/nvim-simdref](https://github.com/simd-labs/nvim-simdref) ![](https://img.shields.io/github/stars/simd-labs/nvim-simdref) ![](https://img.shields.io/github/last-commit/simd-labs/nvim-simdref) ![](https://img.shields.io/github/commit-activity/y/simd-labs/nvim-simdref)
 - [antob/c64.nvim](https://github.com/antob/c64.nvim) ![](https://img.shields.io/github/stars/antob/c64.nvim) ![](https://img.shields.io/github/last-commit/antob/c64.nvim) ![](https://img.shields.io/github/commit-activity/y/antob/c64.nvim)
+- [mladicstefan/uops.nvim](https://github.com/mladicstefan/uops.nvim) ![](https://img.shields.io/github/stars/mladicstefan/uops.nvim) ![](https://img.shields.io/github/last-commit/mladicstefan/uops.nvim) ![](https://img.shields.io/github/commit-activity/y/mladicstefan/uops.nvim)
 
 ## Linux kernel development
 

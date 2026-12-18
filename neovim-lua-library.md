@@ -167,6 +167,7 @@
 - [pysan3/pathlib.nvim](https://github.com/pysan3/pathlib.nvim) ![](https://img.shields.io/github/stars/pysan3/pathlib.nvim) ![](https://img.shields.io/github/last-commit/pysan3/pathlib.nvim) ![](https://img.shields.io/github/commit-activity/y/pysan3/pathlib.nvim)
 - [tfpickard/pathcheck.nvim](https://github.com/tfpickard/pathcheck.nvim) ![](https://img.shields.io/github/stars/tfpickard/pathcheck.nvim) ![](https://img.shields.io/github/last-commit/tfpickard/pathcheck.nvim) ![](https://img.shields.io/github/commit-activity/y/tfpickard/pathcheck.nvim)
 - [mathematicalninja/pathjoin.nvim](https://github.com/mathematicalninja/pathjoin.nvim) ![](https://img.shields.io/github/stars/mathematicalninja/pathjoin.nvim) ![](https://img.shields.io/github/last-commit/mathematicalninja/pathjoin.nvim) ![](https://img.shields.io/github/commit-activity/y/mathematicalninja/pathjoin.nvim)
+- [matu3ba/pathconv.nvim](https://github.com/matu3ba/pathconv.nvim) ![](https://img.shields.io/github/stars/matu3ba/pathconv.nvim) ![](https://img.shields.io/github/last-commit/matu3ba/pathconv.nvim) ![](https://img.shields.io/github/commit-activity/y/matu3ba/pathconv.nvim)
 
 ## Exec
 
@@ -202,6 +203,7 @@
 - [yesitsfebreeze/space.nvim](https://github.com/yesitsfebreeze/space.nvim) ![](https://img.shields.io/github/stars/yesitsfebreeze/space.nvim) ![](https://img.shields.io/github/last-commit/yesitsfebreeze/space.nvim) ![](https://img.shields.io/github/commit-activity/y/yesitsfebreeze/space.nvim)
 - [drehren/fltwin.nvim](https://github.com/drehren/fltwin.nvim) ![](https://img.shields.io/github/stars/drehren/fltwin.nvim) ![](https://img.shields.io/github/last-commit/drehren/fltwin.nvim) ![](https://img.shields.io/github/commit-activity/y/drehren/fltwin.nvim)
 - [aevre/win.nvim](https://github.com/aevre/win.nvim) ![](https://img.shields.io/github/stars/aevre/win.nvim) ![](https://img.shields.io/github/last-commit/aevre/win.nvim) ![](https://img.shields.io/github/commit-activity/y/aevre/win.nvim)
+- [maxdlr/legolar.nvim](https://github.com/maxdlr/legolar.nvim) ![](https://img.shields.io/github/stars/maxdlr/legolar.nvim) ![](https://img.shields.io/github/last-commit/maxdlr/legolar.nvim) ![](https://img.shields.io/github/commit-activity/y/maxdlr/legolar.nvim)
 
 ### HTML
 
