@@ -668,6 +668,7 @@
 - [S1M0N38/ccusage.nvim](https://github.com/S1M0N38/ccusage.nvim) ![](https://img.shields.io/github/stars/S1M0N38/ccusage.nvim) ![](https://img.shields.io/github/last-commit/S1M0N38/ccusage.nvim) ![](https://img.shields.io/github/commit-activity/y/S1M0N38/ccusage.nvim)
 - [Namacha411/ccusage.nvim](https://github.com/Namacha411/ccusage.nvim) ![](https://img.shields.io/github/stars/Namacha411/ccusage.nvim) ![](https://img.shields.io/github/last-commit/Namacha411/ccusage.nvim) ![](https://img.shields.io/github/commit-activity/y/Namacha411/ccusage.nvim)
 - [SimeonGrancharov/claude-cost.nvim](https://github.com/SimeonGrancharov/claude-cost.nvim) ![](https://img.shields.io/github/stars/SimeonGrancharov/claude-cost.nvim) ![](https://img.shields.io/github/last-commit/SimeonGrancharov/claude-cost.nvim) ![](https://img.shields.io/github/commit-activity/y/SimeonGrancharov/claude-cost.nvim)
+- [IKHINtech/claude-usage.nvim](https://github.com/IKHINtech/claude-usage.nvim) ![](https://img.shields.io/github/stars/IKHINtech/claude-usage.nvim) ![](https://img.shields.io/github/last-commit/IKHINtech/claude-usage.nvim) ![](https://img.shields.io/github/commit-activity/y/IKHINtech/claude-usage.nvim)
 
 ### Amazon Q
 
@@ -693,6 +694,7 @@
 - [AlbinZhu/dsh.nvim](https://github.com/AlbinZhu/dsh.nvim) ![](https://img.shields.io/github/stars/AlbinZhu/dsh.nvim) ![](https://img.shields.io/github/last-commit/AlbinZhu/dsh.nvim) ![](https://img.shields.io/github/commit-activity/y/AlbinZhu/dsh.nvim)
 - [tr1v3r/dsh.nvim](https://github.com/tr1v3r/dsh.nvim) ![](https://img.shields.io/github/stars/tr1v3r/dsh.nvim) ![](https://img.shields.io/github/last-commit/tr1v3r/dsh.nvim) ![](https://img.shields.io/github/commit-activity/y/tr1v3r/dsh.nvim)
 - [lidudutju/dsh.nvim](https://github.com/lidudutju/dsh.nvim) ![](https://img.shields.io/github/stars/lidudutju/dsh.nvim) ![](https://img.shields.io/github/last-commit/lidudutju/dsh.nvim) ![](https://img.shields.io/github/commit-activity/y/lidudutju/dsh.nvim)
+- [sdmyzlp/ask-dsh.nvim](https://github.com/sdmyzlp/ask-dsh.nvim) ![](https://img.shields.io/github/stars/sdmyzlp/ask-dsh.nvim) ![](https://img.shields.io/github/last-commit/sdmyzlp/ask-dsh.nvim) ![](https://img.shields.io/github/commit-activity/y/sdmyzlp/ask-dsh.nvim)
 
 ### Devstral
 
@@ -714,6 +716,7 @@
 - [Ammerfest/bb7.nvim](https://github.com/Ammerfest/bb7.nvim) ![](https://img.shields.io/github/stars/Ammerfest/bb7.nvim) ![](https://img.shields.io/github/last-commit/Ammerfest/bb7.nvim) ![](https://img.shields.io/github/commit-activity/y/Ammerfest/bb7.nvim)
 - [latentspacetime/warp.nvim](https://github.com/latentspacetime/warp.nvim) ![](https://img.shields.io/github/stars/latentspacetime/warp.nvim) ![](https://img.shields.io/github/last-commit/latentspacetime/warp.nvim) ![](https://img.shields.io/github/commit-activity/y/latentspacetime/warp.nvim)
 - [Mawfyy/jev-router.nvim](https://github.com/Mawfyy/jev-router.nvim) ![](https://img.shields.io/github/stars/Mawfyy/jev-router.nvim) ![](https://img.shields.io/github/last-commit/Mawfyy/jev-router.nvim) ![](https://img.shields.io/github/commit-activity/y/Mawfyy/jev-router.nvim)
+- [BagMan9/quick.nvim](https://github.com/BagMan9/quick.nvim) ![](https://img.shields.io/github/stars/BagMan9/quick.nvim) ![](https://img.shields.io/github/last-commit/BagMan9/quick.nvim) ![](https://img.shields.io/github/commit-activity/y/BagMan9/quick.nvim)
 
 ### Supermaven
 
@@ -1089,6 +1092,7 @@
 - [schleg/agent-send.nvim](https://github.com/schleg/agent-send.nvim) ![](https://img.shields.io/github/stars/schleg/agent-send.nvim) ![](https://img.shields.io/github/last-commit/schleg/agent-send.nvim) ![](https://img.shields.io/github/commit-activity/y/schleg/agent-send.nvim)
 - [nolanmccleary/munchkin.nvim](https://github.com/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/stars/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/last-commit/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/commit-activity/y/nolanmccleary/munchkin.nvim)
 - [robcmills/cc.nvim](https://github.com/robcmills/cc.nvim) ![](https://img.shields.io/github/stars/robcmills/cc.nvim) ![](https://img.shields.io/github/last-commit/robcmills/cc.nvim) ![](https://img.shields.io/github/commit-activity/y/robcmills/cc.nvim)
+- [pscyk/compos.nvim](https://github.com/pscyk/compos.nvim) ![](https://img.shields.io/github/stars/pscyk/compos.nvim) ![](https://img.shields.io/github/last-commit/pscyk/compos.nvim) ![](https://img.shields.io/github/commit-activity/y/pscyk/compos.nvim)
 
 ### AGENTS.md
 
@@ -1681,6 +1685,7 @@
 - [zenodea/quickask.nvim](https://github.com/zenodea/quickask.nvim) ![](https://img.shields.io/github/stars/zenodea/quickask.nvim) ![](https://img.shields.io/github/last-commit/zenodea/quickask.nvim) ![](https://img.shields.io/github/commit-activity/y/zenodea/quickask.nvim)
 - [anonymous-dev-org/0x0.nvim](https://github.com/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/stars/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/last-commit/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/commit-activity/y/anonymous-dev-org/0x0.nvim)
 - [kristijanhusak/acp-agent.nvim](https://github.com/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/stars/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/last-commit/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/kristijanhusak/acp-agent.nvim)
+- [davkk/coterie.nvim](https://github.com/davkk/coterie.nvim) ![](https://img.shields.io/github/stars/davkk/coterie.nvim) ![](https://img.shields.io/github/last-commit/davkk/coterie.nvim) ![](https://img.shields.io/github/commit-activity/y/davkk/coterie.nvim)
 
 ## Ignore
 

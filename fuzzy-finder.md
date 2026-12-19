@@ -73,6 +73,7 @@
 - [blue-pitaya/fuzzy-magik.nvim](https://github.com/blue-pitaya/fuzzy-magik.nvim) ![](https://img.shields.io/github/stars/blue-pitaya/fuzzy-magik.nvim) ![](https://img.shields.io/github/last-commit/blue-pitaya/fuzzy-magik.nvim) ![](https://img.shields.io/github/commit-activity/y/blue-pitaya/fuzzy-magik.nvim)
 - [Irdis/swimd](https://github.com/Irdis/swimd) ![](https://img.shields.io/github/stars/Irdis/swimd) ![](https://img.shields.io/github/last-commit/Irdis/swimd) ![](https://img.shields.io/github/commit-activity/y/Irdis/swimd)
 - [yukimemi/kiri.nvim](https://github.com/yukimemi/kiri.nvim) ![](https://img.shields.io/github/stars/yukimemi/kiri.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/kiri.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/kiri.nvim)
+- [nathanaelluke/teleship.nvim](https://github.com/nathanaelluke/teleship.nvim) ![](https://img.shields.io/github/stars/nathanaelluke/teleship.nvim) ![](https://img.shields.io/github/last-commit/nathanaelluke/teleship.nvim) ![](https://img.shields.io/github/commit-activity/y/nathanaelluke/teleship.nvim)
 
 ### Telescope Extensions
 

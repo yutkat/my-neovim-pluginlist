@@ -146,6 +146,7 @@
 - [lwcrafts/nui-diagnostic.nvim](https://github.com/lwcrafts/nui-diagnostic.nvim) ![](https://img.shields.io/github/stars/lwcrafts/nui-diagnostic.nvim) ![](https://img.shields.io/github/last-commit/lwcrafts/nui-diagnostic.nvim) ![](https://img.shields.io/github/commit-activity/y/lwcrafts/nui-diagnostic.nvim)
 - [hoseony/diagnostic-wrap.nvim](https://github.com/hoseony/diagnostic-wrap.nvim) ![](https://img.shields.io/github/stars/hoseony/diagnostic-wrap.nvim) ![](https://img.shields.io/github/last-commit/hoseony/diagnostic-wrap.nvim) ![](https://img.shields.io/github/commit-activity/y/hoseony/diagnostic-wrap.nvim)
 - [pbharrell/smart-quickfix.nvim](https://github.com/pbharrell/smart-quickfix.nvim) ![](https://img.shields.io/github/stars/pbharrell/smart-quickfix.nvim) ![](https://img.shields.io/github/last-commit/pbharrell/smart-quickfix.nvim) ![](https://img.shields.io/github/commit-activity/y/pbharrell/smart-quickfix.nvim)
+- [sergii-dudar/diagnostics-resolver.nvim](https://github.com/sergii-dudar/diagnostics-resolver.nvim) ![](https://img.shields.io/github/stars/sergii-dudar/diagnostics-resolver.nvim) ![](https://img.shields.io/github/last-commit/sergii-dudar/diagnostics-resolver.nvim) ![](https://img.shields.io/github/commit-activity/y/sergii-dudar/diagnostics-resolver.nvim)
 
 ##### Diagnostics goto
 

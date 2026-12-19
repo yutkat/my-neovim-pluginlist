@@ -778,6 +778,7 @@
 - [lukemelnik/epub-reader.nvim](https://github.com/lukemelnik/epub-reader.nvim) ![](https://img.shields.io/github/stars/lukemelnik/epub-reader.nvim) ![](https://img.shields.io/github/last-commit/lukemelnik/epub-reader.nvim) ![](https://img.shields.io/github/commit-activity/y/lukemelnik/epub-reader.nvim)
 - [MasterTemple/zipedit.nvim](https://github.com/MasterTemple/zipedit.nvim) ![](https://img.shields.io/github/stars/MasterTemple/zipedit.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/zipedit.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/zipedit.nvim)
 - [ErickSenaGodinho/ink.nvim](https://github.com/ErickSenaGodinho/ink.nvim) ![](https://img.shields.io/github/stars/ErickSenaGodinho/ink.nvim) ![](https://img.shields.io/github/last-commit/ErickSenaGodinho/ink.nvim) ![](https://img.shields.io/github/commit-activity/y/ErickSenaGodinho/ink.nvim)
+- [DrBit666/folio.nvim](https://github.com/DrBit666/folio.nvim) ![](https://img.shields.io/github/stars/DrBit666/folio.nvim) ![](https://img.shields.io/github/last-commit/DrBit666/folio.nvim) ![](https://img.shields.io/github/commit-activity/y/DrBit666/folio.nvim)
 
 ### Pandoc
 
@@ -1046,6 +1047,7 @@
 - [remote-remote/virgil.nvim](https://github.com/remote-remote/virgil.nvim) ![](https://img.shields.io/github/stars/remote-remote/virgil.nvim) ![](https://img.shields.io/github/last-commit/remote-remote/virgil.nvim) ![](https://img.shields.io/github/commit-activity/y/remote-remote/virgil.nvim)
 - [tolgaerdonmez/nvim-tour-axi](https://github.com/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/stars/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/last-commit/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/commit-activity/y/tolgaerdonmez/nvim-tour-axi)
 - [karurosux/code-tours.nvim](https://github.com/karurosux/code-tours.nvim) ![](https://img.shields.io/github/stars/karurosux/code-tours.nvim) ![](https://img.shields.io/github/last-commit/karurosux/code-tours.nvim) ![](https://img.shields.io/github/commit-activity/y/karurosux/code-tours.nvim)
+- [BishoyHanyRaafat/specforge.nvim](https://github.com/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/stars/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/last-commit/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/commit-activity/y/BishoyHanyRaafat/specforge.nvim)
 
 ## Dadoot
 
