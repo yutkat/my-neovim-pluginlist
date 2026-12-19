@@ -159,6 +159,7 @@
 - [ihabau/projectgen.nvim](https://github.com/ihabau/projectgen.nvim) ![](https://img.shields.io/github/stars/ihabau/projectgen.nvim) ![](https://img.shields.io/github/last-commit/ihabau/projectgen.nvim) ![](https://img.shields.io/github/commit-activity/y/ihabau/projectgen.nvim)
 - [hassaammgl/scaffold.nvim](https://github.com/hassaammgl/scaffold.nvim) ![](https://img.shields.io/github/stars/hassaammgl/scaffold.nvim) ![](https://img.shields.io/github/last-commit/hassaammgl/scaffold.nvim) ![](https://img.shields.io/github/commit-activity/y/hassaammgl/scaffold.nvim)
 - [hassaammgl2/scaffold.nvim](https://github.com/hassaammgl2/scaffold.nvim) ![](https://img.shields.io/github/stars/hassaammgl2/scaffold.nvim) ![](https://img.shields.io/github/last-commit/hassaammgl2/scaffold.nvim) ![](https://img.shields.io/github/commit-activity/y/hassaammgl2/scaffold.nvim)
+- [iknevo/swarm.nvim](https://github.com/iknevo/swarm.nvim) ![](https://img.shields.io/github/stars/iknevo/swarm.nvim) ![](https://img.shields.io/github/last-commit/iknevo/swarm.nvim) ![](https://img.shields.io/github/commit-activity/y/iknevo/swarm.nvim)
 
 ### Project syntax
 

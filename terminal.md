@@ -185,6 +185,7 @@
 - [keeles/floaterm.nvim](https://github.com/keeles/floaterm.nvim) ![](https://img.shields.io/github/stars/keeles/floaterm.nvim) ![](https://img.shields.io/github/last-commit/keeles/floaterm.nvim) ![](https://img.shields.io/github/commit-activity/y/keeles/floaterm.nvim)
 - [akiyosi/hc.nvim](https://github.com/akiyosi/hc.nvim) ![](https://img.shields.io/github/stars/akiyosi/hc.nvim) ![](https://img.shields.io/github/last-commit/akiyosi/hc.nvim) ![](https://img.shields.io/github/commit-activity/y/akiyosi/hc.nvim)
 - [tylerbrazier/nvim-rewind](https://github.com/tylerbrazier/nvim-rewind) ![](https://img.shields.io/github/stars/tylerbrazier/nvim-rewind) ![](https://img.shields.io/github/last-commit/tylerbrazier/nvim-rewind) ![](https://img.shields.io/github/commit-activity/y/tylerbrazier/nvim-rewind)
+- [pandalec/den.nvim](https://github.com/pandalec/den.nvim) ![](https://img.shields.io/github/stars/pandalec/den.nvim) ![](https://img.shields.io/github/last-commit/pandalec/den.nvim) ![](https://img.shields.io/github/commit-activity/y/pandalec/den.nvim)
 
 ### Edit
 

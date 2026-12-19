@@ -141,6 +141,7 @@
 - [denilson020898/markpreview.nvim](https://github.com/denilson020898/markpreview.nvim) ![](https://img.shields.io/github/stars/denilson020898/markpreview.nvim) ![](https://img.shields.io/github/last-commit/denilson020898/markpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/denilson020898/markpreview.nvim)
 - [paulpage/md-utils.nvim](https://github.com/paulpage/md-utils.nvim) ![](https://img.shields.io/github/stars/paulpage/md-utils.nvim) ![](https://img.shields.io/github/last-commit/paulpage/md-utils.nvim) ![](https://img.shields.io/github/commit-activity/y/paulpage/md-utils.nvim)
 - [simplesaurus/simplesaurus.nvim](https://github.com/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/stars/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/last-commit/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/commit-activity/y/simplesaurus/simplesaurus.nvim)
+- [pyxyzc/mochimarkdown.nvim](https://github.com/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/stars/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/last-commit/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/commit-activity/y/pyxyzc/mochimarkdown.nvim)
 
 #### Markdown link
 
@@ -291,6 +292,8 @@
 - [sigurdurf/md-render.nvim](https://github.com/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/stars/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/last-commit/sigurdurf/md-render.nvim) ![](https://img.shields.io/github/commit-activity/y/sigurdurf/md-render.nvim)
 - [stellarjmr/typeset.nvim](https://github.com/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/stars/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/last-commit/stellarjmr/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/stellarjmr/typeset.nvim)
 - [nyatsui/mdpreview.nvim](https://github.com/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/stars/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/mdpreview.nvim)
+- [Muuuush/marking.nvim](https://github.com/Muuuush/marking.nvim) ![](https://img.shields.io/github/stars/Muuuush/marking.nvim) ![](https://img.shields.io/github/last-commit/Muuuush/marking.nvim) ![](https://img.shields.io/github/commit-activity/y/Muuuush/marking.nvim)
+- [tmartinfr/nvim-md-browse](https://github.com/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/stars/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/last-commit/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/commit-activity/y/tmartinfr/nvim-md-browse)
 - [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/stars/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/last-commit/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/commit-activity/y/WINSDK/leaf-md.nvim)
 - [caenrique/markdown-browser.nvim](https://github.com/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/stars/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/last-commit/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/commit-activity/y/caenrique/markdown-browser.nvim)
 
@@ -389,6 +392,7 @@
 - [zanexGHG/quire.nvim](https://github.com/zanexGHG/quire.nvim) ![](https://img.shields.io/github/stars/zanexGHG/quire.nvim) ![](https://img.shields.io/github/last-commit/zanexGHG/quire.nvim) ![](https://img.shields.io/github/commit-activity/y/zanexGHG/quire.nvim)
 - [lehanguyen97/mddog.nvim](https://github.com/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/stars/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/last-commit/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/commit-activity/y/lehanguyen97/mddog.nvim)
 - [zhiim/mdd.nvim](https://github.com/zhiim/mdd.nvim) ![](https://img.shields.io/github/stars/zhiim/mdd.nvim) ![](https://img.shields.io/github/last-commit/zhiim/mdd.nvim) ![](https://img.shields.io/github/commit-activity/y/zhiim/mdd.nvim)
+- [Tesohh/md-image-latex.nvim](https://github.com/Tesohh/md-image-latex.nvim) ![](https://img.shields.io/github/stars/Tesohh/md-image-latex.nvim) ![](https://img.shields.io/github/last-commit/Tesohh/md-image-latex.nvim) ![](https://img.shields.io/github/commit-activity/y/Tesohh/md-image-latex.nvim)
 
 #### Pandoc Preview
 
@@ -568,6 +572,7 @@
 - [xshubhamg/markdown-clip-image.nvim](https://github.com/xshubhamg/markdown-clip-image.nvim) ![](https://img.shields.io/github/stars/xshubhamg/markdown-clip-image.nvim) ![](https://img.shields.io/github/last-commit/xshubhamg/markdown-clip-image.nvim) ![](https://img.shields.io/github/commit-activity/y/xshubhamg/markdown-clip-image.nvim)
 - [Kaz4510/sixel.nvim](https://github.com/Kaz4510/sixel.nvim) ![](https://img.shields.io/github/stars/Kaz4510/sixel.nvim) ![](https://img.shields.io/github/last-commit/Kaz4510/sixel.nvim) ![](https://img.shields.io/github/commit-activity/y/Kaz4510/sixel.nvim)
 - [causality-enjoyer/Image-Cursor.nvim](https://github.com/causality-enjoyer/Image-Cursor.nvim) ![](https://img.shields.io/github/stars/causality-enjoyer/Image-Cursor.nvim) ![](https://img.shields.io/github/last-commit/causality-enjoyer/Image-Cursor.nvim) ![](https://img.shields.io/github/commit-activity/y/causality-enjoyer/Image-Cursor.nvim)
+- [ivanusong/rex-md-upload.nvim](https://github.com/ivanusong/rex-md-upload.nvim) ![](https://img.shields.io/github/stars/ivanusong/rex-md-upload.nvim) ![](https://img.shields.io/github/last-commit/ivanusong/rex-md-upload.nvim) ![](https://img.shields.io/github/commit-activity/y/ivanusong/rex-md-upload.nvim)
 
 #### Markdown concealer
 

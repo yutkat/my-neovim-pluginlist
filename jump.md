@@ -123,6 +123,7 @@
 - [wbbradley/jumplist.nvim](https://github.com/wbbradley/jumplist.nvim) ![](https://img.shields.io/github/stars/wbbradley/jumplist.nvim) ![](https://img.shields.io/github/last-commit/wbbradley/jumplist.nvim) ![](https://img.shields.io/github/commit-activity/y/wbbradley/jumplist.nvim)
 - [robert-ohurley/compass.nvim](https://github.com/robert-ohurley/compass.nvim) ![](https://img.shields.io/github/stars/robert-ohurley/compass.nvim) ![](https://img.shields.io/github/last-commit/robert-ohurley/compass.nvim) ![](https://img.shields.io/github/commit-activity/y/robert-ohurley/compass.nvim)
 - [solomonxie/nvim-jumps](https://github.com/solomonxie/nvim-jumps) ![](https://img.shields.io/github/stars/solomonxie/nvim-jumps) ![](https://img.shields.io/github/last-commit/solomonxie/nvim-jumps) ![](https://img.shields.io/github/commit-activity/y/solomonxie/nvim-jumps)
+- [SlipsKnuten/goto-history.nvim](https://github.com/SlipsKnuten/goto-history.nvim) ![](https://img.shields.io/github/stars/SlipsKnuten/goto-history.nvim) ![](https://img.shields.io/github/last-commit/SlipsKnuten/goto-history.nvim) ![](https://img.shields.io/github/commit-activity/y/SlipsKnuten/goto-history.nvim)
 
 ### Edit History
 

@@ -37,6 +37,7 @@
 - [ToxicTrigger/unity-lens.nvim](https://github.com/ToxicTrigger/unity-lens.nvim) ![](https://img.shields.io/github/stars/ToxicTrigger/unity-lens.nvim) ![](https://img.shields.io/github/last-commit/ToxicTrigger/unity-lens.nvim) ![](https://img.shields.io/github/commit-activity/y/ToxicTrigger/unity-lens.nvim)
 - [AliFuatAkyemis/unitykit.nvim](https://github.com/AliFuatAkyemis/unitykit.nvim) ![](https://img.shields.io/github/stars/AliFuatAkyemis/unitykit.nvim) ![](https://img.shields.io/github/last-commit/AliFuatAkyemis/unitykit.nvim) ![](https://img.shields.io/github/commit-activity/y/AliFuatAkyemis/unitykit.nvim)
 - [connorwally/unity-roslyn.nvim](https://github.com/connorwally/unity-roslyn.nvim) ![](https://img.shields.io/github/stars/connorwally/unity-roslyn.nvim) ![](https://img.shields.io/github/last-commit/connorwally/unity-roslyn.nvim) ![](https://img.shields.io/github/commit-activity/y/connorwally/unity-roslyn.nvim)
+- [Sundure/nunity.nvim](https://github.com/Sundure/nunity.nvim) ![](https://img.shields.io/github/stars/Sundure/nunity.nvim) ![](https://img.shields.io/github/last-commit/Sundure/nunity.nvim) ![](https://img.shields.io/github/commit-activity/y/Sundure/nunity.nvim)
 
 ### Unreal
 

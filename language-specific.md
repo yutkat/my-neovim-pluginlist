@@ -495,6 +495,7 @@
 - [PaterJason/nvim-nrepl](https://github.com/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/stars/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/last-commit/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/commit-activity/y/PaterJason/nvim-nrepl)
 - [dkarvik/campfire.nvim](https://github.com/dkarvik/campfire.nvim) ![](https://img.shields.io/github/stars/dkarvik/campfire.nvim) ![](https://img.shields.io/github/last-commit/dkarvik/campfire.nvim) ![](https://img.shields.io/github/commit-activity/y/dkarvik/campfire.nvim)
 - [bbatsov/cider.nvim](https://github.com/bbatsov/cider.nvim) ![](https://img.shields.io/github/stars/bbatsov/cider.nvim) ![](https://img.shields.io/github/last-commit/bbatsov/cider.nvim) ![](https://img.shields.io/github/commit-activity/y/bbatsov/cider.nvim)
+- [tianhehi/lispy.nvim](https://github.com/tianhehi/lispy.nvim) ![](https://img.shields.io/github/stars/tianhehi/lispy.nvim) ![](https://img.shields.io/github/last-commit/tianhehi/lispy.nvim) ![](https://img.shields.io/github/commit-activity/y/tianhehi/lispy.nvim)
 
 ##### test
 
@@ -1537,6 +1538,7 @@
 - [JoNelson98/godojo.nvim](https://github.com/JoNelson98/godojo.nvim) ![](https://img.shields.io/github/stars/JoNelson98/godojo.nvim) ![](https://img.shields.io/github/last-commit/JoNelson98/godojo.nvim) ![](https://img.shields.io/github/commit-activity/y/JoNelson98/godojo.nvim)
 - [urwrstkn8mare/meatcode.nvim](https://github.com/urwrstkn8mare/meatcode.nvim) ![](https://img.shields.io/github/stars/urwrstkn8mare/meatcode.nvim) ![](https://img.shields.io/github/last-commit/urwrstkn8mare/meatcode.nvim) ![](https://img.shields.io/github/commit-activity/y/urwrstkn8mare/meatcode.nvim)
 - [ku7nal/unemployment.nvim](https://github.com/ku7nal/unemployment.nvim) ![](https://img.shields.io/github/stars/ku7nal/unemployment.nvim) ![](https://img.shields.io/github/last-commit/ku7nal/unemployment.nvim) ![](https://img.shields.io/github/commit-activity/y/ku7nal/unemployment.nvim)
+- [wissamsu/SqlLeet.nvim](https://github.com/wissamsu/SqlLeet.nvim) ![](https://img.shields.io/github/stars/wissamsu/SqlLeet.nvim) ![](https://img.shields.io/github/last-commit/wissamsu/SqlLeet.nvim) ![](https://img.shields.io/github/commit-activity/y/wissamsu/SqlLeet.nvim)
 
 ### AtCoder
 
