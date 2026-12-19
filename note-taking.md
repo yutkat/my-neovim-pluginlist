@@ -248,6 +248,7 @@
 - [zjom/snot.nvim](https://github.com/zjom/snot.nvim) ![](https://img.shields.io/github/stars/zjom/snot.nvim) ![](https://img.shields.io/github/last-commit/zjom/snot.nvim) ![](https://img.shields.io/github/commit-activity/y/zjom/snot.nvim)
 - [jcartledge/jjournal.nvim](https://github.com/jcartledge/jjournal.nvim) ![](https://img.shields.io/github/stars/jcartledge/jjournal.nvim) ![](https://img.shields.io/github/last-commit/jcartledge/jjournal.nvim) ![](https://img.shields.io/github/commit-activity/y/jcartledge/jjournal.nvim)
 - [NoctuaCode/norn.nvim](https://github.com/NoctuaCode/norn.nvim) ![](https://img.shields.io/github/stars/NoctuaCode/norn.nvim) ![](https://img.shields.io/github/last-commit/NoctuaCode/norn.nvim) ![](https://img.shields.io/github/commit-activity/y/NoctuaCode/norn.nvim)
+- [agrippa1027/daily-log.nvim](https://github.com/agrippa1027/daily-log.nvim) ![](https://img.shields.io/github/stars/agrippa1027/daily-log.nvim) ![](https://img.shields.io/github/last-commit/agrippa1027/daily-log.nvim) ![](https://img.shields.io/github/commit-activity/y/agrippa1027/daily-log.nvim)
 
 ### ToDo
 

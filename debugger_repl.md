@@ -108,6 +108,7 @@
 - [urtzienriquez/nvim-dapper](https://github.com/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/stars/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/last-commit/urtzienriquez/nvim-dapper) ![](https://img.shields.io/github/commit-activity/y/urtzienriquez/nvim-dapper)
 - [mgukowsky/nvim-dap-memory](https://github.com/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/stars/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/last-commit/mgukowsky/nvim-dap-memory) ![](https://img.shields.io/github/commit-activity/y/mgukowsky/nvim-dap-memory)
 - [pyxyzc/mochidap.nvim](https://github.com/pyxyzc/mochidap.nvim) ![](https://img.shields.io/github/stars/pyxyzc/mochidap.nvim) ![](https://img.shields.io/github/last-commit/pyxyzc/mochidap.nvim) ![](https://img.shields.io/github/commit-activity/y/pyxyzc/mochidap.nvim)
+- [huayue5201/dap-compat.nvim](https://github.com/huayue5201/dap-compat.nvim) ![](https://img.shields.io/github/stars/huayue5201/dap-compat.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/dap-compat.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/dap-compat.nvim)
 
 #### Launch.json
 
@@ -158,6 +159,7 @@
 - [haraldan/nvim-slime-splits](https://github.com/haraldan/nvim-slime-splits) ![](https://img.shields.io/github/stars/haraldan/nvim-slime-splits) ![](https://img.shields.io/github/last-commit/haraldan/nvim-slime-splits) ![](https://img.shields.io/github/commit-activity/y/haraldan/nvim-slime-splits)
 - [cotrin8672/replise.nvim](https://github.com/cotrin8672/replise.nvim) ![](https://img.shields.io/github/stars/cotrin8672/replise.nvim) ![](https://img.shields.io/github/last-commit/cotrin8672/replise.nvim) ![](https://img.shields.io/github/commit-activity/y/cotrin8672/replise.nvim)
 - [drusmanbashir/repl.nvim](https://github.com/drusmanbashir/repl.nvim) ![](https://img.shields.io/github/stars/drusmanbashir/repl.nvim) ![](https://img.shields.io/github/last-commit/drusmanbashir/repl.nvim) ![](https://img.shields.io/github/commit-activity/y/drusmanbashir/repl.nvim)
+- [yslib/kuai.nvim](https://github.com/yslib/kuai.nvim) ![](https://img.shields.io/github/stars/yslib/kuai.nvim) ![](https://img.shields.io/github/last-commit/yslib/kuai.nvim) ![](https://img.shields.io/github/commit-activity/y/yslib/kuai.nvim)
 
 ### Refactoring,Debugging
 
