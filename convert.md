@@ -29,6 +29,7 @@
 - [anotherhadi/sttr.nvim](https://github.com/anotherhadi/sttr.nvim) ![](https://img.shields.io/github/stars/anotherhadi/sttr.nvim) ![](https://img.shields.io/github/last-commit/anotherhadi/sttr.nvim) ![](https://img.shields.io/github/commit-activity/y/anotherhadi/sttr.nvim)
 - [yukimemi/ahdr.nvim](https://github.com/yukimemi/ahdr.nvim) ![](https://img.shields.io/github/stars/yukimemi/ahdr.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/ahdr.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/ahdr.nvim)
 - [tariksucu/converter-studio.nvim](https://github.com/tariksucu/converter-studio.nvim) ![](https://img.shields.io/github/stars/tariksucu/converter-studio.nvim) ![](https://img.shields.io/github/last-commit/tariksucu/converter-studio.nvim) ![](https://img.shields.io/github/commit-activity/y/tariksucu/converter-studio.nvim)
+- [UniRate-API/unirate.nvim](https://github.com/UniRate-API/unirate.nvim) ![](https://img.shields.io/github/stars/UniRate-API/unirate.nvim) ![](https://img.shields.io/github/last-commit/UniRate-API/unirate.nvim) ![](https://img.shields.io/github/commit-activity/y/UniRate-API/unirate.nvim)
 
 ### Adding and subtracting
 

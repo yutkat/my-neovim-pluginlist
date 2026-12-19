@@ -622,6 +622,7 @@
 - [CDimonaco/slopsplain.nvim](https://github.com/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/stars/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/last-commit/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/commit-activity/y/CDimonaco/slopsplain.nvim)
 - [yashanand1910/handy.nvim](https://github.com/yashanand1910/handy.nvim) ![](https://img.shields.io/github/stars/yashanand1910/handy.nvim) ![](https://img.shields.io/github/last-commit/yashanand1910/handy.nvim) ![](https://img.shields.io/github/commit-activity/y/yashanand1910/handy.nvim)
 - [wadwax/claude-pane.nvim](https://github.com/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/stars/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/last-commit/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/commit-activity/y/wadwax/claude-pane.nvim)
+- [mathiasbrito/aineo](https://github.com/mathiasbrito/aineo) ![](https://img.shields.io/github/stars/mathiasbrito/aineo) ![](https://img.shields.io/github/last-commit/mathiasbrito/aineo) ![](https://img.shields.io/github/commit-activity/y/mathiasbrito/aineo)
 
 #### Claude Code Sessions
 
@@ -642,6 +643,7 @@
 - [zhliau/agent-feed.nvim](https://github.com/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/stars/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/last-commit/zhliau/agent-feed.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/agent-feed.nvim)
 - [zach-short/agent-status.nvim](https://github.com/zach-short/agent-status.nvim) ![](https://img.shields.io/github/stars/zach-short/agent-status.nvim) ![](https://img.shields.io/github/last-commit/zach-short/agent-status.nvim) ![](https://img.shields.io/github/commit-activity/y/zach-short/agent-status.nvim)
 - [crisecheverria/titan.nvim](https://github.com/crisecheverria/titan.nvim) ![](https://img.shields.io/github/stars/crisecheverria/titan.nvim) ![](https://img.shields.io/github/last-commit/crisecheverria/titan.nvim) ![](https://img.shields.io/github/commit-activity/y/crisecheverria/titan.nvim)
+- [mathiasbrito/aineo-office](https://github.com/mathiasbrito/aineo-office) ![](https://img.shields.io/github/stars/mathiasbrito/aineo-office) ![](https://img.shields.io/github/last-commit/mathiasbrito/aineo-office) ![](https://img.shields.io/github/commit-activity/y/mathiasbrito/aineo-office)
 
 #### Claude Code Context
 
