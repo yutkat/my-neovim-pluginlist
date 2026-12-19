@@ -70,6 +70,7 @@
 - [CruelAddict/fadein.nvim](https://github.com/CruelAddict/fadein.nvim) ![](https://img.shields.io/github/stars/CruelAddict/fadein.nvim) ![](https://img.shields.io/github/last-commit/CruelAddict/fadein.nvim) ![](https://img.shields.io/github/commit-activity/y/CruelAddict/fadein.nvim)
 - [Frestein/seasonal-headers.nvim](https://github.com/Frestein/seasonal-headers.nvim) ![](https://img.shields.io/github/stars/Frestein/seasonal-headers.nvim) ![](https://img.shields.io/github/last-commit/Frestein/seasonal-headers.nvim) ![](https://img.shields.io/github/commit-activity/y/Frestein/seasonal-headers.nvim)
 - [illiayatsentyuk/ascii.nvim](https://github.com/illiayatsentyuk/ascii.nvim) ![](https://img.shields.io/github/stars/illiayatsentyuk/ascii.nvim) ![](https://img.shields.io/github/last-commit/illiayatsentyuk/ascii.nvim) ![](https://img.shields.io/github/commit-activity/y/illiayatsentyuk/ascii.nvim)
+- [tlucanti/motion-banner.nvim](https://github.com/tlucanti/motion-banner.nvim) ![](https://img.shields.io/github/stars/tlucanti/motion-banner.nvim) ![](https://img.shields.io/github/last-commit/tlucanti/motion-banner.nvim) ![](https://img.shields.io/github/commit-activity/y/tlucanti/motion-banner.nvim)
 
 ## Startup Command
 

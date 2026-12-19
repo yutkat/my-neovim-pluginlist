@@ -294,6 +294,8 @@
 - [nyatsui/mdpreview.nvim](https://github.com/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/stars/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/mdpreview.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/mdpreview.nvim)
 - [Muuuush/marking.nvim](https://github.com/Muuuush/marking.nvim) ![](https://img.shields.io/github/stars/Muuuush/marking.nvim) ![](https://img.shields.io/github/last-commit/Muuuush/marking.nvim) ![](https://img.shields.io/github/commit-activity/y/Muuuush/marking.nvim)
 - [tmartinfr/nvim-md-browse](https://github.com/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/stars/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/last-commit/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/commit-activity/y/tmartinfr/nvim-md-browse)
+- [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/stars/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/last-commit/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/commit-activity/y/WINSDK/leaf-md.nvim)
+- [caenrique/markdown-browser.nvim](https://github.com/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/stars/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/last-commit/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/commit-activity/y/caenrique/markdown-browser.nvim)
 
 ##### Python
 
@@ -624,6 +626,7 @@
 #### Markdown review
 
 - [esivres/mdrev.nvim](https://github.com/esivres/mdrev.nvim) ![](https://img.shields.io/github/stars/esivres/mdrev.nvim) ![](https://img.shields.io/github/last-commit/esivres/mdrev.nvim) ![](https://img.shields.io/github/commit-activity/y/esivres/mdrev.nvim)
+- [IdoKendo/mrsf.nvim](https://github.com/IdoKendo/mrsf.nvim) ![](https://img.shields.io/github/stars/IdoKendo/mrsf.nvim) ![](https://img.shields.io/github/last-commit/IdoKendo/mrsf.nvim) ![](https://img.shields.io/github/commit-activity/y/IdoKendo/mrsf.nvim)
 
 ### Documentation viewer
 
@@ -780,6 +783,7 @@
 - [lukemelnik/epub-reader.nvim](https://github.com/lukemelnik/epub-reader.nvim) ![](https://img.shields.io/github/stars/lukemelnik/epub-reader.nvim) ![](https://img.shields.io/github/last-commit/lukemelnik/epub-reader.nvim) ![](https://img.shields.io/github/commit-activity/y/lukemelnik/epub-reader.nvim)
 - [MasterTemple/zipedit.nvim](https://github.com/MasterTemple/zipedit.nvim) ![](https://img.shields.io/github/stars/MasterTemple/zipedit.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/zipedit.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/zipedit.nvim)
 - [ErickSenaGodinho/ink.nvim](https://github.com/ErickSenaGodinho/ink.nvim) ![](https://img.shields.io/github/stars/ErickSenaGodinho/ink.nvim) ![](https://img.shields.io/github/last-commit/ErickSenaGodinho/ink.nvim) ![](https://img.shields.io/github/commit-activity/y/ErickSenaGodinho/ink.nvim)
+- [DrBit666/folio.nvim](https://github.com/DrBit666/folio.nvim) ![](https://img.shields.io/github/stars/DrBit666/folio.nvim) ![](https://img.shields.io/github/last-commit/DrBit666/folio.nvim) ![](https://img.shields.io/github/commit-activity/y/DrBit666/folio.nvim)
 
 ### Pandoc
 
@@ -1048,6 +1052,7 @@
 - [remote-remote/virgil.nvim](https://github.com/remote-remote/virgil.nvim) ![](https://img.shields.io/github/stars/remote-remote/virgil.nvim) ![](https://img.shields.io/github/last-commit/remote-remote/virgil.nvim) ![](https://img.shields.io/github/commit-activity/y/remote-remote/virgil.nvim)
 - [tolgaerdonmez/nvim-tour-axi](https://github.com/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/stars/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/last-commit/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/commit-activity/y/tolgaerdonmez/nvim-tour-axi)
 - [karurosux/code-tours.nvim](https://github.com/karurosux/code-tours.nvim) ![](https://img.shields.io/github/stars/karurosux/code-tours.nvim) ![](https://img.shields.io/github/last-commit/karurosux/code-tours.nvim) ![](https://img.shields.io/github/commit-activity/y/karurosux/code-tours.nvim)
+- [BishoyHanyRaafat/specforge.nvim](https://github.com/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/stars/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/last-commit/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/commit-activity/y/BishoyHanyRaafat/specforge.nvim)
 
 ## Dadoot
 

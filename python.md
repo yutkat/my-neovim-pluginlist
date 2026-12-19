@@ -76,6 +76,7 @@
 - [timsat/myfact.nvim](https://github.com/timsat/myfact.nvim) ![](https://img.shields.io/github/stars/timsat/myfact.nvim) ![](https://img.shields.io/github/last-commit/timsat/myfact.nvim) ![](https://img.shields.io/github/commit-activity/y/timsat/myfact.nvim)
 - [TheMagSec/lang-python.nvim](https://github.com/TheMagSec/lang-python.nvim) ![](https://img.shields.io/github/stars/TheMagSec/lang-python.nvim) ![](https://img.shields.io/github/last-commit/TheMagSec/lang-python.nvim) ![](https://img.shields.io/github/commit-activity/y/TheMagSec/lang-python.nvim)
 - [KirilStrezikozin/telescope-py-super-methods.nvim](https://github.com/KirilStrezikozin/telescope-py-super-methods.nvim) ![](https://img.shields.io/github/stars/KirilStrezikozin/telescope-py-super-methods.nvim) ![](https://img.shields.io/github/last-commit/KirilStrezikozin/telescope-py-super-methods.nvim) ![](https://img.shields.io/github/commit-activity/y/KirilStrezikozin/telescope-py-super-methods.nvim)
+- [j-morano/pep8-indent.nvim](https://github.com/j-morano/pep8-indent.nvim) ![](https://img.shields.io/github/stars/j-morano/pep8-indent.nvim) ![](https://img.shields.io/github/last-commit/j-morano/pep8-indent.nvim) ![](https://img.shields.io/github/commit-activity/y/j-morano/pep8-indent.nvim)
 
 ### tweaks
 

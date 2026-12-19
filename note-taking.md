@@ -58,6 +58,8 @@
 - [suyash-sneo/rowan.nvim](https://github.com/suyash-sneo/rowan.nvim) ![](https://img.shields.io/github/stars/suyash-sneo/rowan.nvim) ![](https://img.shields.io/github/last-commit/suyash-sneo/rowan.nvim) ![](https://img.shields.io/github/commit-activity/y/suyash-sneo/rowan.nvim)
 - [mustache-enthusiast/datum.nvim](https://github.com/mustache-enthusiast/datum.nvim) ![](https://img.shields.io/github/stars/mustache-enthusiast/datum.nvim) ![](https://img.shields.io/github/last-commit/mustache-enthusiast/datum.nvim) ![](https://img.shields.io/github/commit-activity/y/mustache-enthusiast/datum.nvim)
 - [d-an-derson/notes.nvim](https://github.com/d-an-derson/notes.nvim) ![](https://img.shields.io/github/stars/d-an-derson/notes.nvim) ![](https://img.shields.io/github/last-commit/d-an-derson/notes.nvim) ![](https://img.shields.io/github/commit-activity/y/d-an-derson/notes.nvim)
+- [klahr/ntix.nvim](https://github.com/klahr/ntix.nvim) ![](https://img.shields.io/github/stars/klahr/ntix.nvim) ![](https://img.shields.io/github/last-commit/klahr/ntix.nvim) ![](https://img.shields.io/github/commit-activity/y/klahr/ntix.nvim)
+- [yamazhen/techo.nvim](https://github.com/yamazhen/techo.nvim) ![](https://img.shields.io/github/stars/yamazhen/techo.nvim) ![](https://img.shields.io/github/last-commit/yamazhen/techo.nvim) ![](https://img.shields.io/github/commit-activity/y/yamazhen/techo.nvim)
 
 ### Org mode
 
@@ -246,6 +248,7 @@
 - [zjom/snot.nvim](https://github.com/zjom/snot.nvim) ![](https://img.shields.io/github/stars/zjom/snot.nvim) ![](https://img.shields.io/github/last-commit/zjom/snot.nvim) ![](https://img.shields.io/github/commit-activity/y/zjom/snot.nvim)
 - [jcartledge/jjournal.nvim](https://github.com/jcartledge/jjournal.nvim) ![](https://img.shields.io/github/stars/jcartledge/jjournal.nvim) ![](https://img.shields.io/github/last-commit/jcartledge/jjournal.nvim) ![](https://img.shields.io/github/commit-activity/y/jcartledge/jjournal.nvim)
 - [NoctuaCode/norn.nvim](https://github.com/NoctuaCode/norn.nvim) ![](https://img.shields.io/github/stars/NoctuaCode/norn.nvim) ![](https://img.shields.io/github/last-commit/NoctuaCode/norn.nvim) ![](https://img.shields.io/github/commit-activity/y/NoctuaCode/norn.nvim)
+- [agrippa1027/daily-log.nvim](https://github.com/agrippa1027/daily-log.nvim) ![](https://img.shields.io/github/stars/agrippa1027/daily-log.nvim) ![](https://img.shields.io/github/last-commit/agrippa1027/daily-log.nvim) ![](https://img.shields.io/github/commit-activity/y/agrippa1027/daily-log.nvim)
 
 ### ToDo
 
@@ -645,6 +648,7 @@
 - [dhayer200/wiki.nvim](https://github.com/dhayer200/wiki.nvim) ![](https://img.shields.io/github/stars/dhayer200/wiki.nvim) ![](https://img.shields.io/github/last-commit/dhayer200/wiki.nvim) ![](https://img.shields.io/github/commit-activity/y/dhayer200/wiki.nvim)
 - [Narong-Kanthanu/llm-kiwi.nvim](https://github.com/Narong-Kanthanu/llm-kiwi.nvim) ![](https://img.shields.io/github/stars/Narong-Kanthanu/llm-kiwi.nvim) ![](https://img.shields.io/github/last-commit/Narong-Kanthanu/llm-kiwi.nvim) ![](https://img.shields.io/github/commit-activity/y/Narong-Kanthanu/llm-kiwi.nvim)
 - [cosgroveb/nvim-gbrain-explorer](https://github.com/cosgroveb/nvim-gbrain-explorer) ![](https://img.shields.io/github/stars/cosgroveb/nvim-gbrain-explorer) ![](https://img.shields.io/github/last-commit/cosgroveb/nvim-gbrain-explorer) ![](https://img.shields.io/github/commit-activity/y/cosgroveb/nvim-gbrain-explorer)
+- [AngelVI13/hykiwi.nvim](https://github.com/AngelVI13/hykiwi.nvim) ![](https://img.shields.io/github/stars/AngelVI13/hykiwi.nvim) ![](https://img.shields.io/github/last-commit/AngelVI13/hykiwi.nvim) ![](https://img.shields.io/github/commit-activity/y/AngelVI13/hykiwi.nvim)
 
 ### VimWiki
 

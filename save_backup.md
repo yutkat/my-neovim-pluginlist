@@ -47,6 +47,7 @@
 - [yukimemi/chronicle.nvim](https://github.com/yukimemi/chronicle.nvim) ![](https://img.shields.io/github/stars/yukimemi/chronicle.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/chronicle.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/chronicle.nvim)
 - [dominionthedev/timeline.nvim](https://github.com/dominionthedev/timeline.nvim) ![](https://img.shields.io/github/stars/dominionthedev/timeline.nvim) ![](https://img.shields.io/github/last-commit/dominionthedev/timeline.nvim) ![](https://img.shields.io/github/commit-activity/y/dominionthedev/timeline.nvim)
 - [JasonJooste/replayvim.nvim](https://github.com/JasonJooste/replayvim.nvim) ![](https://img.shields.io/github/stars/JasonJooste/replayvim.nvim) ![](https://img.shields.io/github/last-commit/JasonJooste/replayvim.nvim) ![](https://img.shields.io/github/commit-activity/y/JasonJooste/replayvim.nvim)
+- [yukimemi/kiri-source-chronicle.nvim](https://github.com/yukimemi/kiri-source-chronicle.nvim) ![](https://img.shields.io/github/stars/yukimemi/kiri-source-chronicle.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/kiri-source-chronicle.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/kiri-source-chronicle.nvim)
 
 ### Cursor Position
 

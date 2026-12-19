@@ -58,6 +58,7 @@
     - [VPN](#vpn)
     - [JFrog Artifactory](#jfrog-artifactory)
     - [Observability](#observability)
+    - [Loki and Prometheus](#loki-and-prometheus)
   - [DataDog](#datadog)
     - [Terraform](#terraform)
       - [atmos](#atmos)
@@ -162,6 +163,7 @@
 - [simrat39/desktop-notify.nvim](https://github.com/simrat39/desktop-notify.nvim) ![](https://img.shields.io/github/stars/simrat39/desktop-notify.nvim) ![](https://img.shields.io/github/last-commit/simrat39/desktop-notify.nvim) ![](https://img.shields.io/github/commit-activity/y/simrat39/desktop-notify.nvim)
 - [f-person/auto-dark-mode.nvim](https://github.com/f-person/auto-dark-mode.nvim) ![](https://img.shields.io/github/stars/f-person/auto-dark-mode.nvim) ![](https://img.shields.io/github/last-commit/f-person/auto-dark-mode.nvim) ![](https://img.shields.io/github/commit-activity/y/f-person/auto-dark-mode.nvim)
 - [ObserverOfTime/notifications.nvim](https://github.com/ObserverOfTime/notifications.nvim) ![](https://img.shields.io/github/stars/ObserverOfTime/notifications.nvim) ![](https://img.shields.io/github/last-commit/ObserverOfTime/notifications.nvim) ![](https://img.shields.io/github/commit-activity/y/ObserverOfTime/notifications.nvim)
+- [drealform/contrepoint.nvim](https://github.com/drealform/contrepoint.nvim) ![](https://img.shields.io/github/stars/drealform/contrepoint.nvim) ![](https://img.shields.io/github/last-commit/drealform/contrepoint.nvim) ![](https://img.shields.io/github/commit-activity/y/drealform/contrepoint.nvim)
 
 ### Blockchain
 
@@ -428,6 +430,10 @@
 - [Gyandeep09/live-telemetry.nvim](https://github.com/Gyandeep09/live-telemetry.nvim) ![](https://img.shields.io/github/stars/Gyandeep09/live-telemetry.nvim) ![](https://img.shields.io/github/last-commit/Gyandeep09/live-telemetry.nvim) ![](https://img.shields.io/github/commit-activity/y/Gyandeep09/live-telemetry.nvim)
 - [led0nk/telemetry.nvim](https://github.com/led0nk/telemetry.nvim) ![](https://img.shields.io/github/stars/led0nk/telemetry.nvim) ![](https://img.shields.io/github/last-commit/led0nk/telemetry.nvim) ![](https://img.shields.io/github/commit-activity/y/led0nk/telemetry.nvim)
 
+#### Loki and Prometheus
+
+- [dzej1/t7y.nvim](https://github.com/dzej1/t7y.nvim) ![](https://img.shields.io/github/stars/dzej1/t7y.nvim) ![](https://img.shields.io/github/last-commit/dzej1/t7y.nvim) ![](https://img.shields.io/github/commit-activity/y/dzej1/t7y.nvim)
+
 ### DataDog
 
 - [teekey-dev/datadog.nvim](https://github.com/teekey-dev/datadog.nvim) ![](https://img.shields.io/github/stars/teekey-dev/datadog.nvim) ![](https://img.shields.io/github/last-commit/teekey-dev/datadog.nvim) ![](https://img.shields.io/github/commit-activity/y/teekey-dev/datadog.nvim)
@@ -471,6 +477,7 @@
 - [xuyangy/ansible.nvim](https://github.com/xuyangy/ansible.nvim) ![](https://img.shields.io/github/stars/xuyangy/ansible.nvim) ![](https://img.shields.io/github/last-commit/xuyangy/ansible.nvim) ![](https://img.shields.io/github/commit-activity/y/xuyangy/ansible.nvim)
 - [epon-was-taken/nvim-ansible](https://github.com/epon-was-taken/nvim-ansible) ![](https://img.shields.io/github/stars/epon-was-taken/nvim-ansible) ![](https://img.shields.io/github/last-commit/epon-was-taken/nvim-ansible) ![](https://img.shields.io/github/commit-activity/y/epon-was-taken/nvim-ansible)
 - [kksat/zals.nvim](https://github.com/kksat/zals.nvim) ![](https://img.shields.io/github/stars/kksat/zals.nvim) ![](https://img.shields.io/github/last-commit/kksat/zals.nvim) ![](https://img.shields.io/github/commit-activity/y/kksat/zals.nvim)
+- [afmigoo/ansiblelogtree.nvim](https://github.com/afmigoo/ansiblelogtree.nvim) ![](https://img.shields.io/github/stars/afmigoo/ansiblelogtree.nvim) ![](https://img.shields.io/github/last-commit/afmigoo/ansiblelogtree.nvim) ![](https://img.shields.io/github/commit-activity/y/afmigoo/ansiblelogtree.nvim)
 
 #### Kustomize
 
@@ -728,6 +735,7 @@
 - [ttak0422/koe.nvim](https://github.com/ttak0422/koe.nvim) ![](https://img.shields.io/github/stars/ttak0422/koe.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/koe.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/koe.nvim)
 - [goerz/openwhispr.nvim](https://github.com/goerz/openwhispr.nvim) ![](https://img.shields.io/github/stars/goerz/openwhispr.nvim) ![](https://img.shields.io/github/last-commit/goerz/openwhispr.nvim) ![](https://img.shields.io/github/commit-activity/y/goerz/openwhispr.nvim)
 - [cxwx/voiceinput.nvim](https://github.com/cxwx/voiceinput.nvim) ![](https://img.shields.io/github/stars/cxwx/voiceinput.nvim) ![](https://img.shields.io/github/last-commit/cxwx/voiceinput.nvim) ![](https://img.shields.io/github/commit-activity/y/cxwx/voiceinput.nvim)
+- [gen4438/vimimi.nvim](https://github.com/gen4438/vimimi.nvim) ![](https://img.shields.io/github/stars/gen4438/vimimi.nvim) ![](https://img.shields.io/github/last-commit/gen4438/vimimi.nvim) ![](https://img.shields.io/github/commit-activity/y/gen4438/vimimi.nvim)
 
 #### SuperCollider
 

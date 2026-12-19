@@ -128,6 +128,7 @@
 - [ehgebu/nvim-newfile.nvim](https://github.com/ehgebu/nvim-newfile.nvim) ![](https://img.shields.io/github/stars/ehgebu/nvim-newfile.nvim) ![](https://img.shields.io/github/last-commit/ehgebu/nvim-newfile.nvim) ![](https://img.shields.io/github/commit-activity/y/ehgebu/nvim-newfile.nvim)
 - [adnair2024/temp.nvim](https://github.com/adnair2024/temp.nvim) ![](https://img.shields.io/github/stars/adnair2024/temp.nvim) ![](https://img.shields.io/github/last-commit/adnair2024/temp.nvim) ![](https://img.shields.io/github/commit-activity/y/adnair2024/temp.nvim)
 - [ColinRyan/skeleton.nvim](https://github.com/ColinRyan/skeleton.nvim) ![](https://img.shields.io/github/stars/ColinRyan/skeleton.nvim) ![](https://img.shields.io/github/last-commit/ColinRyan/skeleton.nvim) ![](https://img.shields.io/github/commit-activity/y/ColinRyan/skeleton.nvim)
+- [sergii-dudar/file-template.nvim](https://github.com/sergii-dudar/file-template.nvim) ![](https://img.shields.io/github/stars/sergii-dudar/file-template.nvim) ![](https://img.shields.io/github/last-commit/sergii-dudar/file-template.nvim) ![](https://img.shields.io/github/commit-activity/y/sergii-dudar/file-template.nvim)
 
 #### README
 

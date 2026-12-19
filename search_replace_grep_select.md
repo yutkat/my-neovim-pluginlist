@@ -158,6 +158,7 @@
 - [lararosekelley/recoll.nvim](https://github.com/lararosekelley/recoll.nvim) ![](https://img.shields.io/github/stars/lararosekelley/recoll.nvim) ![](https://img.shields.io/github/last-commit/lararosekelley/recoll.nvim) ![](https://img.shields.io/github/commit-activity/y/lararosekelley/recoll.nvim)
 - [sashazjukov/neo-tree-filter](https://github.com/sashazjukov/neo-tree-filter) ![](https://img.shields.io/github/stars/sashazjukov/neo-tree-filter) ![](https://img.shields.io/github/last-commit/sashazjukov/neo-tree-filter) ![](https://img.shields.io/github/commit-activity/y/sashazjukov/neo-tree-filter)
 - [yogeshdhamija/editable-file-search.nvim](https://github.com/yogeshdhamija/editable-file-search.nvim) ![](https://img.shields.io/github/stars/yogeshdhamija/editable-file-search.nvim) ![](https://img.shields.io/github/last-commit/yogeshdhamija/editable-file-search.nvim) ![](https://img.shields.io/github/commit-activity/y/yogeshdhamija/editable-file-search.nvim)
+- [sergii-dudar/deps-explorer.nvim](https://github.com/sergii-dudar/deps-explorer.nvim) ![](https://img.shields.io/github/stars/sergii-dudar/deps-explorer.nvim) ![](https://img.shields.io/github/last-commit/sergii-dudar/deps-explorer.nvim) ![](https://img.shields.io/github/commit-activity/y/sergii-dudar/deps-explorer.nvim)
 
 ### Multi-line search
 
@@ -271,6 +272,7 @@
 - [AlexandrosAlexiou/sakuin.nvim](https://github.com/AlexandrosAlexiou/sakuin.nvim) ![](https://img.shields.io/github/stars/AlexandrosAlexiou/sakuin.nvim) ![](https://img.shields.io/github/last-commit/AlexandrosAlexiou/sakuin.nvim) ![](https://img.shields.io/github/commit-activity/y/AlexandrosAlexiou/sakuin.nvim)
 - [sh1Nome/mini-pick-tgrep.nvim](https://github.com/sh1Nome/mini-pick-tgrep.nvim) ![](https://img.shields.io/github/stars/sh1Nome/mini-pick-tgrep.nvim) ![](https://img.shields.io/github/last-commit/sh1Nome/mini-pick-tgrep.nvim) ![](https://img.shields.io/github/commit-activity/y/sh1Nome/mini-pick-tgrep.nvim)
 - [hood/trig.nvim](https://github.com/hood/trig.nvim) ![](https://img.shields.io/github/stars/hood/trig.nvim) ![](https://img.shields.io/github/last-commit/hood/trig.nvim) ![](https://img.shields.io/github/commit-activity/y/hood/trig.nvim)
+- [4thwithme/ss.nvim](https://github.com/4thwithme/ss.nvim) ![](https://img.shields.io/github/stars/4thwithme/ss.nvim) ![](https://img.shields.io/github/last-commit/4thwithme/ss.nvim) ![](https://img.shields.io/github/commit-activity/y/4thwithme/ss.nvim)
 
 ### AST (Semantic search)
 
