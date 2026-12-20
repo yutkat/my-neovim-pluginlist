@@ -169,6 +169,7 @@
 - [stevearc/benchmark.nvim](https://github.com/stevearc/benchmark.nvim) ![](https://img.shields.io/github/stars/stevearc/benchmark.nvim) ![](https://img.shields.io/github/last-commit/stevearc/benchmark.nvim) ![](https://img.shields.io/github/commit-activity/y/stevearc/benchmark.nvim)
 - [S1M0N38/ccusage.nvim](https://github.com/S1M0N38/ccusage.nvim) ![](https://img.shields.io/github/stars/S1M0N38/ccusage.nvim) ![](https://img.shields.io/github/last-commit/S1M0N38/ccusage.nvim) ![](https://img.shields.io/github/commit-activity/y/S1M0N38/ccusage.nvim)
 - [CrestNiraj12/observe.nvim](https://github.com/CrestNiraj12/observe.nvim) ![](https://img.shields.io/github/stars/CrestNiraj12/observe.nvim) ![](https://img.shields.io/github/last-commit/CrestNiraj12/observe.nvim) ![](https://img.shields.io/github/commit-activity/y/CrestNiraj12/observe.nvim)
+- [pradhyu/super-perf.nvim](https://github.com/pradhyu/super-perf.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-perf.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-perf.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-perf.nvim)
 
 ## Code Statistics
 

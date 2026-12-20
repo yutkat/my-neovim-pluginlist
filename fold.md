@@ -51,6 +51,7 @@
 - [markosnarinian/distill.nvim](https://github.com/markosnarinian/distill.nvim) ![](https://img.shields.io/github/stars/markosnarinian/distill.nvim) ![](https://img.shields.io/github/last-commit/markosnarinian/distill.nvim) ![](https://img.shields.io/github/commit-activity/y/markosnarinian/distill.nvim)
 - [chewbakartik/editorfold.nvim](https://github.com/chewbakartik/editorfold.nvim) ![](https://img.shields.io/github/stars/chewbakartik/editorfold.nvim) ![](https://img.shields.io/github/last-commit/chewbakartik/editorfold.nvim) ![](https://img.shields.io/github/commit-activity/y/chewbakartik/editorfold.nvim)
 - [396458015/foldmarker.nvim](https://github.com/396458015/foldmarker.nvim) ![](https://img.shields.io/github/stars/396458015/foldmarker.nvim) ![](https://img.shields.io/github/last-commit/396458015/foldmarker.nvim) ![](https://img.shields.io/github/commit-activity/y/396458015/foldmarker.nvim)
+- [MarcusSanchez/crease.nvim](https://github.com/MarcusSanchez/crease.nvim) ![](https://img.shields.io/github/stars/MarcusSanchez/crease.nvim) ![](https://img.shields.io/github/last-commit/MarcusSanchez/crease.nvim) ![](https://img.shields.io/github/commit-activity/y/MarcusSanchez/crease.nvim)
 
 ### Auto fold
 

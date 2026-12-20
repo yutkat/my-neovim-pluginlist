@@ -51,6 +51,7 @@
 - [moriyoshi-kasuga/google-translate.nvim](https://github.com/moriyoshi-kasuga/google-translate.nvim) ![](https://img.shields.io/github/stars/moriyoshi-kasuga/google-translate.nvim) ![](https://img.shields.io/github/last-commit/moriyoshi-kasuga/google-translate.nvim) ![](https://img.shields.io/github/commit-activity/y/moriyoshi-kasuga/google-translate.nvim)
 - [c0ptr/pig-translation.nvim](https://github.com/c0ptr/pig-translation.nvim) ![](https://img.shields.io/github/stars/c0ptr/pig-translation.nvim) ![](https://img.shields.io/github/last-commit/c0ptr/pig-translation.nvim) ![](https://img.shields.io/github/commit-activity/y/c0ptr/pig-translation.nvim)
 - [a1401358759/lingua.nvim](https://github.com/a1401358759/lingua.nvim) ![](https://img.shields.io/github/stars/a1401358759/lingua.nvim) ![](https://img.shields.io/github/last-commit/a1401358759/lingua.nvim) ![](https://img.shields.io/github/commit-activity/y/a1401358759/lingua.nvim)
+- [RicardoRyn/translate.nvim](https://github.com/RicardoRyn/translate.nvim) ![](https://img.shields.io/github/stars/RicardoRyn/translate.nvim) ![](https://img.shields.io/github/last-commit/RicardoRyn/translate.nvim) ![](https://img.shields.io/github/commit-activity/y/RicardoRyn/translate.nvim)
 
 ## i18n
 

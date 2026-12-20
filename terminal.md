@@ -136,6 +136,7 @@
 - [sin1111yi/terms.nvim](https://github.com/sin1111yi/terms.nvim) ![](https://img.shields.io/github/stars/sin1111yi/terms.nvim) ![](https://img.shields.io/github/last-commit/sin1111yi/terms.nvim) ![](https://img.shields.io/github/commit-activity/y/sin1111yi/terms.nvim)
 - [alexnole/terminaut.nvim](https://github.com/alexnole/terminaut.nvim) ![](https://img.shields.io/github/stars/alexnole/terminaut.nvim) ![](https://img.shields.io/github/last-commit/alexnole/terminaut.nvim) ![](https://img.shields.io/github/commit-activity/y/alexnole/terminaut.nvim)
 - [efex50/termmouse.nvim](https://github.com/efex50/termmouse.nvim) ![](https://img.shields.io/github/stars/efex50/termmouse.nvim) ![](https://img.shields.io/github/last-commit/efex50/termmouse.nvim) ![](https://img.shields.io/github/commit-activity/y/efex50/termmouse.nvim)
+- [pradhyu/super-terminal.nvim](https://github.com/pradhyu/super-terminal.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-terminal.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-terminal.nvim)
 
 ### Open
 
