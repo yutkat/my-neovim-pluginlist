@@ -212,6 +212,7 @@
 - [griwes/stratum.nvim](https://github.com/griwes/stratum.nvim) ![](https://img.shields.io/github/stars/griwes/stratum.nvim) ![](https://img.shields.io/github/last-commit/griwes/stratum.nvim) ![](https://img.shields.io/github/commit-activity/y/griwes/stratum.nvim)
 - [HundredBillion/scm.nvim](https://github.com/HundredBillion/scm.nvim) ![](https://img.shields.io/github/stars/HundredBillion/scm.nvim) ![](https://img.shields.io/github/last-commit/HundredBillion/scm.nvim) ![](https://img.shields.io/github/commit-activity/y/HundredBillion/scm.nvim)
 - [mariusschaffner/git.nvim](https://github.com/mariusschaffner/git.nvim) ![](https://img.shields.io/github/stars/mariusschaffner/git.nvim) ![](https://img.shields.io/github/last-commit/mariusschaffner/git.nvim) ![](https://img.shields.io/github/commit-activity/y/mariusschaffner/git.nvim)
+- [sirbrillig/remote-git-signs.nvim](https://github.com/sirbrillig/remote-git-signs.nvim) ![](https://img.shields.io/github/stars/sirbrillig/remote-git-signs.nvim) ![](https://img.shields.io/github/last-commit/sirbrillig/remote-git-signs.nvim) ![](https://img.shields.io/github/commit-activity/y/sirbrillig/remote-git-signs.nvim)
 
 ### git add
 
@@ -938,6 +939,7 @@
 - [guglielmobartelloni/ghpr.nvim](https://github.com/guglielmobartelloni/ghpr.nvim) ![](https://img.shields.io/github/stars/guglielmobartelloni/ghpr.nvim) ![](https://img.shields.io/github/last-commit/guglielmobartelloni/ghpr.nvim) ![](https://img.shields.io/github/commit-activity/y/guglielmobartelloni/ghpr.nvim)
 - [cyalen/overwatch.nvim](https://github.com/cyalen/overwatch.nvim) ![](https://img.shields.io/github/stars/cyalen/overwatch.nvim) ![](https://img.shields.io/github/last-commit/cyalen/overwatch.nvim) ![](https://img.shields.io/github/commit-activity/y/cyalen/overwatch.nvim)
 - [maxdlr/prs.nvim](https://github.com/maxdlr/prs.nvim) ![](https://img.shields.io/github/stars/maxdlr/prs.nvim) ![](https://img.shields.io/github/last-commit/maxdlr/prs.nvim) ![](https://img.shields.io/github/commit-activity/y/maxdlr/prs.nvim)
+- [Beargruug/prview.nvim](https://github.com/Beargruug/prview.nvim) ![](https://img.shields.io/github/stars/Beargruug/prview.nvim) ![](https://img.shields.io/github/last-commit/Beargruug/prview.nvim) ![](https://img.shields.io/github/commit-activity/y/Beargruug/prview.nvim)
 
 #### Pull Request Comment
 
@@ -1045,6 +1047,7 @@
 - [Hinikaa/gitlink.nvim](https://github.com/Hinikaa/gitlink.nvim) ![](https://img.shields.io/github/stars/Hinikaa/gitlink.nvim) ![](https://img.shields.io/github/last-commit/Hinikaa/gitlink.nvim) ![](https://img.shields.io/github/commit-activity/y/Hinikaa/gitlink.nvim)
 - [sirreal/gh-permalink.nvim](https://github.com/sirreal/gh-permalink.nvim) ![](https://img.shields.io/github/stars/sirreal/gh-permalink.nvim) ![](https://img.shields.io/github/last-commit/sirreal/gh-permalink.nvim) ![](https://img.shields.io/github/commit-activity/y/sirreal/gh-permalink.nvim)
 - [olliezhu/gitlink.nvim](https://github.com/olliezhu/gitlink.nvim) ![](https://img.shields.io/github/stars/olliezhu/gitlink.nvim) ![](https://img.shields.io/github/last-commit/olliezhu/gitlink.nvim) ![](https://img.shields.io/github/commit-activity/y/olliezhu/gitlink.nvim)
+- [sirbrillig/remote-gh-line.nvim](https://github.com/sirbrillig/remote-gh-line.nvim) ![](https://img.shields.io/github/stars/sirbrillig/remote-gh-line.nvim) ![](https://img.shields.io/github/last-commit/sirbrillig/remote-gh-line.nvim) ![](https://img.shields.io/github/commit-activity/y/sirbrillig/remote-gh-line.nvim)
 
 ### Image
 

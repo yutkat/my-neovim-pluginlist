@@ -238,6 +238,7 @@
 - [mkdir700/sidekick-reader.nvim](https://github.com/mkdir700/sidekick-reader.nvim) ![](https://img.shields.io/github/stars/mkdir700/sidekick-reader.nvim) ![](https://img.shields.io/github/last-commit/mkdir700/sidekick-reader.nvim) ![](https://img.shields.io/github/commit-activity/y/mkdir700/sidekick-reader.nvim)
 - [dt665m/baton.nvim](https://github.com/dt665m/baton.nvim) ![](https://img.shields.io/github/stars/dt665m/baton.nvim) ![](https://img.shields.io/github/last-commit/dt665m/baton.nvim) ![](https://img.shields.io/github/commit-activity/y/dt665m/baton.nvim)
 - [francisqureshi/codex-send.nvim](https://github.com/francisqureshi/codex-send.nvim) ![](https://img.shields.io/github/stars/francisqureshi/codex-send.nvim) ![](https://img.shields.io/github/last-commit/francisqureshi/codex-send.nvim) ![](https://img.shields.io/github/commit-activity/y/francisqureshi/codex-send.nvim)
+- [oscrlet/agent-codex.nvim](https://github.com/oscrlet/agent-codex.nvim) ![](https://img.shields.io/github/stars/oscrlet/agent-codex.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/agent-codex.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/agent-codex.nvim)
 
 #### Whisper
 
@@ -622,6 +623,7 @@
 - [CDimonaco/slopsplain.nvim](https://github.com/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/stars/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/last-commit/CDimonaco/slopsplain.nvim) ![](https://img.shields.io/github/commit-activity/y/CDimonaco/slopsplain.nvim)
 - [yashanand1910/handy.nvim](https://github.com/yashanand1910/handy.nvim) ![](https://img.shields.io/github/stars/yashanand1910/handy.nvim) ![](https://img.shields.io/github/last-commit/yashanand1910/handy.nvim) ![](https://img.shields.io/github/commit-activity/y/yashanand1910/handy.nvim)
 - [wadwax/claude-pane.nvim](https://github.com/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/stars/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/last-commit/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/commit-activity/y/wadwax/claude-pane.nvim)
+- [SireBeef/baste.nvim](https://github.com/SireBeef/baste.nvim) ![](https://img.shields.io/github/stars/SireBeef/baste.nvim) ![](https://img.shields.io/github/last-commit/SireBeef/baste.nvim) ![](https://img.shields.io/github/commit-activity/y/SireBeef/baste.nvim)
 
 #### Claude Code Sessions
 
@@ -1094,6 +1096,7 @@
 - [nolanmccleary/munchkin.nvim](https://github.com/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/stars/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/last-commit/nolanmccleary/munchkin.nvim) ![](https://img.shields.io/github/commit-activity/y/nolanmccleary/munchkin.nvim)
 - [robcmills/cc.nvim](https://github.com/robcmills/cc.nvim) ![](https://img.shields.io/github/stars/robcmills/cc.nvim) ![](https://img.shields.io/github/last-commit/robcmills/cc.nvim) ![](https://img.shields.io/github/commit-activity/y/robcmills/cc.nvim)
 - [pscyk/compos.nvim](https://github.com/pscyk/compos.nvim) ![](https://img.shields.io/github/stars/pscyk/compos.nvim) ![](https://img.shields.io/github/last-commit/pscyk/compos.nvim) ![](https://img.shields.io/github/commit-activity/y/pscyk/compos.nvim)
+- [oscrlet/agent.nvim](https://github.com/oscrlet/agent.nvim) ![](https://img.shields.io/github/stars/oscrlet/agent.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/agent.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/agent.nvim)
 
 ### AGENTS.md
 
@@ -1266,6 +1269,7 @@
 - [poste-nvim/poste-ai.nvim](https://github.com/poste-nvim/poste-ai.nvim) ![](https://img.shields.io/github/stars/poste-nvim/poste-ai.nvim) ![](https://img.shields.io/github/last-commit/poste-nvim/poste-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/poste-nvim/poste-ai.nvim)
 - [tox2ik/genja-ask.nvim](https://github.com/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/stars/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/last-commit/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/commit-activity/y/tox2ik/genja-ask.nvim)
 - [koneho-ai/muse.nvim](https://github.com/koneho-ai/muse.nvim) ![](https://img.shields.io/github/stars/koneho-ai/muse.nvim) ![](https://img.shields.io/github/last-commit/koneho-ai/muse.nvim) ![](https://img.shields.io/github/commit-activity/y/koneho-ai/muse.nvim)
+- [toyseed/instant-mate.nvim](https://github.com/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/stars/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/last-commit/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/commit-activity/y/toyseed/instant-mate.nvim)
 
 ## AI Terminal
 
@@ -1309,6 +1313,7 @@
 - [catvitalio/agent-tabs.nvim](https://github.com/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/stars/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/last-commit/catvitalio/agent-tabs.nvim) ![](https://img.shields.io/github/commit-activity/y/catvitalio/agent-tabs.nvim)
 - [alesima/ai-terminals.nvim](https://github.com/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/stars/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/last-commit/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/commit-activity/y/alesima/ai-terminals.nvim)
 - [dustier/cli-bridge.nvim](https://github.com/dustier/cli-bridge.nvim) ![](https://img.shields.io/github/stars/dustier/cli-bridge.nvim) ![](https://img.shields.io/github/last-commit/dustier/cli-bridge.nvim) ![](https://img.shields.io/github/commit-activity/y/dustier/cli-bridge.nvim)
+- [prashanthsp6498/agents.nvim](https://github.com/prashanthsp6498/agents.nvim) ![](https://img.shields.io/github/stars/prashanthsp6498/agents.nvim) ![](https://img.shields.io/github/last-commit/prashanthsp6498/agents.nvim) ![](https://img.shields.io/github/commit-activity/y/prashanthsp6498/agents.nvim)
 
 ## ECA
 

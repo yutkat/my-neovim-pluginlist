@@ -122,6 +122,7 @@
 - [sud977/nemo.nvim](https://github.com/sud977/nemo.nvim) ![](https://img.shields.io/github/stars/sud977/nemo.nvim) ![](https://img.shields.io/github/last-commit/sud977/nemo.nvim) ![](https://img.shields.io/github/commit-activity/y/sud977/nemo.nvim)
 - [marnickvda/huh.nvim](https://github.com/marnickvda/huh.nvim) ![](https://img.shields.io/github/stars/marnickvda/huh.nvim) ![](https://img.shields.io/github/last-commit/marnickvda/huh.nvim) ![](https://img.shields.io/github/commit-activity/y/marnickvda/huh.nvim)
 - [jkwill87/claude-keyfinder.nvim](https://github.com/jkwill87/claude-keyfinder.nvim) ![](https://img.shields.io/github/stars/jkwill87/claude-keyfinder.nvim) ![](https://img.shields.io/github/last-commit/jkwill87/claude-keyfinder.nvim) ![](https://img.shields.io/github/commit-activity/y/jkwill87/claude-keyfinder.nvim)
+- [pradhyu/super-keychord.nvim](https://github.com/pradhyu/super-keychord.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-keychord.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-keychord.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-keychord.nvim)
 
 ### Show assigned
 

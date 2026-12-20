@@ -722,6 +722,8 @@
 
 ### Audio
 
+- [magnacore/readalong.nvim](https://github.com/magnacore/readalong.nvim) ![](https://img.shields.io/github/stars/magnacore/readalong.nvim) ![](https://img.shields.io/github/last-commit/magnacore/readalong.nvim) ![](https://img.shields.io/github/commit-activity/y/magnacore/readalong.nvim)
+
 #### Speech-to-text
 
 - [VyacheslavVanin/spraaktt.nvim](https://github.com/VyacheslavVanin/spraaktt.nvim) ![](https://img.shields.io/github/stars/VyacheslavVanin/spraaktt.nvim) ![](https://img.shields.io/github/last-commit/VyacheslavVanin/spraaktt.nvim) ![](https://img.shields.io/github/commit-activity/y/VyacheslavVanin/spraaktt.nvim)

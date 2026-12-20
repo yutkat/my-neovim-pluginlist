@@ -296,6 +296,7 @@
 - [tmartinfr/nvim-md-browse](https://github.com/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/stars/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/last-commit/tmartinfr/nvim-md-browse) ![](https://img.shields.io/github/commit-activity/y/tmartinfr/nvim-md-browse)
 - [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/stars/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/last-commit/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/commit-activity/y/WINSDK/leaf-md.nvim)
 - [caenrique/markdown-browser.nvim](https://github.com/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/stars/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/last-commit/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/commit-activity/y/caenrique/markdown-browser.nvim)
+- [oscrlet/markdown-view.nvim](https://github.com/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/stars/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/markdown-view.nvim)
 
 ##### Python
 
@@ -921,6 +922,7 @@
 - [barewalker/fzfcite.nvim](https://github.com/barewalker/fzfcite.nvim) ![](https://img.shields.io/github/stars/barewalker/fzfcite.nvim) ![](https://img.shields.io/github/last-commit/barewalker/fzfcite.nvim) ![](https://img.shields.io/github/commit-activity/y/barewalker/fzfcite.nvim)
 - [phrmendes/bib.nvim](https://github.com/phrmendes/bib.nvim) ![](https://img.shields.io/github/stars/phrmendes/bib.nvim) ![](https://img.shields.io/github/last-commit/phrmendes/bib.nvim) ![](https://img.shields.io/github/commit-activity/y/phrmendes/bib.nvim)
 - [StephanoGit/typcite.nvim](https://github.com/StephanoGit/typcite.nvim) ![](https://img.shields.io/github/stars/StephanoGit/typcite.nvim) ![](https://img.shields.io/github/last-commit/StephanoGit/typcite.nvim) ![](https://img.shields.io/github/commit-activity/y/StephanoGit/typcite.nvim)
+- [eadadi/citations.nvim](https://github.com/eadadi/citations.nvim) ![](https://img.shields.io/github/stars/eadadi/citations.nvim) ![](https://img.shields.io/github/last-commit/eadadi/citations.nvim) ![](https://img.shields.io/github/commit-activity/y/eadadi/citations.nvim)
 
 #### Speech
 

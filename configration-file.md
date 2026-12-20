@@ -80,6 +80,7 @@
 - [CrixuAMG/pathfinder.nvim](https://github.com/CrixuAMG/pathfinder.nvim) ![](https://img.shields.io/github/stars/CrixuAMG/pathfinder.nvim) ![](https://img.shields.io/github/last-commit/CrixuAMG/pathfinder.nvim) ![](https://img.shields.io/github/commit-activity/y/CrixuAMG/pathfinder.nvim)
 - [softglitch/nvim-json-fullpath](https://github.com/softglitch/nvim-json-fullpath) ![](https://img.shields.io/github/stars/softglitch/nvim-json-fullpath) ![](https://img.shields.io/github/last-commit/softglitch/nvim-json-fullpath) ![](https://img.shields.io/github/commit-activity/y/softglitch/nvim-json-fullpath)
 - [hamidi-dev/json-kit.nvim](https://github.com/hamidi-dev/json-kit.nvim) ![](https://img.shields.io/github/stars/hamidi-dev/json-kit.nvim) ![](https://img.shields.io/github/last-commit/hamidi-dev/json-kit.nvim) ![](https://img.shields.io/github/commit-activity/y/hamidi-dev/json-kit.nvim)
+- [pradhyu/super-json.nvim](https://github.com/pradhyu/super-json.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-json.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-json.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-json.nvim)
 
 #### fx
 

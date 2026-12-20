@@ -188,6 +188,7 @@
 - [merrebach/window-groups.nvim](https://github.com/merrebach/window-groups.nvim) ![](https://img.shields.io/github/stars/merrebach/window-groups.nvim) ![](https://img.shields.io/github/last-commit/merrebach/window-groups.nvim) ![](https://img.shields.io/github/commit-activity/y/merrebach/window-groups.nvim)
 - [aurora0x27/bpm.nvim](https://github.com/aurora0x27/bpm.nvim) ![](https://img.shields.io/github/stars/aurora0x27/bpm.nvim) ![](https://img.shields.io/github/last-commit/aurora0x27/bpm.nvim) ![](https://img.shields.io/github/commit-activity/y/aurora0x27/bpm.nvim)
 - [SanzharKuandyk/bufdeck.nvim](https://github.com/SanzharKuandyk/bufdeck.nvim) ![](https://img.shields.io/github/stars/SanzharKuandyk/bufdeck.nvim) ![](https://img.shields.io/github/last-commit/SanzharKuandyk/bufdeck.nvim) ![](https://img.shields.io/github/commit-activity/y/SanzharKuandyk/bufdeck.nvim)
+- [pradhyu/super-buffer.nvim](https://github.com/pradhyu/super-buffer.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-buffer.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-buffer.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-buffer.nvim)
 
 #### create
 
