@@ -279,6 +279,7 @@
 ### Create file
 
 - [sociale11/touche.nvim](https://github.com/sociale11/touche.nvim) ![](https://img.shields.io/github/stars/sociale11/touche.nvim) ![](https://img.shields.io/github/last-commit/sociale11/touche.nvim) ![](https://img.shields.io/github/commit-activity/y/sociale11/touche.nvim)
+- [nocere-dev/spawn.nvim](https://github.com/nocere-dev/spawn.nvim) ![](https://img.shields.io/github/stars/nocere-dev/spawn.nvim) ![](https://img.shields.io/github/last-commit/nocere-dev/spawn.nvim) ![](https://img.shields.io/github/commit-activity/y/nocere-dev/spawn.nvim)
 
 ### Tree View
 
@@ -301,6 +302,7 @@
 - [aferro-dev/nvim-pathfinder](https://github.com/aferro-dev/nvim-pathfinder) ![](https://img.shields.io/github/stars/aferro-dev/nvim-pathfinder) ![](https://img.shields.io/github/last-commit/aferro-dev/nvim-pathfinder) ![](https://img.shields.io/github/commit-activity/y/aferro-dev/nvim-pathfinder)
 - [nyatsui/luafx.nvim](https://github.com/nyatsui/luafx.nvim) ![](https://img.shields.io/github/stars/nyatsui/luafx.nvim) ![](https://img.shields.io/github/last-commit/nyatsui/luafx.nvim) ![](https://img.shields.io/github/commit-activity/y/nyatsui/luafx.nvim)
 - [tyzerrr/sap.nvim](https://github.com/tyzerrr/sap.nvim) ![](https://img.shields.io/github/stars/tyzerrr/sap.nvim) ![](https://img.shields.io/github/last-commit/tyzerrr/sap.nvim) ![](https://img.shields.io/github/commit-activity/y/tyzerrr/sap.nvim)
+- [GurpsEnjoyer/jank.nvim](https://github.com/GurpsEnjoyer/jank.nvim) ![](https://img.shields.io/github/stars/GurpsEnjoyer/jank.nvim) ![](https://img.shields.io/github/last-commit/GurpsEnjoyer/jank.nvim) ![](https://img.shields.io/github/commit-activity/y/GurpsEnjoyer/jank.nvim)
 
 ### File rename
 

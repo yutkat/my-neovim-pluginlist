@@ -625,6 +625,7 @@
 - [wadwax/claude-pane.nvim](https://github.com/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/stars/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/last-commit/wadwax/claude-pane.nvim) ![](https://img.shields.io/github/commit-activity/y/wadwax/claude-pane.nvim)
 - [SireBeef/baste.nvim](https://github.com/SireBeef/baste.nvim) ![](https://img.shields.io/github/stars/SireBeef/baste.nvim) ![](https://img.shields.io/github/last-commit/SireBeef/baste.nvim) ![](https://img.shields.io/github/commit-activity/y/SireBeef/baste.nvim)
 - [mathiasbrito/aineo](https://github.com/mathiasbrito/aineo) ![](https://img.shields.io/github/stars/mathiasbrito/aineo) ![](https://img.shields.io/github/last-commit/mathiasbrito/aineo) ![](https://img.shields.io/github/commit-activity/y/mathiasbrito/aineo)
+- [akashdp3/hey-claude.nvim](https://github.com/akashdp3/hey-claude.nvim) ![](https://img.shields.io/github/stars/akashdp3/hey-claude.nvim) ![](https://img.shields.io/github/last-commit/akashdp3/hey-claude.nvim) ![](https://img.shields.io/github/commit-activity/y/akashdp3/hey-claude.nvim)
 
 #### Claude Code Sessions
 
@@ -869,6 +870,7 @@
 - [uloco/aside.nvim](https://github.com/uloco/aside.nvim) ![](https://img.shields.io/github/stars/uloco/aside.nvim) ![](https://img.shields.io/github/last-commit/uloco/aside.nvim) ![](https://img.shields.io/github/commit-activity/y/uloco/aside.nvim)
 - [JavierMatasPose/nvim-pose](https://github.com/JavierMatasPose/nvim-pose) ![](https://img.shields.io/github/stars/JavierMatasPose/nvim-pose) ![](https://img.shields.io/github/last-commit/JavierMatasPose/nvim-pose) ![](https://img.shields.io/github/commit-activity/y/JavierMatasPose/nvim-pose)
 - [overflow/fs-review.nvim](https://github.com/overflow/fs-review.nvim) ![](https://img.shields.io/github/stars/overflow/fs-review.nvim) ![](https://img.shields.io/github/last-commit/overflow/fs-review.nvim) ![](https://img.shields.io/github/commit-activity/y/overflow/fs-review.nvim)
+- [fuyuz/opencode-peek.nvim](https://github.com/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/stars/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/last-commit/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/commit-activity/y/fuyuz/opencode-peek.nvim)
 
 ### Alma
 
@@ -1697,6 +1699,7 @@
 - [anonymous-dev-org/0x0.nvim](https://github.com/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/stars/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/last-commit/anonymous-dev-org/0x0.nvim) ![](https://img.shields.io/github/commit-activity/y/anonymous-dev-org/0x0.nvim)
 - [kristijanhusak/acp-agent.nvim](https://github.com/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/stars/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/last-commit/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/kristijanhusak/acp-agent.nvim)
 - [davkk/coterie.nvim](https://github.com/davkk/coterie.nvim) ![](https://img.shields.io/github/stars/davkk/coterie.nvim) ![](https://img.shields.io/github/last-commit/davkk/coterie.nvim) ![](https://img.shields.io/github/commit-activity/y/davkk/coterie.nvim)
+- [pplanel/pop_ai.nvim](https://github.com/pplanel/pop_ai.nvim) ![](https://img.shields.io/github/stars/pplanel/pop_ai.nvim) ![](https://img.shields.io/github/last-commit/pplanel/pop_ai.nvim) ![](https://img.shields.io/github/commit-activity/y/pplanel/pop_ai.nvim)
 
 ## Ignore
 

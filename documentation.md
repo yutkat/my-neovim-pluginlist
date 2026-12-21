@@ -142,6 +142,7 @@
 - [paulpage/md-utils.nvim](https://github.com/paulpage/md-utils.nvim) ![](https://img.shields.io/github/stars/paulpage/md-utils.nvim) ![](https://img.shields.io/github/last-commit/paulpage/md-utils.nvim) ![](https://img.shields.io/github/commit-activity/y/paulpage/md-utils.nvim)
 - [simplesaurus/simplesaurus.nvim](https://github.com/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/stars/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/last-commit/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/commit-activity/y/simplesaurus/simplesaurus.nvim)
 - [pyxyzc/mochimarkdown.nvim](https://github.com/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/stars/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/last-commit/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/commit-activity/y/pyxyzc/mochimarkdown.nvim)
+- [weihyo/mdlive.nvim](https://github.com/weihyo/mdlive.nvim) ![](https://img.shields.io/github/stars/weihyo/mdlive.nvim) ![](https://img.shields.io/github/last-commit/weihyo/mdlive.nvim) ![](https://img.shields.io/github/commit-activity/y/weihyo/mdlive.nvim)
 
 #### Markdown link
 
@@ -901,6 +902,7 @@
 - [rv178/txm.nvim](https://github.com/rv178/txm.nvim) ![](https://img.shields.io/github/stars/rv178/txm.nvim) ![](https://img.shields.io/github/last-commit/rv178/txm.nvim) ![](https://img.shields.io/github/commit-activity/y/rv178/txm.nvim)
 - [llui2/draft.nvim](https://github.com/llui2/draft.nvim) ![](https://img.shields.io/github/stars/llui2/draft.nvim) ![](https://img.shields.io/github/last-commit/llui2/draft.nvim) ![](https://img.shields.io/github/commit-activity/y/llui2/draft.nvim)
 - [EliorFoy/oxipresso.nvim](https://github.com/EliorFoy/oxipresso.nvim) ![](https://img.shields.io/github/stars/EliorFoy/oxipresso.nvim) ![](https://img.shields.io/github/last-commit/EliorFoy/oxipresso.nvim) ![](https://img.shields.io/github/commit-activity/y/EliorFoy/oxipresso.nvim)
+- [haoming-li-ling/nvim-rtex](https://github.com/haoming-li-ling/nvim-rtex) ![](https://img.shields.io/github/stars/haoming-li-ling/nvim-rtex) ![](https://img.shields.io/github/last-commit/haoming-li-ling/nvim-rtex) ![](https://img.shields.io/github/commit-activity/y/haoming-li-ling/nvim-rtex)
 
 #### conceal
 
@@ -982,6 +984,7 @@
 - [KineticJetIce245/typst-pyglue.nvim](https://github.com/KineticJetIce245/typst-pyglue.nvim) ![](https://img.shields.io/github/stars/KineticJetIce245/typst-pyglue.nvim) ![](https://img.shields.io/github/last-commit/KineticJetIce245/typst-pyglue.nvim) ![](https://img.shields.io/github/commit-activity/y/KineticJetIce245/typst-pyglue.nvim)
 - [js0ny/typst-infect.nvim](https://github.com/js0ny/typst-infect.nvim) ![](https://img.shields.io/github/stars/js0ny/typst-infect.nvim) ![](https://img.shields.io/github/last-commit/js0ny/typst-infect.nvim) ![](https://img.shields.io/github/commit-activity/y/js0ny/typst-infect.nvim)
 - [leissa/nvim-typst](https://github.com/leissa/nvim-typst) ![](https://img.shields.io/github/stars/leissa/nvim-typst) ![](https://img.shields.io/github/last-commit/leissa/nvim-typst) ![](https://img.shields.io/github/commit-activity/y/leissa/nvim-typst)
+- [Po1ynomial/curtain.nvim](https://github.com/Po1ynomial/curtain.nvim) ![](https://img.shields.io/github/stars/Po1ynomial/curtain.nvim) ![](https://img.shields.io/github/last-commit/Po1ynomial/curtain.nvim) ![](https://img.shields.io/github/commit-activity/y/Po1ynomial/curtain.nvim)
 
 ### Textile
 
