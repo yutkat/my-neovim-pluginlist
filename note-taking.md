@@ -740,6 +740,7 @@
 - [LuixBits/luixbits-neorg-flashcards.nvim](https://github.com/LuixBits/luixbits-neorg-flashcards.nvim) ![](https://img.shields.io/github/stars/LuixBits/luixbits-neorg-flashcards.nvim) ![](https://img.shields.io/github/last-commit/LuixBits/luixbits-neorg-flashcards.nvim) ![](https://img.shields.io/github/commit-activity/y/LuixBits/luixbits-neorg-flashcards.nvim)
 - [andrewlaack/flashcards.nvim](https://github.com/andrewlaack/flashcards.nvim) ![](https://img.shields.io/github/stars/andrewlaack/flashcards.nvim) ![](https://img.shields.io/github/last-commit/andrewlaack/flashcards.nvim) ![](https://img.shields.io/github/commit-activity/y/andrewlaack/flashcards.nvim)
 - [Brady-MacDonald/flashcards.nvim](https://github.com/Brady-MacDonald/flashcards.nvim) ![](https://img.shields.io/github/stars/Brady-MacDonald/flashcards.nvim) ![](https://img.shields.io/github/last-commit/Brady-MacDonald/flashcards.nvim) ![](https://img.shields.io/github/commit-activity/y/Brady-MacDonald/flashcards.nvim)
+- [briansalehi/flashback.nvim](https://github.com/briansalehi/flashback.nvim) ![](https://img.shields.io/github/stars/briansalehi/flashback.nvim) ![](https://img.shields.io/github/last-commit/briansalehi/flashback.nvim) ![](https://img.shields.io/github/commit-activity/y/briansalehi/flashback.nvim)
 
 ### Clickup
 

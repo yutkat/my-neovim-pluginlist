@@ -366,6 +366,8 @@
 
 ### Infra
 
+- [bemulima/codechuman-infra.nvim](https://github.com/bemulima/codechuman-infra.nvim) ![](https://img.shields.io/github/stars/bemulima/codechuman-infra.nvim) ![](https://img.shields.io/github/last-commit/bemulima/codechuman-infra.nvim) ![](https://img.shields.io/github/commit-activity/y/bemulima/codechuman-infra.nvim)
+
 #### OpenStack
 
 - [yasufum/os-tox.nvim](https://github.com/yasufum/os-tox.nvim) ![](https://img.shields.io/github/stars/yasufum/os-tox.nvim) ![](https://img.shields.io/github/last-commit/yasufum/os-tox.nvim) ![](https://img.shields.io/github/commit-activity/y/yasufum/os-tox.nvim)
