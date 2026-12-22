@@ -259,6 +259,8 @@
     - [Ruka](#ruka)
     - [Wire](#wire)
     - [Dyno-IR](#dyno-ir)
+    - [Lin](#lin)
+    - [Crust](#crust)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -1461,6 +1463,14 @@
 
 - [dyno-ir/dyno.nvim](https://github.com/dyno-ir/dyno.nvim) ![](https://img.shields.io/github/stars/dyno-ir/dyno.nvim) ![](https://img.shields.io/github/last-commit/dyno-ir/dyno.nvim) ![](https://img.shields.io/github/commit-activity/y/dyno-ir/dyno.nvim)
 
+#### Lin
+
+- [lin-community/lin.nvim](https://github.com/lin-community/lin.nvim) ![](https://img.shields.io/github/stars/lin-community/lin.nvim) ![](https://img.shields.io/github/last-commit/lin-community/lin.nvim) ![](https://img.shields.io/github/commit-activity/y/lin-community/lin.nvim)
+
+#### Crust
+
+- [nkhoi230109-source/crust.nvim](https://github.com/nkhoi230109-source/crust.nvim) ![](https://img.shields.io/github/stars/nkhoi230109-source/crust.nvim) ![](https://img.shields.io/github/last-commit/nkhoi230109-source/crust.nvim) ![](https://img.shields.io/github/commit-activity/y/nkhoi230109-source/crust.nvim)
+
 ## Competitive programming
 
 - [dchinmay2/cphelper.nvim](https://github.com/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/stars/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/last-commit/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/commit-activity/y/dchinmay2/cphelper.nvim)
@@ -1490,6 +1500,7 @@
 - [glacerous/upsolve.nvim](https://github.com/glacerous/upsolve.nvim) ![](https://img.shields.io/github/stars/glacerous/upsolve.nvim) ![](https://img.shields.io/github/last-commit/glacerous/upsolve.nvim) ![](https://img.shields.io/github/commit-activity/y/glacerous/upsolve.nvim)
 - [aditya-nv-06/nvim-cpp](https://github.com/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/stars/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/last-commit/aditya-nv-06/nvim-cpp) ![](https://img.shields.io/github/commit-activity/y/aditya-nv-06/nvim-cpp)
 - [AlexanderTemp/ronin-code.nvim](https://github.com/AlexanderTemp/ronin-code.nvim) ![](https://img.shields.io/github/stars/AlexanderTemp/ronin-code.nvim) ![](https://img.shields.io/github/last-commit/AlexanderTemp/ronin-code.nvim) ![](https://img.shields.io/github/commit-activity/y/AlexanderTemp/ronin-code.nvim)
+- [ZBXAPCY/ojtest.nvim](https://github.com/ZBXAPCY/ojtest.nvim) ![](https://img.shields.io/github/stars/ZBXAPCY/ojtest.nvim) ![](https://img.shields.io/github/last-commit/ZBXAPCY/ojtest.nvim) ![](https://img.shields.io/github/commit-activity/y/ZBXAPCY/ojtest.nvim)
 
 ### ACMOJ
 

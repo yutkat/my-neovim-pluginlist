@@ -902,6 +902,7 @@
 - [llui2/draft.nvim](https://github.com/llui2/draft.nvim) ![](https://img.shields.io/github/stars/llui2/draft.nvim) ![](https://img.shields.io/github/last-commit/llui2/draft.nvim) ![](https://img.shields.io/github/commit-activity/y/llui2/draft.nvim)
 - [EliorFoy/oxipresso.nvim](https://github.com/EliorFoy/oxipresso.nvim) ![](https://img.shields.io/github/stars/EliorFoy/oxipresso.nvim) ![](https://img.shields.io/github/last-commit/EliorFoy/oxipresso.nvim) ![](https://img.shields.io/github/commit-activity/y/EliorFoy/oxipresso.nvim)
 - [haoming-li-ling/nvim-rtex](https://github.com/haoming-li-ling/nvim-rtex) ![](https://img.shields.io/github/stars/haoming-li-ling/nvim-rtex) ![](https://img.shields.io/github/last-commit/haoming-li-ling/nvim-rtex) ![](https://img.shields.io/github/commit-activity/y/haoming-li-ling/nvim-rtex)
+- [kostaaaaaa/quantikz-preview.nvim](https://github.com/kostaaaaaa/quantikz-preview.nvim) ![](https://img.shields.io/github/stars/kostaaaaaa/quantikz-preview.nvim) ![](https://img.shields.io/github/last-commit/kostaaaaaa/quantikz-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/kostaaaaaa/quantikz-preview.nvim)
 
 #### conceal
 

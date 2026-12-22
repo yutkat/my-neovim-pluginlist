@@ -107,6 +107,7 @@
 ### Grammar
 
 - [S1M0N38/dante.nvim](https://github.com/S1M0N38/dante.nvim) ![](https://img.shields.io/github/stars/S1M0N38/dante.nvim) ![](https://img.shields.io/github/last-commit/S1M0N38/dante.nvim) ![](https://img.shields.io/github/commit-activity/y/S1M0N38/dante.nvim)
+- [mathstuf/nvim-wizard-boxer](https://github.com/mathstuf/nvim-wizard-boxer) ![](https://img.shields.io/github/stars/mathstuf/nvim-wizard-boxer) ![](https://img.shields.io/github/last-commit/mathstuf/nvim-wizard-boxer) ![](https://img.shields.io/github/commit-activity/y/mathstuf/nvim-wizard-boxer)
 
 ### Ignore
 
