@@ -139,6 +139,7 @@
 - [wtg42/ai-summary.nvim](https://github.com/wtg42/ai-summary.nvim) ![](https://img.shields.io/github/stars/wtg42/ai-summary.nvim) ![](https://img.shields.io/github/last-commit/wtg42/ai-summary.nvim) ![](https://img.shields.io/github/commit-activity/y/wtg42/ai-summary.nvim)
 - [matthis-k/phenix-ai.nvim](https://github.com/matthis-k/phenix-ai.nvim) ![](https://img.shields.io/github/stars/matthis-k/phenix-ai.nvim) ![](https://img.shields.io/github/last-commit/matthis-k/phenix-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/matthis-k/phenix-ai.nvim)
 - [m4r1vs/nvim-hey-computer](https://github.com/m4r1vs/nvim-hey-computer) ![](https://img.shields.io/github/stars/m4r1vs/nvim-hey-computer) ![](https://img.shields.io/github/last-commit/m4r1vs/nvim-hey-computer) ![](https://img.shields.io/github/commit-activity/y/m4r1vs/nvim-hey-computer)
+- [Derrekito/tandem.nvim](https://github.com/Derrekito/tandem.nvim) ![](https://img.shields.io/github/stars/Derrekito/tandem.nvim) ![](https://img.shields.io/github/last-commit/Derrekito/tandem.nvim) ![](https://img.shields.io/github/commit-activity/y/Derrekito/tandem.nvim)
 
 ### OpenAI (ChatGPT)
 
@@ -1511,6 +1512,7 @@
 - [LucasAVasco/punctilious-ai.nvim](https://github.com/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/stars/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/last-commit/LucasAVasco/punctilious-ai.nvim) ![](https://img.shields.io/github/commit-activity/y/LucasAVasco/punctilious-ai.nvim)
 - [therestlesscat/agent-review.nvim](https://github.com/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/stars/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/last-commit/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/commit-activity/y/therestlesscat/agent-review.nvim)
 - [brbrr/bailiff.nvim](https://github.com/brbrr/bailiff.nvim) ![](https://img.shields.io/github/stars/brbrr/bailiff.nvim) ![](https://img.shields.io/github/last-commit/brbrr/bailiff.nvim) ![](https://img.shields.io/github/commit-activity/y/brbrr/bailiff.nvim)
+- [ruicsh/debrief.nvim](https://github.com/ruicsh/debrief.nvim) ![](https://img.shields.io/github/stars/ruicsh/debrief.nvim) ![](https://img.shields.io/github/last-commit/ruicsh/debrief.nvim) ![](https://img.shields.io/github/commit-activity/y/ruicsh/debrief.nvim)
 
 ### Crit
 

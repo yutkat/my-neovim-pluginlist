@@ -1406,6 +1406,8 @@
 #### Ruka
 #### Wire
 #### Dyno-IR
+#### Lin
+#### Crust
 ## Competitive programming
 ### ACMOJ
 ### Codeforces
@@ -2419,6 +2421,7 @@
 #### Manim
 #### Instagram
 ### Subtitles
+### Media metadata
 
 # vscode-features.md
 ## VS Code features

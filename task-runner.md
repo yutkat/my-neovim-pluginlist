@@ -269,6 +269,7 @@
 - [Jacky-Lzx/task-tools.nvim](https://github.com/Jacky-Lzx/task-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/task-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/task-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/task-tools.nvim)
 - [bitbyone/aedi.nvim](https://github.com/bitbyone/aedi.nvim) ![](https://img.shields.io/github/stars/bitbyone/aedi.nvim) ![](https://img.shields.io/github/last-commit/bitbyone/aedi.nvim) ![](https://img.shields.io/github/commit-activity/y/bitbyone/aedi.nvim)
 - [flushwhy/Build.nvim](https://github.com/flushwhy/Build.nvim) ![](https://img.shields.io/github/stars/flushwhy/Build.nvim) ![](https://img.shields.io/github/last-commit/flushwhy/Build.nvim) ![](https://img.shields.io/github/commit-activity/y/flushwhy/Build.nvim)
+- [bit69tream/compile.nvim](https://github.com/bit69tream/compile.nvim) ![](https://img.shields.io/github/stars/bit69tream/compile.nvim) ![](https://img.shields.io/github/last-commit/bit69tream/compile.nvim) ![](https://img.shields.io/github/commit-activity/y/bit69tream/compile.nvim)
 
 ### :make style
 

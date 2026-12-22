@@ -557,6 +557,7 @@
 - [julio-Cortes/opendiff.nvim](https://github.com/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/stars/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/last-commit/julio-Cortes/opendiff.nvim) ![](https://img.shields.io/github/commit-activity/y/julio-Cortes/opendiff.nvim)
 - [darfire/xamine.nvim](https://github.com/darfire/xamine.nvim) ![](https://img.shields.io/github/stars/darfire/xamine.nvim) ![](https://img.shields.io/github/last-commit/darfire/xamine.nvim) ![](https://img.shields.io/github/commit-activity/y/darfire/xamine.nvim)
 - [chardo/rv.nvim](https://github.com/chardo/rv.nvim) ![](https://img.shields.io/github/stars/chardo/rv.nvim) ![](https://img.shields.io/github/last-commit/chardo/rv.nvim) ![](https://img.shields.io/github/commit-activity/y/chardo/rv.nvim)
+- [hiimjako/dejaview.nvim](https://github.com/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/stars/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/last-commit/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/commit-activity/y/hiimjako/dejaview.nvim)
 
 ### git rebase
 

@@ -9,6 +9,7 @@
     - [Manim](#manim)
     - [Instagram](#instagram)
   - [Subtitles](#subtitles)
+  - [Media metadata](#media-metadata)
 
 <!-- tocstop -->
 
@@ -57,3 +58,7 @@
 
 - [mitolocya/gosavetool.nvim](https://github.com/mitolocya/gosavetool.nvim) ![](https://img.shields.io/github/stars/mitolocya/gosavetool.nvim) ![](https://img.shields.io/github/last-commit/mitolocya/gosavetool.nvim) ![](https://img.shields.io/github/commit-activity/y/mitolocya/gosavetool.nvim)
 - [krissen/hljod.nvim](https://github.com/krissen/hljod.nvim) ![](https://img.shields.io/github/stars/krissen/hljod.nvim) ![](https://img.shields.io/github/last-commit/krissen/hljod.nvim) ![](https://img.shields.io/github/commit-activity/y/krissen/hljod.nvim)
+
+### Media metadata
+
+- [Phantomforce260/omni.nvim](https://github.com/Phantomforce260/omni.nvim) ![](https://img.shields.io/github/stars/Phantomforce260/omni.nvim) ![](https://img.shields.io/github/last-commit/Phantomforce260/omni.nvim) ![](https://img.shields.io/github/commit-activity/y/Phantomforce260/omni.nvim)

@@ -186,6 +186,7 @@
 - [melMass/icommit.nvim](https://github.com/melMass/icommit.nvim) ![](https://img.shields.io/github/stars/melMass/icommit.nvim) ![](https://img.shields.io/github/last-commit/melMass/icommit.nvim) ![](https://img.shields.io/github/commit-activity/y/melMass/icommit.nvim)
 - [nullromo/go-up.nvim](https://github.com/nullromo/go-up.nvim) ![](https://img.shields.io/github/stars/nullromo/go-up.nvim) ![](https://img.shields.io/github/last-commit/nullromo/go-up.nvim) ![](https://img.shields.io/github/commit-activity/y/nullromo/go-up.nvim)
 - [vertexE/inline-session-notes.nvim](https://github.com/vertexE/inline-session-notes.nvim) ![](https://img.shields.io/github/stars/vertexE/inline-session-notes.nvim) ![](https://img.shields.io/github/last-commit/vertexE/inline-session-notes.nvim) ![](https://img.shields.io/github/commit-activity/y/vertexE/inline-session-notes.nvim)
+- [adejolx/remark.nvim](https://github.com/adejolx/remark.nvim) ![](https://img.shields.io/github/stars/adejolx/remark.nvim) ![](https://img.shields.io/github/last-commit/adejolx/remark.nvim) ![](https://img.shields.io/github/commit-activity/y/adejolx/remark.nvim)
 
 ### Directory comment
 

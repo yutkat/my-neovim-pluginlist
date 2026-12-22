@@ -525,6 +525,7 @@
 - [tomiis4/Hypersonic.nvim](https://github.com/tomiis4/Hypersonic.nvim) ![](https://img.shields.io/github/stars/tomiis4/Hypersonic.nvim) ![](https://img.shields.io/github/last-commit/tomiis4/Hypersonic.nvim) ![](https://img.shields.io/github/commit-activity/y/tomiis4/Hypersonic.nvim)
 - [jake-stewart/regex-vars.nvim](https://github.com/jake-stewart/regex-vars.nvim) ![](https://img.shields.io/github/stars/jake-stewart/regex-vars.nvim) ![](https://img.shields.io/github/last-commit/jake-stewart/regex-vars.nvim) ![](https://img.shields.io/github/commit-activity/y/jake-stewart/regex-vars.nvim)
 - [rclawlor/regex-railroad.nvim](https://github.com/rclawlor/regex-railroad.nvim) ![](https://img.shields.io/github/stars/rclawlor/regex-railroad.nvim) ![](https://img.shields.io/github/last-commit/rclawlor/regex-railroad.nvim) ![](https://img.shields.io/github/commit-activity/y/rclawlor/regex-railroad.nvim)
+- [huayue5201/regex-explainer.nvim](https://github.com/huayue5201/regex-explainer.nvim) ![](https://img.shields.io/github/stars/huayue5201/regex-explainer.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/regex-explainer.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/regex-explainer.nvim)
 
 ### Generate documentation
 
