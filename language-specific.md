@@ -303,6 +303,7 @@
 - [irohn/nix.nvim](https://github.com/irohn/nix.nvim) ![](https://img.shields.io/github/stars/irohn/nix.nvim) ![](https://img.shields.io/github/last-commit/irohn/nix.nvim) ![](https://img.shields.io/github/commit-activity/y/irohn/nix.nvim)
 - [skyethepinkcat/nvim-nixmodules](https://github.com/skyethepinkcat/nvim-nixmodules) ![](https://img.shields.io/github/stars/skyethepinkcat/nvim-nixmodules) ![](https://img.shields.io/github/last-commit/skyethepinkcat/nvim-nixmodules) ![](https://img.shields.io/github/commit-activity/y/skyethepinkcat/nvim-nixmodules)
 - [JHolba/conform-nix.nvim](https://github.com/JHolba/conform-nix.nvim) ![](https://img.shields.io/github/stars/JHolba/conform-nix.nvim) ![](https://img.shields.io/github/last-commit/JHolba/conform-nix.nvim) ![](https://img.shields.io/github/commit-activity/y/JHolba/conform-nix.nvim)
+- [sergioia-dev/nix-nvim](https://github.com/sergioia-dev/nix-nvim) ![](https://img.shields.io/github/stars/sergioia-dev/nix-nvim) ![](https://img.shields.io/github/last-commit/sergioia-dev/nix-nvim) ![](https://img.shields.io/github/commit-activity/y/sergioia-dev/nix-nvim)
 
 #### Noir
 
