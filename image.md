@@ -113,6 +113,7 @@
 - [walkingshamrock/slowreader.nvim](https://github.com/walkingshamrock/slowreader.nvim) ![](https://img.shields.io/github/stars/walkingshamrock/slowreader.nvim) ![](https://img.shields.io/github/last-commit/walkingshamrock/slowreader.nvim) ![](https://img.shields.io/github/commit-activity/y/walkingshamrock/slowreader.nvim)
 - [aekasitt/aegis.nvim](https://github.com/aekasitt/aegis.nvim) ![](https://img.shields.io/github/stars/aekasitt/aegis.nvim) ![](https://img.shields.io/github/last-commit/aekasitt/aegis.nvim) ![](https://img.shields.io/github/commit-activity/y/aekasitt/aegis.nvim)
 - [ohikkoshi/key-visualizer.nvim](https://github.com/ohikkoshi/key-visualizer.nvim) ![](https://img.shields.io/github/stars/ohikkoshi/key-visualizer.nvim) ![](https://img.shields.io/github/last-commit/ohikkoshi/key-visualizer.nvim) ![](https://img.shields.io/github/commit-activity/y/ohikkoshi/key-visualizer.nvim)
+- [alexnakagama/key-heat.nvim](https://github.com/alexnakagama/key-heat.nvim) ![](https://img.shields.io/github/stars/alexnakagama/key-heat.nvim) ![](https://img.shields.io/github/last-commit/alexnakagama/key-heat.nvim) ![](https://img.shields.io/github/commit-activity/y/alexnakagama/key-heat.nvim)
 
 #### Code Image
 

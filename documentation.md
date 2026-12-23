@@ -199,6 +199,7 @@
 
 - [srackham/markdown-blocks.nvim](https://github.com/srackham/markdown-blocks.nvim) ![](https://img.shields.io/github/stars/srackham/markdown-blocks.nvim) ![](https://img.shields.io/github/last-commit/srackham/markdown-blocks.nvim) ![](https://img.shields.io/github/commit-activity/y/srackham/markdown-blocks.nvim)
 - [alexhokl/nvim-md-header-jumper](https://github.com/alexhokl/nvim-md-header-jumper) ![](https://img.shields.io/github/stars/alexhokl/nvim-md-header-jumper) ![](https://img.shields.io/github/last-commit/alexhokl/nvim-md-header-jumper) ![](https://img.shields.io/github/commit-activity/y/alexhokl/nvim-md-header-jumper)
+- [religiosa1/markdown-subtree.nvim](https://github.com/religiosa1/markdown-subtree.nvim) ![](https://img.shields.io/github/stars/religiosa1/markdown-subtree.nvim) ![](https://img.shields.io/github/last-commit/religiosa1/markdown-subtree.nvim) ![](https://img.shields.io/github/commit-activity/y/religiosa1/markdown-subtree.nvim)
 
 #### toc
 
@@ -298,6 +299,7 @@
 - [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/stars/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/last-commit/WINSDK/leaf-md.nvim) ![](https://img.shields.io/github/commit-activity/y/WINSDK/leaf-md.nvim)
 - [caenrique/markdown-browser.nvim](https://github.com/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/stars/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/last-commit/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/commit-activity/y/caenrique/markdown-browser.nvim)
 - [oscrlet/markdown-view.nvim](https://github.com/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/stars/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/markdown-view.nvim)
+- [SykesTheLord/quillpane.nvim](https://github.com/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/stars/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/last-commit/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/commit-activity/y/SykesTheLord/quillpane.nvim)
 
 ##### Python
 
@@ -582,6 +584,7 @@
 - [bobjansen/nvim-mdview](https://github.com/bobjansen/nvim-mdview) ![](https://img.shields.io/github/stars/bobjansen/nvim-mdview) ![](https://img.shields.io/github/last-commit/bobjansen/nvim-mdview) ![](https://img.shields.io/github/commit-activity/y/bobjansen/nvim-mdview)
 - [jimmynando/nanquim.nvim](https://github.com/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/stars/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/nanquim.nvim)
 - [ducharmemp/straps-render.nvim](https://github.com/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/stars/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/last-commit/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/commit-activity/y/ducharmemp/straps-render.nvim)
+- [imhimansu28/mdlens.nvim](https://github.com/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/stars/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/last-commit/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/commit-activity/y/imhimansu28/mdlens.nvim)
 
 #### Markdown graph
 
