@@ -74,8 +74,6 @@
 
 ### Waveform
 
-- [hikamaree/wave.nvim](https://github.com/hikamaree/wave.nvim) ![](https://img.shields.io/github/stars/hikamaree/wave.nvim) ![](https://img.shields.io/github/last-commit/hikamaree/wave.nvim) ![](https://img.shields.io/github/commit-activity/y/hikamaree/wave.nvim)
-
 ### Virdant
 
 - [virdant-lang/virdant.nvim](https://github.com/virdant-lang/virdant.nvim) ![](https://img.shields.io/github/stars/virdant-lang/virdant.nvim) ![](https://img.shields.io/github/last-commit/virdant-lang/virdant.nvim) ![](https://img.shields.io/github/commit-activity/y/virdant-lang/virdant.nvim)

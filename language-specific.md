@@ -1453,8 +1453,6 @@
 
 #### Ruka
 
-- [ruka-lang/ruka.nvim](https://github.com/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/stars/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/last-commit/ruka-lang/ruka.nvim) ![](https://img.shields.io/github/commit-activity/y/ruka-lang/ruka.nvim)
-
 #### Wire
 
 - [wire-lang/wire.nvim](https://github.com/wire-lang/wire.nvim) ![](https://img.shields.io/github/stars/wire-lang/wire.nvim) ![](https://img.shields.io/github/last-commit/wire-lang/wire.nvim) ![](https://img.shields.io/github/commit-activity/y/wire-lang/wire.nvim)

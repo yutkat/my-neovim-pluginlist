@@ -163,7 +163,6 @@
 - [XXiaoA/cell.nvim](https://github.com/XXiaoA/cell.nvim) ![](https://img.shields.io/github/stars/XXiaoA/cell.nvim) ![](https://img.shields.io/github/last-commit/XXiaoA/cell.nvim) ![](https://img.shields.io/github/commit-activity/y/XXiaoA/cell.nvim)
 - [ga2631/csvsql.nvim](https://github.com/ga2631/csvsql.nvim) ![](https://img.shields.io/github/stars/ga2631/csvsql.nvim) ![](https://img.shields.io/github/last-commit/ga2631/csvsql.nvim) ![](https://img.shields.io/github/commit-activity/y/ga2631/csvsql.nvim)
 - [gen4438/masu.nvim](https://github.com/gen4438/masu.nvim) ![](https://img.shields.io/github/stars/gen4438/masu.nvim) ![](https://img.shields.io/github/last-commit/gen4438/masu.nvim) ![](https://img.shields.io/github/commit-activity/y/gen4438/masu.nvim)
-- [wumuzi918-del/csv-ocr-audit.nvim](https://github.com/wumuzi918-del/csv-ocr-audit.nvim) ![](https://img.shields.io/github/stars/wumuzi918-del/csv-ocr-audit.nvim) ![](https://img.shields.io/github/last-commit/wumuzi918-del/csv-ocr-audit.nvim) ![](https://img.shields.io/github/commit-activity/y/wumuzi918-del/csv-ocr-audit.nvim)
 - [pradhyu/super-datatables.nvim](https://github.com/pradhyu/super-datatables.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-datatables.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-datatables.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-datatables.nvim)
 
 ### Turtle / SPARQL
