@@ -335,6 +335,7 @@
 #### cmux
 
 - [MattiasMTS/cmux-smart-splits.nvim](https://github.com/MattiasMTS/cmux-smart-splits.nvim) ![](https://img.shields.io/github/stars/MattiasMTS/cmux-smart-splits.nvim) ![](https://img.shields.io/github/last-commit/MattiasMTS/cmux-smart-splits.nvim) ![](https://img.shields.io/github/commit-activity/y/MattiasMTS/cmux-smart-splits.nvim)
+- [pittcat/cmux.nvim](https://github.com/pittcat/cmux.nvim) ![](https://img.shields.io/github/stars/pittcat/cmux.nvim) ![](https://img.shields.io/github/last-commit/pittcat/cmux.nvim) ![](https://img.shields.io/github/commit-activity/y/pittcat/cmux.nvim)
 
 #### Graffitty
 

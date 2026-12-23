@@ -333,6 +333,7 @@
 - [t0w2/multi-highlight.nvim](https://github.com/t0w2/multi-highlight.nvim) ![](https://img.shields.io/github/stars/t0w2/multi-highlight.nvim) ![](https://img.shields.io/github/last-commit/t0w2/multi-highlight.nvim) ![](https://img.shields.io/github/commit-activity/y/t0w2/multi-highlight.nvim)
 - [MasterTemple/multi-highlighter.nvim](https://github.com/MasterTemple/multi-highlighter.nvim) ![](https://img.shields.io/github/stars/MasterTemple/multi-highlighter.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/multi-highlighter.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/multi-highlighter.nvim)
 - [pradhyu/super-highlighter.nvim](https://github.com/pradhyu/super-highlighter.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-highlighter.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-highlighter.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-highlighter.nvim)
+- [Kaiser-Yang/pinhl.nvim](https://github.com/Kaiser-Yang/pinhl.nvim) ![](https://img.shields.io/github/stars/Kaiser-Yang/pinhl.nvim) ![](https://img.shields.io/github/last-commit/Kaiser-Yang/pinhl.nvim) ![](https://img.shields.io/github/commit-activity/y/Kaiser-Yang/pinhl.nvim)
 
 ### Cursor Jump highlight
 

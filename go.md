@@ -65,6 +65,7 @@
 - [akaptelinin/go-unfucked.nvim](https://github.com/akaptelinin/go-unfucked.nvim) ![](https://img.shields.io/github/stars/akaptelinin/go-unfucked.nvim) ![](https://img.shields.io/github/last-commit/akaptelinin/go-unfucked.nvim) ![](https://img.shields.io/github/commit-activity/y/akaptelinin/go-unfucked.nvim)
 - [abhipranay/nvim-go-sigrefactor](https://github.com/abhipranay/nvim-go-sigrefactor) ![](https://img.shields.io/github/stars/abhipranay/nvim-go-sigrefactor) ![](https://img.shields.io/github/last-commit/abhipranay/nvim-go-sigrefactor) ![](https://img.shields.io/github/commit-activity/y/abhipranay/nvim-go-sigrefactor)
 - [mcesar/go-sugar.nvim](https://github.com/mcesar/go-sugar.nvim) ![](https://img.shields.io/github/stars/mcesar/go-sugar.nvim) ![](https://img.shields.io/github/last-commit/mcesar/go-sugar.nvim) ![](https://img.shields.io/github/commit-activity/y/mcesar/go-sugar.nvim)
+- [yonchando/go.nvim](https://github.com/yonchando/go.nvim) ![](https://img.shields.io/github/stars/yonchando/go.nvim) ![](https://img.shields.io/github/last-commit/yonchando/go.nvim) ![](https://img.shields.io/github/commit-activity/y/yonchando/go.nvim)
 
 ### Complexity
 

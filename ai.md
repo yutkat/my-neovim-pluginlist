@@ -1513,6 +1513,7 @@
 - [therestlesscat/agent-review.nvim](https://github.com/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/stars/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/last-commit/therestlesscat/agent-review.nvim) ![](https://img.shields.io/github/commit-activity/y/therestlesscat/agent-review.nvim)
 - [brbrr/bailiff.nvim](https://github.com/brbrr/bailiff.nvim) ![](https://img.shields.io/github/stars/brbrr/bailiff.nvim) ![](https://img.shields.io/github/last-commit/brbrr/bailiff.nvim) ![](https://img.shields.io/github/commit-activity/y/brbrr/bailiff.nvim)
 - [ruicsh/debrief.nvim](https://github.com/ruicsh/debrief.nvim) ![](https://img.shields.io/github/stars/ruicsh/debrief.nvim) ![](https://img.shields.io/github/last-commit/ruicsh/debrief.nvim) ![](https://img.shields.io/github/commit-activity/y/ruicsh/debrief.nvim)
+- [ericsonj/newcode.nvim](https://github.com/ericsonj/newcode.nvim) ![](https://img.shields.io/github/stars/ericsonj/newcode.nvim) ![](https://img.shields.io/github/last-commit/ericsonj/newcode.nvim) ![](https://img.shields.io/github/commit-activity/y/ericsonj/newcode.nvim)
 
 ### Crit
 
@@ -1684,6 +1685,7 @@
 - [urwrstkn8mare/nvim-mcp.nvim](https://github.com/urwrstkn8mare/nvim-mcp.nvim) ![](https://img.shields.io/github/stars/urwrstkn8mare/nvim-mcp.nvim) ![](https://img.shields.io/github/last-commit/urwrstkn8mare/nvim-mcp.nvim) ![](https://img.shields.io/github/commit-activity/y/urwrstkn8mare/nvim-mcp.nvim)
 - [beixiyo/vv-mcp.nvim](https://github.com/beixiyo/vv-mcp.nvim) ![](https://img.shields.io/github/stars/beixiyo/vv-mcp.nvim) ![](https://img.shields.io/github/last-commit/beixiyo/vv-mcp.nvim) ![](https://img.shields.io/github/commit-activity/y/beixiyo/vv-mcp.nvim)
 - [mbrea-c/clankbox.nvim](https://github.com/mbrea-c/clankbox.nvim) ![](https://img.shields.io/github/stars/mbrea-c/clankbox.nvim) ![](https://img.shields.io/github/last-commit/mbrea-c/clankbox.nvim) ![](https://img.shields.io/github/commit-activity/y/mbrea-c/clankbox.nvim)
+- [ficolas2/nvim-toolcall](https://github.com/ficolas2/nvim-toolcall) ![](https://img.shields.io/github/stars/ficolas2/nvim-toolcall) ![](https://img.shields.io/github/last-commit/ficolas2/nvim-toolcall) ![](https://img.shields.io/github/commit-activity/y/ficolas2/nvim-toolcall)
 
 ## ACP
 

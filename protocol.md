@@ -120,6 +120,7 @@
 
 - [pfeiferj/nvim-hurl](https://github.com/pfeiferj/nvim-hurl) ![](https://img.shields.io/github/stars/pfeiferj/nvim-hurl) ![](https://img.shields.io/github/last-commit/pfeiferj/nvim-hurl) ![](https://img.shields.io/github/commit-activity/y/pfeiferj/nvim-hurl)
 - [ethancarlsson/nvim-hurl.nvim](https://github.com/ethancarlsson/nvim-hurl.nvim) ![](https://img.shields.io/github/stars/ethancarlsson/nvim-hurl.nvim) ![](https://img.shields.io/github/last-commit/ethancarlsson/nvim-hurl.nvim) ![](https://img.shields.io/github/commit-activity/y/ethancarlsson/nvim-hurl.nvim)
+- [schroeder247/hurl-tools.nvim](https://github.com/schroeder247/hurl-tools.nvim) ![](https://img.shields.io/github/stars/schroeder247/hurl-tools.nvim) ![](https://img.shields.io/github/last-commit/schroeder247/hurl-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/schroeder247/hurl-tools.nvim)
 
 ### Graphql
 

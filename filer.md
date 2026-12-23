@@ -280,6 +280,7 @@
 
 - [sociale11/touche.nvim](https://github.com/sociale11/touche.nvim) ![](https://img.shields.io/github/stars/sociale11/touche.nvim) ![](https://img.shields.io/github/last-commit/sociale11/touche.nvim) ![](https://img.shields.io/github/commit-activity/y/sociale11/touche.nvim)
 - [nocere-dev/spawn.nvim](https://github.com/nocere-dev/spawn.nvim) ![](https://img.shields.io/github/stars/nocere-dev/spawn.nvim) ![](https://img.shields.io/github/last-commit/nocere-dev/spawn.nvim) ![](https://img.shields.io/github/commit-activity/y/nocere-dev/spawn.nvim)
+- [hpcsc/create-path.nvim](https://github.com/hpcsc/create-path.nvim) ![](https://img.shields.io/github/stars/hpcsc/create-path.nvim) ![](https://img.shields.io/github/last-commit/hpcsc/create-path.nvim) ![](https://img.shields.io/github/commit-activity/y/hpcsc/create-path.nvim)
 
 ### Tree View
 
