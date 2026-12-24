@@ -300,6 +300,7 @@
 - [caenrique/markdown-browser.nvim](https://github.com/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/stars/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/last-commit/caenrique/markdown-browser.nvim) ![](https://img.shields.io/github/commit-activity/y/caenrique/markdown-browser.nvim)
 - [oscrlet/markdown-view.nvim](https://github.com/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/stars/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/markdown-view.nvim)
 - [SykesTheLord/quillpane.nvim](https://github.com/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/stars/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/last-commit/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/commit-activity/y/SykesTheLord/quillpane.nvim)
+- [ksysoev/rubric.nvim](https://github.com/ksysoev/rubric.nvim) ![](https://img.shields.io/github/stars/ksysoev/rubric.nvim) ![](https://img.shields.io/github/last-commit/ksysoev/rubric.nvim) ![](https://img.shields.io/github/commit-activity/y/ksysoev/rubric.nvim)
 
 ##### Python
 
@@ -727,6 +728,7 @@
 - [ambit418/mermaid-inline.nvim](https://github.com/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/stars/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/last-commit/ambit418/mermaid-inline.nvim) ![](https://img.shields.io/github/commit-activity/y/ambit418/mermaid-inline.nvim)
 - [goddamnparticle/merma.nvim](https://github.com/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/stars/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/last-commit/goddamnparticle/merma.nvim) ![](https://img.shields.io/github/commit-activity/y/goddamnparticle/merma.nvim)
 - [SpechtLabs/mermaid.nvim](https://github.com/SpechtLabs/mermaid.nvim) ![](https://img.shields.io/github/stars/SpechtLabs/mermaid.nvim) ![](https://img.shields.io/github/last-commit/SpechtLabs/mermaid.nvim) ![](https://img.shields.io/github/commit-activity/y/SpechtLabs/mermaid.nvim)
+- [PedroZappa/mermaid.nvim](https://github.com/PedroZappa/mermaid.nvim) ![](https://img.shields.io/github/stars/PedroZappa/mermaid.nvim) ![](https://img.shields.io/github/last-commit/PedroZappa/mermaid.nvim) ![](https://img.shields.io/github/commit-activity/y/PedroZappa/mermaid.nvim)
 
 ### pikchr
 

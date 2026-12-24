@@ -235,6 +235,7 @@
 - [Nabilnaufal/simulator-mobile.nvim](https://github.com/Nabilnaufal/simulator-mobile.nvim) ![](https://img.shields.io/github/stars/Nabilnaufal/simulator-mobile.nvim) ![](https://img.shields.io/github/last-commit/Nabilnaufal/simulator-mobile.nvim) ![](https://img.shields.io/github/commit-activity/y/Nabilnaufal/simulator-mobile.nvim)
 - [0xrnp/devices.nvim](https://github.com/0xrnp/devices.nvim) ![](https://img.shields.io/github/stars/0xrnp/devices.nvim) ![](https://img.shields.io/github/last-commit/0xrnp/devices.nvim) ![](https://img.shields.io/github/commit-activity/y/0xrnp/devices.nvim)
 - [Arsylk/dexrs.nvim](https://github.com/Arsylk/dexrs.nvim) ![](https://img.shields.io/github/stars/Arsylk/dexrs.nvim) ![](https://img.shields.io/github/last-commit/Arsylk/dexrs.nvim) ![](https://img.shields.io/github/commit-activity/y/Arsylk/dexrs.nvim)
+- [XyrelTenz/droid-view.nvim](https://github.com/XyrelTenz/droid-view.nvim) ![](https://img.shields.io/github/stars/XyrelTenz/droid-view.nvim) ![](https://img.shields.io/github/last-commit/XyrelTenz/droid-view.nvim) ![](https://img.shields.io/github/commit-activity/y/XyrelTenz/droid-view.nvim)
 
 #### adb
 

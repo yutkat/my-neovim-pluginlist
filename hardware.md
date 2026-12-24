@@ -74,6 +74,8 @@
 
 ### Waveform
 
+- [markoradosavljevicTT/wave.nvim](https://github.com/markoradosavljevicTT/wave.nvim) ![](https://img.shields.io/github/stars/markoradosavljevicTT/wave.nvim) ![](https://img.shields.io/github/last-commit/markoradosavljevicTT/wave.nvim) ![](https://img.shields.io/github/commit-activity/y/markoradosavljevicTT/wave.nvim)
+
 ### Virdant
 
 - [virdant-lang/virdant.nvim](https://github.com/virdant-lang/virdant.nvim) ![](https://img.shields.io/github/stars/virdant-lang/virdant.nvim) ![](https://img.shields.io/github/last-commit/virdant-lang/virdant.nvim) ![](https://img.shields.io/github/commit-activity/y/virdant-lang/virdant.nvim)

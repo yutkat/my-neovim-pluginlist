@@ -149,6 +149,7 @@
 - [imLew/typingtrainer.nvim](https://github.com/imLew/typingtrainer.nvim) ![](https://img.shields.io/github/stars/imLew/typingtrainer.nvim) ![](https://img.shields.io/github/last-commit/imLew/typingtrainer.nvim) ![](https://img.shields.io/github/commit-activity/y/imLew/typingtrainer.nvim)
 - [lixenwraith/vif.nvim](https://github.com/lixenwraith/vif.nvim) ![](https://img.shields.io/github/stars/lixenwraith/vif.nvim) ![](https://img.shields.io/github/last-commit/lixenwraith/vif.nvim) ![](https://img.shields.io/github/commit-activity/y/lixenwraith/vif.nvim)
 - [tnm-yes-anyidea/keyrics.nvim](https://github.com/tnm-yes-anyidea/keyrics.nvim) ![](https://img.shields.io/github/stars/tnm-yes-anyidea/keyrics.nvim) ![](https://img.shields.io/github/last-commit/tnm-yes-anyidea/keyrics.nvim) ![](https://img.shields.io/github/commit-activity/y/tnm-yes-anyidea/keyrics.nvim)
+- [Chiuuu0209/zentype.nvim](https://github.com/Chiuuu0209/zentype.nvim) ![](https://img.shields.io/github/stars/Chiuuu0209/zentype.nvim) ![](https://img.shields.io/github/last-commit/Chiuuu0209/zentype.nvim) ![](https://img.shields.io/github/commit-activity/y/Chiuuu0209/zentype.nvim)
 
 ### FiveM
 

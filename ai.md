@@ -951,6 +951,7 @@
 - [macintacos/agentcomplete.nvim](https://github.com/macintacos/agentcomplete.nvim) ![](https://img.shields.io/github/stars/macintacos/agentcomplete.nvim) ![](https://img.shields.io/github/last-commit/macintacos/agentcomplete.nvim) ![](https://img.shields.io/github/commit-activity/y/macintacos/agentcomplete.nvim)
 - [ofcRS/nvim-acai](https://github.com/ofcRS/nvim-acai) ![](https://img.shields.io/github/stars/ofcRS/nvim-acai) ![](https://img.shields.io/github/last-commit/ofcRS/nvim-acai) ![](https://img.shields.io/github/commit-activity/y/ofcRS/nvim-acai)
 - [ochcaroline/dum.nvim](https://github.com/ochcaroline/dum.nvim) ![](https://img.shields.io/github/stars/ochcaroline/dum.nvim) ![](https://img.shields.io/github/last-commit/ochcaroline/dum.nvim) ![](https://img.shields.io/github/commit-activity/y/ochcaroline/dum.nvim)
+- [nrik0s/full-line.nvim](https://github.com/nrik0s/full-line.nvim) ![](https://img.shields.io/github/stars/nrik0s/full-line.nvim) ![](https://img.shields.io/github/last-commit/nrik0s/full-line.nvim) ![](https://img.shields.io/github/commit-activity/y/nrik0s/full-line.nvim)
 
 ### Claude
 
@@ -1101,6 +1102,7 @@
 - [robcmills/cc.nvim](https://github.com/robcmills/cc.nvim) ![](https://img.shields.io/github/stars/robcmills/cc.nvim) ![](https://img.shields.io/github/last-commit/robcmills/cc.nvim) ![](https://img.shields.io/github/commit-activity/y/robcmills/cc.nvim)
 - [pscyk/compos.nvim](https://github.com/pscyk/compos.nvim) ![](https://img.shields.io/github/stars/pscyk/compos.nvim) ![](https://img.shields.io/github/last-commit/pscyk/compos.nvim) ![](https://img.shields.io/github/commit-activity/y/pscyk/compos.nvim)
 - [oscrlet/agent.nvim](https://github.com/oscrlet/agent.nvim) ![](https://img.shields.io/github/stars/oscrlet/agent.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/agent.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/agent.nvim)
+- [kerry-berri/orca.nvim](https://github.com/kerry-berri/orca.nvim) ![](https://img.shields.io/github/stars/kerry-berri/orca.nvim) ![](https://img.shields.io/github/last-commit/kerry-berri/orca.nvim) ![](https://img.shields.io/github/commit-activity/y/kerry-berri/orca.nvim)
 
 ### AGENTS.md
 
@@ -1635,6 +1637,7 @@
 - [saiashirwad/brief.nvim](https://github.com/saiashirwad/brief.nvim) ![](https://img.shields.io/github/stars/saiashirwad/brief.nvim) ![](https://img.shields.io/github/last-commit/saiashirwad/brief.nvim) ![](https://img.shields.io/github/commit-activity/y/saiashirwad/brief.nvim)
 - [peterstorm/relay.nvim](https://github.com/peterstorm/relay.nvim) ![](https://img.shields.io/github/stars/peterstorm/relay.nvim) ![](https://img.shields.io/github/last-commit/peterstorm/relay.nvim) ![](https://img.shields.io/github/commit-activity/y/peterstorm/relay.nvim)
 - [toyseed/file-ref.nvim](https://github.com/toyseed/file-ref.nvim) ![](https://img.shields.io/github/stars/toyseed/file-ref.nvim) ![](https://img.shields.io/github/last-commit/toyseed/file-ref.nvim) ![](https://img.shields.io/github/commit-activity/y/toyseed/file-ref.nvim)
+- [liamo94/agentpath.nvim](https://github.com/liamo94/agentpath.nvim) ![](https://img.shields.io/github/stars/liamo94/agentpath.nvim) ![](https://img.shields.io/github/last-commit/liamo94/agentpath.nvim) ![](https://img.shields.io/github/commit-activity/y/liamo94/agentpath.nvim)
 
 ## LLM Context
 
@@ -1686,6 +1689,7 @@
 - [beixiyo/vv-mcp.nvim](https://github.com/beixiyo/vv-mcp.nvim) ![](https://img.shields.io/github/stars/beixiyo/vv-mcp.nvim) ![](https://img.shields.io/github/last-commit/beixiyo/vv-mcp.nvim) ![](https://img.shields.io/github/commit-activity/y/beixiyo/vv-mcp.nvim)
 - [mbrea-c/clankbox.nvim](https://github.com/mbrea-c/clankbox.nvim) ![](https://img.shields.io/github/stars/mbrea-c/clankbox.nvim) ![](https://img.shields.io/github/last-commit/mbrea-c/clankbox.nvim) ![](https://img.shields.io/github/commit-activity/y/mbrea-c/clankbox.nvim)
 - [ficolas2/nvim-toolcall](https://github.com/ficolas2/nvim-toolcall) ![](https://img.shields.io/github/stars/ficolas2/nvim-toolcall) ![](https://img.shields.io/github/last-commit/ficolas2/nvim-toolcall) ![](https://img.shields.io/github/commit-activity/y/ficolas2/nvim-toolcall)
+- [pittcat/nvim-pilot](https://github.com/pittcat/nvim-pilot) ![](https://img.shields.io/github/stars/pittcat/nvim-pilot) ![](https://img.shields.io/github/last-commit/pittcat/nvim-pilot) ![](https://img.shields.io/github/commit-activity/y/pittcat/nvim-pilot)
 
 ## ACP
 

@@ -60,6 +60,7 @@
 - [d-an-derson/notes.nvim](https://github.com/d-an-derson/notes.nvim) ![](https://img.shields.io/github/stars/d-an-derson/notes.nvim) ![](https://img.shields.io/github/last-commit/d-an-derson/notes.nvim) ![](https://img.shields.io/github/commit-activity/y/d-an-derson/notes.nvim)
 - [klahr/ntix.nvim](https://github.com/klahr/ntix.nvim) ![](https://img.shields.io/github/stars/klahr/ntix.nvim) ![](https://img.shields.io/github/last-commit/klahr/ntix.nvim) ![](https://img.shields.io/github/commit-activity/y/klahr/ntix.nvim)
 - [yamazhen/techo.nvim](https://github.com/yamazhen/techo.nvim) ![](https://img.shields.io/github/stars/yamazhen/techo.nvim) ![](https://img.shields.io/github/last-commit/yamazhen/techo.nvim) ![](https://img.shields.io/github/commit-activity/y/yamazhen/techo.nvim)
+- [orjangj/muspel.nvim](https://github.com/orjangj/muspel.nvim) ![](https://img.shields.io/github/stars/orjangj/muspel.nvim) ![](https://img.shields.io/github/last-commit/orjangj/muspel.nvim) ![](https://img.shields.io/github/commit-activity/y/orjangj/muspel.nvim)
 
 ### Org mode
 

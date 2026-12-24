@@ -45,6 +45,7 @@
     - [Graffitty](#graffitty)
     - [tmxr](#tmxr)
     - [Rex](#rex)
+    - [Rodeo](#rodeo)
   - [Infra](#infra)
     - [OpenStack](#openstack)
     - [SonarLint](#sonarlint)
@@ -364,6 +365,10 @@
 - [diwash007/rex-nav.nvim](https://github.com/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/stars/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/diwash007/rex-nav.nvim)
 - [dgabka/rex-nav.nvim](https://github.com/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/stars/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/dgabka/rex-nav.nvim)
 - [relausen/rex-navigator.nvim](https://github.com/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/stars/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/relausen/rex-navigator.nvim)
+
+#### Rodeo
+
+- [NanoBoom/rodeo-splits.nvim](https://github.com/NanoBoom/rodeo-splits.nvim) ![](https://img.shields.io/github/stars/NanoBoom/rodeo-splits.nvim) ![](https://img.shields.io/github/last-commit/NanoBoom/rodeo-splits.nvim) ![](https://img.shields.io/github/commit-activity/y/NanoBoom/rodeo-splits.nvim)
 
 ### Infra
 
