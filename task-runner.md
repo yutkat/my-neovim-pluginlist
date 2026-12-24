@@ -173,6 +173,7 @@
 - [buxtonpaul/toggle-commands.nvim](https://github.com/buxtonpaul/toggle-commands.nvim) ![](https://img.shields.io/github/stars/buxtonpaul/toggle-commands.nvim) ![](https://img.shields.io/github/last-commit/buxtonpaul/toggle-commands.nvim) ![](https://img.shields.io/github/commit-activity/y/buxtonpaul/toggle-commands.nvim)
 - [OREOREOREOREORE/neorun.nvim](https://github.com/OREOREOREOREORE/neorun.nvim) ![](https://img.shields.io/github/stars/OREOREOREOREORE/neorun.nvim) ![](https://img.shields.io/github/last-commit/OREOREOREOREORE/neorun.nvim) ![](https://img.shields.io/github/commit-activity/y/OREOREOREOREORE/neorun.nvim)
 - [pewpewnor/dove.nvim](https://github.com/pewpewnor/dove.nvim) ![](https://img.shields.io/github/stars/pewpewnor/dove.nvim) ![](https://img.shields.io/github/last-commit/pewpewnor/dove.nvim) ![](https://img.shields.io/github/commit-activity/y/pewpewnor/dove.nvim)
+- [shadowmkj/qompile.nvim](https://github.com/shadowmkj/qompile.nvim) ![](https://img.shields.io/github/stars/shadowmkj/qompile.nvim) ![](https://img.shields.io/github/last-commit/shadowmkj/qompile.nvim) ![](https://img.shields.io/github/commit-activity/y/shadowmkj/qompile.nvim)
 
 #### Shell
 
@@ -303,6 +304,7 @@
 - [audunhov/autorun.nvim](https://github.com/audunhov/autorun.nvim) ![](https://img.shields.io/github/stars/audunhov/autorun.nvim) ![](https://img.shields.io/github/last-commit/audunhov/autorun.nvim) ![](https://img.shields.io/github/commit-activity/y/audunhov/autorun.nvim)
 - [gashon/buildfix.nvim](https://github.com/gashon/buildfix.nvim) ![](https://img.shields.io/github/stars/gashon/buildfix.nvim) ![](https://img.shields.io/github/last-commit/gashon/buildfix.nvim) ![](https://img.shields.io/github/commit-activity/y/gashon/buildfix.nvim)
 - [yuki-yano/directive-hooks.nvim](https://github.com/yuki-yano/directive-hooks.nvim) ![](https://img.shields.io/github/stars/yuki-yano/directive-hooks.nvim) ![](https://img.shields.io/github/last-commit/yuki-yano/directive-hooks.nvim) ![](https://img.shields.io/github/commit-activity/y/yuki-yano/directive-hooks.nvim)
+- [shadowmkj/nvim-live-runner](https://github.com/shadowmkj/nvim-live-runner) ![](https://img.shields.io/github/stars/shadowmkj/nvim-live-runner) ![](https://img.shields.io/github/last-commit/shadowmkj/nvim-live-runner) ![](https://img.shields.io/github/commit-activity/y/shadowmkj/nvim-live-runner)
 
 ### CLI
 
