@@ -132,6 +132,7 @@
 - [mmarinovic/wov.nvim](https://github.com/mmarinovic/wov.nvim) ![](https://img.shields.io/github/stars/mmarinovic/wov.nvim) ![](https://img.shields.io/github/last-commit/mmarinovic/wov.nvim) ![](https://img.shields.io/github/commit-activity/y/mmarinovic/wov.nvim)
 - [jaipandya/vimninja.nvim](https://github.com/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/stars/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/last-commit/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/commit-activity/y/jaipandya/vimninja.nvim)
 - [alexnakagama/sensei.nvim](https://github.com/alexnakagama/sensei.nvim) ![](https://img.shields.io/github/stars/alexnakagama/sensei.nvim) ![](https://img.shields.io/github/last-commit/alexnakagama/sensei.nvim) ![](https://img.shields.io/github/commit-activity/y/alexnakagama/sensei.nvim)
+- [LintaoAmons/drills.nvim](https://github.com/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/stars/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/last-commit/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/commit-activity/y/LintaoAmons/drills.nvim)
 
 ### Turing path
 

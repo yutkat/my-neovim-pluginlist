@@ -99,6 +99,7 @@
   - [Boot.dev](#bootdev)
   - [Holodex](#holodex)
   - [Autotouch](#autotouch)
+  - [Civitai](#civitai)
 - [Web3](#web3)
 - [CI](#ci)
   - [Multi-provider](#multi-provider-1)
@@ -580,6 +581,10 @@
 ### Autotouch
 
 - [Autotouch-AI/autotouch.nvim](https://github.com/Autotouch-AI/autotouch.nvim) ![](https://img.shields.io/github/stars/Autotouch-AI/autotouch.nvim) ![](https://img.shields.io/github/last-commit/Autotouch-AI/autotouch.nvim) ![](https://img.shields.io/github/commit-activity/y/Autotouch-AI/autotouch.nvim)
+
+### Civitai
+
+- [ArcaneSpecs/civilex.nvim](https://github.com/ArcaneSpecs/civilex.nvim) ![](https://img.shields.io/github/stars/ArcaneSpecs/civilex.nvim) ![](https://img.shields.io/github/last-commit/ArcaneSpecs/civilex.nvim) ![](https://img.shields.io/github/commit-activity/y/ArcaneSpecs/civilex.nvim)
 
 ## Web3
 

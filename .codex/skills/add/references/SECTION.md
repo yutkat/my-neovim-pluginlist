@@ -973,6 +973,7 @@
 #### Graffitty
 #### tmxr
 #### Rex
+#### Rodeo
 ### Infra
 #### OpenStack
 #### SonarLint
@@ -2531,6 +2532,7 @@
 ### Boot.dev
 ### Holodex
 ### Autotouch
+### Civitai
 ## Web3
 ## CI
 ### Multi-provider

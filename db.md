@@ -139,6 +139,7 @@
 - [tuliopaim/dadbod-export-xlsx.nvim](https://github.com/tuliopaim/dadbod-export-xlsx.nvim) ![](https://img.shields.io/github/stars/tuliopaim/dadbod-export-xlsx.nvim) ![](https://img.shields.io/github/last-commit/tuliopaim/dadbod-export-xlsx.nvim) ![](https://img.shields.io/github/commit-activity/y/tuliopaim/dadbod-export-xlsx.nvim)
 - [willibrandon/postern.nvim](https://github.com/willibrandon/postern.nvim) ![](https://img.shields.io/github/stars/willibrandon/postern.nvim) ![](https://img.shields.io/github/last-commit/willibrandon/postern.nvim) ![](https://img.shields.io/github/commit-activity/y/willibrandon/postern.nvim)
 - [w0x7y/better-sql.nvim](https://github.com/w0x7y/better-sql.nvim) ![](https://img.shields.io/github/stars/w0x7y/better-sql.nvim) ![](https://img.shields.io/github/last-commit/w0x7y/better-sql.nvim) ![](https://img.shields.io/github/commit-activity/y/w0x7y/better-sql.nvim)
+- [luigimorel/schemalint.nvim](https://github.com/luigimorel/schemalint.nvim) ![](https://img.shields.io/github/stars/luigimorel/schemalint.nvim) ![](https://img.shields.io/github/last-commit/luigimorel/schemalint.nvim) ![](https://img.shields.io/github/commit-activity/y/luigimorel/schemalint.nvim)
 
 ### MySQL
 

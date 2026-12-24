@@ -55,6 +55,7 @@
 - [johnkingkong/clickaholic.nvim](https://github.com/johnkingkong/clickaholic.nvim) ![](https://img.shields.io/github/stars/johnkingkong/clickaholic.nvim) ![](https://img.shields.io/github/last-commit/johnkingkong/clickaholic.nvim) ![](https://img.shields.io/github/commit-activity/y/johnkingkong/clickaholic.nvim)
 - [codeparity/turbo.nvim](https://github.com/codeparity/turbo.nvim) ![](https://img.shields.io/github/stars/codeparity/turbo.nvim) ![](https://img.shields.io/github/last-commit/codeparity/turbo.nvim) ![](https://img.shields.io/github/commit-activity/y/codeparity/turbo.nvim)
 - [yogeshdhamija/toolbar-menu.nvim](https://github.com/yogeshdhamija/toolbar-menu.nvim) ![](https://img.shields.io/github/stars/yogeshdhamija/toolbar-menu.nvim) ![](https://img.shields.io/github/last-commit/yogeshdhamija/toolbar-menu.nvim) ![](https://img.shields.io/github/commit-activity/y/yogeshdhamija/toolbar-menu.nvim)
+- [kouovo/embark.nvim](https://github.com/kouovo/embark.nvim) ![](https://img.shields.io/github/stars/kouovo/embark.nvim) ![](https://img.shields.io/github/last-commit/kouovo/embark.nvim) ![](https://img.shields.io/github/commit-activity/y/kouovo/embark.nvim)
 
 ### Minimap
 

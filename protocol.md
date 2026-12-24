@@ -169,6 +169,7 @@
 ### SSH
 
 - [ryuichi24/ito.nvim](https://github.com/ryuichi24/ito.nvim) ![](https://img.shields.io/github/stars/ryuichi24/ito.nvim) ![](https://img.shields.io/github/last-commit/ryuichi24/ito.nvim) ![](https://img.shields.io/github/commit-activity/y/ryuichi24/ito.nvim)
+- [oskbt/wsl-ssh.nvim](https://github.com/oskbt/wsl-ssh.nvim) ![](https://img.shields.io/github/stars/oskbt/wsl-ssh.nvim) ![](https://img.shields.io/github/last-commit/oskbt/wsl-ssh.nvim) ![](https://img.shields.io/github/commit-activity/y/oskbt/wsl-ssh.nvim)
 
 ### ANSI/NIST-ITL
 
