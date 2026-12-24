@@ -1469,8 +1469,6 @@
 
 #### Crust
 
-- [nkhoi230109-source/crust.nvim](https://github.com/nkhoi230109-source/crust.nvim) ![](https://img.shields.io/github/stars/nkhoi230109-source/crust.nvim) ![](https://img.shields.io/github/last-commit/nkhoi230109-source/crust.nvim) ![](https://img.shields.io/github/commit-activity/y/nkhoi230109-source/crust.nvim)
-
 ## Competitive programming
 
 - [dchinmay2/cphelper.nvim](https://github.com/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/stars/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/last-commit/dchinmay2/cphelper.nvim) ![](https://img.shields.io/github/commit-activity/y/dchinmay2/cphelper.nvim)
