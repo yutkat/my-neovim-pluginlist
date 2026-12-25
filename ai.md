@@ -1275,6 +1275,7 @@
 - [tox2ik/genja-ask.nvim](https://github.com/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/stars/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/last-commit/tox2ik/genja-ask.nvim) ![](https://img.shields.io/github/commit-activity/y/tox2ik/genja-ask.nvim)
 - [koneho-ai/muse.nvim](https://github.com/koneho-ai/muse.nvim) ![](https://img.shields.io/github/stars/koneho-ai/muse.nvim) ![](https://img.shields.io/github/last-commit/koneho-ai/muse.nvim) ![](https://img.shields.io/github/commit-activity/y/koneho-ai/muse.nvim)
 - [toyseed/instant-mate.nvim](https://github.com/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/stars/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/last-commit/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/commit-activity/y/toyseed/instant-mate.nvim)
+- [orionlize/buffer-chat.nvim](https://github.com/orionlize/buffer-chat.nvim) ![](https://img.shields.io/github/stars/orionlize/buffer-chat.nvim) ![](https://img.shields.io/github/last-commit/orionlize/buffer-chat.nvim) ![](https://img.shields.io/github/commit-activity/y/orionlize/buffer-chat.nvim)
 
 ## AI Terminal
 

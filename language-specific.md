@@ -261,6 +261,8 @@
     - [Dyno-IR](#dyno-ir)
     - [Lin](#lin)
     - [Crust](#crust)
+    - [Tandem](#tandem)
+    - [Stim](#stim)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -1468,6 +1470,14 @@
 - [lin-community/lin.nvim](https://github.com/lin-community/lin.nvim) ![](https://img.shields.io/github/stars/lin-community/lin.nvim) ![](https://img.shields.io/github/last-commit/lin-community/lin.nvim) ![](https://img.shields.io/github/commit-activity/y/lin-community/lin.nvim)
 
 #### Crust
+
+#### Tandem
+
+- [Unanimous-Inc/tandem.nvim](https://github.com/Unanimous-Inc/tandem.nvim) ![](https://img.shields.io/github/stars/Unanimous-Inc/tandem.nvim) ![](https://img.shields.io/github/last-commit/Unanimous-Inc/tandem.nvim) ![](https://img.shields.io/github/commit-activity/y/Unanimous-Inc/tandem.nvim)
+
+#### Stim
+
+- [kostaaaaaa/stim-preview.nvim](https://github.com/kostaaaaaa/stim-preview.nvim) ![](https://img.shields.io/github/stars/kostaaaaaa/stim-preview.nvim) ![](https://img.shields.io/github/last-commit/kostaaaaaa/stim-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/kostaaaaaa/stim-preview.nvim)
 
 ## Competitive programming
 

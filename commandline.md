@@ -71,6 +71,7 @@
 - [aevre/cmdline.nvim](https://github.com/aevre/cmdline.nvim) ![](https://img.shields.io/github/stars/aevre/cmdline.nvim) ![](https://img.shields.io/github/last-commit/aevre/cmdline.nvim) ![](https://img.shields.io/github/commit-activity/y/aevre/cmdline.nvim)
 - [Jacky-Lzx/input-tools.nvim](https://github.com/Jacky-Lzx/input-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/input-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/input-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/input-tools.nvim)
 - [sullypalaia/fancy-cmd-line.nvim](https://github.com/sullypalaia/fancy-cmd-line.nvim) ![](https://img.shields.io/github/stars/sullypalaia/fancy-cmd-line.nvim) ![](https://img.shields.io/github/last-commit/sullypalaia/fancy-cmd-line.nvim) ![](https://img.shields.io/github/commit-activity/y/sullypalaia/fancy-cmd-line.nvim)
+- [dor0203/cmdbar.nvim](https://github.com/dor0203/cmdbar.nvim) ![](https://img.shields.io/github/stars/dor0203/cmdbar.nvim) ![](https://img.shields.io/github/last-commit/dor0203/cmdbar.nvim) ![](https://img.shields.io/github/commit-activity/y/dor0203/cmdbar.nvim)
 
 ### Highlight
 

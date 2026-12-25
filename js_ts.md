@@ -527,6 +527,7 @@
 
 - [markgarrigan/edge.nvim](https://github.com/markgarrigan/edge.nvim) ![](https://img.shields.io/github/stars/markgarrigan/edge.nvim) ![](https://img.shields.io/github/last-commit/markgarrigan/edge.nvim) ![](https://img.shields.io/github/commit-activity/y/markgarrigan/edge.nvim)
 - [izzyjs/edge-volar.nvim](https://github.com/izzyjs/edge-volar.nvim) ![](https://img.shields.io/github/stars/izzyjs/edge-volar.nvim) ![](https://img.shields.io/github/last-commit/izzyjs/edge-volar.nvim) ![](https://img.shields.io/github/commit-activity/y/izzyjs/edge-volar.nvim)
+- [gquittet/edgejs.nvim](https://github.com/gquittet/edgejs.nvim) ![](https://img.shields.io/github/stars/gquittet/edgejs.nvim) ![](https://img.shields.io/github/last-commit/gquittet/edgejs.nvim) ![](https://img.shields.io/github/commit-activity/y/gquittet/edgejs.nvim)
 
 ### EJS
 

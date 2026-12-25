@@ -270,6 +270,7 @@
 - [bitbyone/aedi.nvim](https://github.com/bitbyone/aedi.nvim) ![](https://img.shields.io/github/stars/bitbyone/aedi.nvim) ![](https://img.shields.io/github/last-commit/bitbyone/aedi.nvim) ![](https://img.shields.io/github/commit-activity/y/bitbyone/aedi.nvim)
 - [flushwhy/Build.nvim](https://github.com/flushwhy/Build.nvim) ![](https://img.shields.io/github/stars/flushwhy/Build.nvim) ![](https://img.shields.io/github/last-commit/flushwhy/Build.nvim) ![](https://img.shields.io/github/commit-activity/y/flushwhy/Build.nvim)
 - [bit69tream/compile.nvim](https://github.com/bit69tream/compile.nvim) ![](https://img.shields.io/github/stars/bit69tream/compile.nvim) ![](https://img.shields.io/github/last-commit/bit69tream/compile.nvim) ![](https://img.shields.io/github/commit-activity/y/bit69tream/compile.nvim)
+- [tbreslein/task-compile.nvim](https://github.com/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/stars/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/last-commit/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/commit-activity/y/tbreslein/task-compile.nvim)
 
 ### :make style
 

@@ -319,6 +319,7 @@
 - [georgeamccarthy/mo.nvim](https://github.com/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/stars/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/last-commit/georgeamccarthy/mo.nvim) ![](https://img.shields.io/github/commit-activity/y/georgeamccarthy/mo.nvim)
 - [GeorgeKiritsis/folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim) ![](https://img.shields.io/github/stars/GeorgeKiritsis/folio.nvim) ![](https://img.shields.io/github/last-commit/GeorgeKiritsis/folio.nvim) ![](https://img.shields.io/github/commit-activity/y/GeorgeKiritsis/folio.nvim)
 - [nolanmccleary/pyo.nvim](https://github.com/nolanmccleary/pyo.nvim) ![](https://img.shields.io/github/stars/nolanmccleary/pyo.nvim) ![](https://img.shields.io/github/last-commit/nolanmccleary/pyo.nvim) ![](https://img.shields.io/github/commit-activity/y/nolanmccleary/pyo.nvim)
+- [NK432/ipynb-buffer.nvim](https://github.com/NK432/ipynb-buffer.nvim) ![](https://img.shields.io/github/stars/NK432/ipynb-buffer.nvim) ![](https://img.shields.io/github/last-commit/NK432/ipynb-buffer.nvim) ![](https://img.shields.io/github/commit-activity/y/NK432/ipynb-buffer.nvim)
 
 ### Google Colab
 

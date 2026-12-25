@@ -133,6 +133,7 @@
 - [jaipandya/vimninja.nvim](https://github.com/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/stars/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/last-commit/jaipandya/vimninja.nvim) ![](https://img.shields.io/github/commit-activity/y/jaipandya/vimninja.nvim)
 - [alexnakagama/sensei.nvim](https://github.com/alexnakagama/sensei.nvim) ![](https://img.shields.io/github/stars/alexnakagama/sensei.nvim) ![](https://img.shields.io/github/last-commit/alexnakagama/sensei.nvim) ![](https://img.shields.io/github/commit-activity/y/alexnakagama/sensei.nvim)
 - [LintaoAmons/drills.nvim](https://github.com/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/stars/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/last-commit/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/commit-activity/y/LintaoAmons/drills.nvim)
+- [pyman666/word-prey.nvim](https://github.com/pyman666/word-prey.nvim) ![](https://img.shields.io/github/stars/pyman666/word-prey.nvim) ![](https://img.shields.io/github/last-commit/pyman666/word-prey.nvim) ![](https://img.shields.io/github/commit-activity/y/pyman666/word-prey.nvim)
 
 ### Turing path
 
