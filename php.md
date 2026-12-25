@@ -83,6 +83,7 @@
 - [aziyan99/laravellog.nvim](https://github.com/aziyan99/laravellog.nvim) ![](https://img.shields.io/github/stars/aziyan99/laravellog.nvim) ![](https://img.shields.io/github/last-commit/aziyan99/laravellog.nvim) ![](https://img.shields.io/github/commit-activity/y/aziyan99/laravellog.nvim)
 - [fistbumpfromdestiny/livewire.nvim](https://github.com/fistbumpfromdestiny/livewire.nvim) ![](https://img.shields.io/github/stars/fistbumpfromdestiny/livewire.nvim) ![](https://img.shields.io/github/last-commit/fistbumpfromdestiny/livewire.nvim) ![](https://img.shields.io/github/commit-activity/y/fistbumpfromdestiny/livewire.nvim)
 - [tiagoliveira555/laravel.nvim](https://github.com/tiagoliveira555/laravel.nvim) ![](https://img.shields.io/github/stars/tiagoliveira555/laravel.nvim) ![](https://img.shields.io/github/last-commit/tiagoliveira555/laravel.nvim) ![](https://img.shields.io/github/commit-activity/y/tiagoliveira555/laravel.nvim)
+- [yonchando/artisan.nvim](https://github.com/yonchando/artisan.nvim) ![](https://img.shields.io/github/stars/yonchando/artisan.nvim) ![](https://img.shields.io/github/last-commit/yonchando/artisan.nvim) ![](https://img.shields.io/github/commit-activity/y/yonchando/artisan.nvim)
 
 ### Slim
 

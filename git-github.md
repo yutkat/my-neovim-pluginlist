@@ -689,6 +689,7 @@
 - [RayIci/git-worktree.nvim](https://github.com/RayIci/git-worktree.nvim) ![](https://img.shields.io/github/stars/RayIci/git-worktree.nvim) ![](https://img.shields.io/github/last-commit/RayIci/git-worktree.nvim) ![](https://img.shields.io/github/commit-activity/y/RayIci/git-worktree.nvim)
 - [vieitesss/prohub.nvim](https://github.com/vieitesss/prohub.nvim) ![](https://img.shields.io/github/stars/vieitesss/prohub.nvim) ![](https://img.shields.io/github/last-commit/vieitesss/prohub.nvim) ![](https://img.shields.io/github/commit-activity/y/vieitesss/prohub.nvim)
 - [luuklelifeld/switchtree.nvim](https://github.com/luuklelifeld/switchtree.nvim) ![](https://img.shields.io/github/stars/luuklelifeld/switchtree.nvim) ![](https://img.shields.io/github/last-commit/luuklelifeld/switchtree.nvim) ![](https://img.shields.io/github/commit-activity/y/luuklelifeld/switchtree.nvim)
+- [victorfernandesraton/manguezal.nvim](https://github.com/victorfernandesraton/manguezal.nvim) ![](https://img.shields.io/github/stars/victorfernandesraton/manguezal.nvim) ![](https://img.shields.io/github/last-commit/victorfernandesraton/manguezal.nvim) ![](https://img.shields.io/github/commit-activity/y/victorfernandesraton/manguezal.nvim)
 
 ### submodule
 

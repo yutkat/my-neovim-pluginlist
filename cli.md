@@ -146,6 +146,7 @@
 - [thiru/tabnv.nvim](https://github.com/thiru/tabnv.nvim) ![](https://img.shields.io/github/stars/thiru/tabnv.nvim) ![](https://img.shields.io/github/last-commit/thiru/tabnv.nvim) ![](https://img.shields.io/github/commit-activity/y/thiru/tabnv.nvim)
 - [didedoshka/no-tmux.nvim](https://github.com/didedoshka/no-tmux.nvim) ![](https://img.shields.io/github/stars/didedoshka/no-tmux.nvim) ![](https://img.shields.io/github/last-commit/didedoshka/no-tmux.nvim) ![](https://img.shields.io/github/commit-activity/y/didedoshka/no-tmux.nvim)
 - [bmux-dev/nvim-bmux-navigator](https://github.com/bmux-dev/nvim-bmux-navigator) ![](https://img.shields.io/github/stars/bmux-dev/nvim-bmux-navigator) ![](https://img.shields.io/github/last-commit/bmux-dev/nvim-bmux-navigator) ![](https://img.shields.io/github/commit-activity/y/bmux-dev/nvim-bmux-navigator)
+- [IstoMan/rex.nvim](https://github.com/IstoMan/rex.nvim) ![](https://img.shields.io/github/stars/IstoMan/rex.nvim) ![](https://img.shields.io/github/last-commit/IstoMan/rex.nvim) ![](https://img.shields.io/github/commit-activity/y/IstoMan/rex.nvim)
 
 #### Zellij
 

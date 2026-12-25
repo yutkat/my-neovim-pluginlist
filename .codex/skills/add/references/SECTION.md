@@ -513,6 +513,7 @@
 ##### Zathura
 ##### mdcat
 ##### Leaf
+##### mdr
 ##### Image preview
 #### Pandoc Preview
 ##### Python(markdown-live-preview)
@@ -1409,6 +1410,8 @@
 #### Dyno-IR
 #### Lin
 #### Crust
+#### Tandem
+#### Stim
 ## Competitive programming
 ### ACMOJ
 ### Codeforces

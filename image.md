@@ -176,6 +176,7 @@
 - [booka66/boxtable.nvim](https://github.com/booka66/boxtable.nvim) ![](https://img.shields.io/github/stars/booka66/boxtable.nvim) ![](https://img.shields.io/github/last-commit/booka66/boxtable.nvim) ![](https://img.shields.io/github/commit-activity/y/booka66/boxtable.nvim)
 - [modulomedito/rookie_outliner.nvim](https://github.com/modulomedito/rookie_outliner.nvim) ![](https://img.shields.io/github/stars/modulomedito/rookie_outliner.nvim) ![](https://img.shields.io/github/last-commit/modulomedito/rookie_outliner.nvim) ![](https://img.shields.io/github/commit-activity/y/modulomedito/rookie_outliner.nvim)
 - [ttak0422/draw-line.nvim](https://github.com/ttak0422/draw-line.nvim) ![](https://img.shields.io/github/stars/ttak0422/draw-line.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/draw-line.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/draw-line.nvim)
+- [Asif-Iqbal-Gazi/penline.nvim](https://github.com/Asif-Iqbal-Gazi/penline.nvim) ![](https://img.shields.io/github/stars/Asif-Iqbal-Gazi/penline.nvim) ![](https://img.shields.io/github/last-commit/Asif-Iqbal-Gazi/penline.nvim) ![](https://img.shields.io/github/commit-activity/y/Asif-Iqbal-Gazi/penline.nvim)
 
 #### graphedit
 

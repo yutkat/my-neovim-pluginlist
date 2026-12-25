@@ -19,6 +19,7 @@
 - [modulomedito/rookie_hex.nvim](https://github.com/modulomedito/rookie_hex.nvim) ![](https://img.shields.io/github/stars/modulomedito/rookie_hex.nvim) ![](https://img.shields.io/github/last-commit/modulomedito/rookie_hex.nvim) ![](https://img.shields.io/github/commit-activity/y/modulomedito/rookie_hex.nvim)
 - [yutkat/hexedit.nvim](https://github.com/yutkat/hexedit.nvim) ![](https://img.shields.io/github/stars/yutkat/hexedit.nvim) ![](https://img.shields.io/github/last-commit/yutkat/hexedit.nvim) ![](https://img.shields.io/github/commit-activity/y/yutkat/hexedit.nvim)
 - [hntk03/bitview.nvim](https://github.com/hntk03/bitview.nvim) ![](https://img.shields.io/github/stars/hntk03/bitview.nvim) ![](https://img.shields.io/github/last-commit/hntk03/bitview.nvim) ![](https://img.shields.io/github/commit-activity/y/hntk03/bitview.nvim)
+- [vgaspary/binspect.nvim](https://github.com/vgaspary/binspect.nvim) ![](https://img.shields.io/github/stars/vgaspary/binspect.nvim) ![](https://img.shields.io/github/last-commit/vgaspary/binspect.nvim) ![](https://img.shields.io/github/commit-activity/y/vgaspary/binspect.nvim)
 
 ### Hex Editor
 

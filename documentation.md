@@ -24,6 +24,7 @@
       - [Zathura](#zathura)
       - [mdcat](#mdcat)
       - [Leaf](#leaf)
+      - [mdr](#mdr)
       - [Image preview](#image-preview)
     - [Pandoc Preview](#pandoc-preview)
       - [Python(markdown-live-preview)](#pythonmarkdown-live-preview)
@@ -167,6 +168,7 @@
 - [integeresting/pdf-link.nvim](https://github.com/integeresting/pdf-link.nvim) ![](https://img.shields.io/github/stars/integeresting/pdf-link.nvim) ![](https://img.shields.io/github/last-commit/integeresting/pdf-link.nvim) ![](https://img.shields.io/github/commit-activity/y/integeresting/pdf-link.nvim)
 - [xunoaib/url-title.nvim](https://github.com/xunoaib/url-title.nvim) ![](https://img.shields.io/github/stars/xunoaib/url-title.nvim) ![](https://img.shields.io/github/last-commit/xunoaib/url-title.nvim) ![](https://img.shields.io/github/commit-activity/y/xunoaib/url-title.nvim)
 - [wu-json/link-preview.nvim](https://github.com/wu-json/link-preview.nvim) ![](https://img.shields.io/github/stars/wu-json/link-preview.nvim) ![](https://img.shields.io/github/last-commit/wu-json/link-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/wu-json/link-preview.nvim)
+- [samwho/markdown-refs.nvim](https://github.com/samwho/markdown-refs.nvim) ![](https://img.shields.io/github/stars/samwho/markdown-refs.nvim) ![](https://img.shields.io/github/last-commit/samwho/markdown-refs.nvim) ![](https://img.shields.io/github/commit-activity/y/samwho/markdown-refs.nvim)
 
 #### Markdown header
 
@@ -390,6 +392,10 @@
 ##### Leaf
 
 - [loveyoupeng/leaf.nvim](https://github.com/loveyoupeng/leaf.nvim) ![](https://img.shields.io/github/stars/loveyoupeng/leaf.nvim) ![](https://img.shields.io/github/last-commit/loveyoupeng/leaf.nvim) ![](https://img.shields.io/github/commit-activity/y/loveyoupeng/leaf.nvim)
+
+##### mdr
+
+- [sclash/md-reader.nvim](https://github.com/sclash/md-reader.nvim) ![](https://img.shields.io/github/stars/sclash/md-reader.nvim) ![](https://img.shields.io/github/last-commit/sclash/md-reader.nvim) ![](https://img.shields.io/github/commit-activity/y/sclash/md-reader.nvim)
 
 ##### Image preview
 

@@ -276,6 +276,7 @@
 - [edte/codelens.nvim](https://github.com/edte/codelens.nvim) ![](https://img.shields.io/github/stars/edte/codelens.nvim) ![](https://img.shields.io/github/last-commit/edte/codelens.nvim) ![](https://img.shields.io/github/commit-activity/y/edte/codelens.nvim)
 - [nemanjamalesija/ts-expand-hover.nvim](https://github.com/nemanjamalesija/ts-expand-hover.nvim) ![](https://img.shields.io/github/stars/nemanjamalesija/ts-expand-hover.nvim) ![](https://img.shields.io/github/last-commit/nemanjamalesija/ts-expand-hover.nvim) ![](https://img.shields.io/github/commit-activity/y/nemanjamalesija/ts-expand-hover.nvim)
 - [nicholasxjy/el-preview.nvim](https://github.com/nicholasxjy/el-preview.nvim) ![](https://img.shields.io/github/stars/nicholasxjy/el-preview.nvim) ![](https://img.shields.io/github/last-commit/nicholasxjy/el-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/nicholasxjy/el-preview.nvim)
+- [Cole-Godfrey/whatis.nvim](https://github.com/Cole-Godfrey/whatis.nvim) ![](https://img.shields.io/github/stars/Cole-Godfrey/whatis.nvim) ![](https://img.shields.io/github/last-commit/Cole-Godfrey/whatis.nvim) ![](https://img.shields.io/github/commit-activity/y/Cole-Godfrey/whatis.nvim)
 
 #### Formatting
 
