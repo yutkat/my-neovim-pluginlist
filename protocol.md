@@ -112,7 +112,7 @@
 
 ### Protocol buffer
 
-- [yeyee2901/nvim-buf-lint](https://github.com/yeyee2901/nvim-buf-lint) ![](https://img.shields.io/github/stars/yeyee2901/nvim-buf-lint) ![](https://img.shields.io/github/last-commit/yeyee2901/nvim-buf-lint) ![](https://img.shields.io/github/commit-activity/y/yeyee2901/nvim-buf-lint)
+- [nosakana-ie/nvim-buf-lint](https://github.com/nosakana-ie/nvim-buf-lint) ![](https://img.shields.io/github/stars/nosakana-ie/nvim-buf-lint) ![](https://img.shields.io/github/last-commit/nosakana-ie/nvim-buf-lint) ![](https://img.shields.io/github/commit-activity/y/nosakana-ie/nvim-buf-lint)
 - [AmirMohammad2003/nvim-protobuf-tools](https://github.com/AmirMohammad2003/nvim-protobuf-tools) ![](https://img.shields.io/github/stars/AmirMohammad2003/nvim-protobuf-tools) ![](https://img.shields.io/github/last-commit/AmirMohammad2003/nvim-protobuf-tools) ![](https://img.shields.io/github/commit-activity/y/AmirMohammad2003/nvim-protobuf-tools)
 - [devdammit/easyp.nvim](https://github.com/devdammit/easyp.nvim) ![](https://img.shields.io/github/stars/devdammit/easyp.nvim) ![](https://img.shields.io/github/last-commit/devdammit/easyp.nvim) ![](https://img.shields.io/github/commit-activity/y/devdammit/easyp.nvim)
 
