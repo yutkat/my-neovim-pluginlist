@@ -1709,6 +1709,7 @@
 - [kristijanhusak/acp-agent.nvim](https://github.com/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/stars/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/last-commit/kristijanhusak/acp-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/kristijanhusak/acp-agent.nvim)
 - [davkk/coterie.nvim](https://github.com/davkk/coterie.nvim) ![](https://img.shields.io/github/stars/davkk/coterie.nvim) ![](https://img.shields.io/github/last-commit/davkk/coterie.nvim) ![](https://img.shields.io/github/commit-activity/y/davkk/coterie.nvim)
 - [pplanel/pop_ai.nvim](https://github.com/pplanel/pop_ai.nvim) ![](https://img.shields.io/github/stars/pplanel/pop_ai.nvim) ![](https://img.shields.io/github/last-commit/pplanel/pop_ai.nvim) ![](https://img.shields.io/github/commit-activity/y/pplanel/pop_ai.nvim)
+- [olimorris/agentsdk.nvim](https://github.com/olimorris/agentsdk.nvim) ![](https://img.shields.io/github/stars/olimorris/agentsdk.nvim) ![](https://img.shields.io/github/last-commit/olimorris/agentsdk.nvim) ![](https://img.shields.io/github/commit-activity/y/olimorris/agentsdk.nvim)
 
 ## Ignore
 
