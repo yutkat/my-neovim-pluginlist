@@ -141,6 +141,7 @@
 - [RedkillTech/focus.nvim](https://github.com/RedkillTech/focus.nvim) ![](https://img.shields.io/github/stars/RedkillTech/focus.nvim) ![](https://img.shields.io/github/last-commit/RedkillTech/focus.nvim) ![](https://img.shields.io/github/commit-activity/y/RedkillTech/focus.nvim)
 - [pleskunov/prose-focus.nvim](https://github.com/pleskunov/prose-focus.nvim) ![](https://img.shields.io/github/stars/pleskunov/prose-focus.nvim) ![](https://img.shields.io/github/last-commit/pleskunov/prose-focus.nvim) ![](https://img.shields.io/github/commit-activity/y/pleskunov/prose-focus.nvim)
 - [adiprnm/zenwrite.nvim](https://github.com/adiprnm/zenwrite.nvim) ![](https://img.shields.io/github/stars/adiprnm/zenwrite.nvim) ![](https://img.shields.io/github/last-commit/adiprnm/zenwrite.nvim) ![](https://img.shields.io/github/commit-activity/y/adiprnm/zenwrite.nvim)
+- [JustBarnt/throughline.nvim](https://github.com/JustBarnt/throughline.nvim) ![](https://img.shields.io/github/stars/JustBarnt/throughline.nvim) ![](https://img.shields.io/github/last-commit/JustBarnt/throughline.nvim) ![](https://img.shields.io/github/commit-activity/y/JustBarnt/throughline.nvim)
 
 ## Random Selection
 

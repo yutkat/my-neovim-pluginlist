@@ -433,6 +433,7 @@
 - [atusy/kakehashi.nvim](https://github.com/atusy/kakehashi.nvim) ![](https://img.shields.io/github/stars/atusy/kakehashi.nvim) ![](https://img.shields.io/github/last-commit/atusy/kakehashi.nvim) ![](https://img.shields.io/github/commit-activity/y/atusy/kakehashi.nvim)
 - [sindrip/fixpoint.nvim](https://github.com/sindrip/fixpoint.nvim) ![](https://img.shields.io/github/stars/sindrip/fixpoint.nvim) ![](https://img.shields.io/github/last-commit/sindrip/fixpoint.nvim) ![](https://img.shields.io/github/commit-activity/y/sindrip/fixpoint.nvim)
 - [phanen/ctags-ls.nvim](https://github.com/phanen/ctags-ls.nvim) ![](https://img.shields.io/github/stars/phanen/ctags-ls.nvim) ![](https://img.shields.io/github/last-commit/phanen/ctags-ls.nvim) ![](https://img.shields.io/github/commit-activity/y/phanen/ctags-ls.nvim)
+- [Zevan770/dumb-ls.nvim](https://github.com/Zevan770/dumb-ls.nvim) ![](https://img.shields.io/github/stars/Zevan770/dumb-ls.nvim) ![](https://img.shields.io/github/last-commit/Zevan770/dumb-ls.nvim) ![](https://img.shields.io/github/commit-activity/y/Zevan770/dumb-ls.nvim)
 
 ## Pre-configuration
 

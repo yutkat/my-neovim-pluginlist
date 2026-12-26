@@ -192,6 +192,7 @@
 - [whleucka/bodybuilder.nvim](https://github.com/whleucka/bodybuilder.nvim) ![](https://img.shields.io/github/stars/whleucka/bodybuilder.nvim) ![](https://img.shields.io/github/last-commit/whleucka/bodybuilder.nvim) ![](https://img.shields.io/github/commit-activity/y/whleucka/bodybuilder.nvim)
 - [mamachanko/prompt.nvim](https://github.com/mamachanko/prompt.nvim) ![](https://img.shields.io/github/stars/mamachanko/prompt.nvim) ![](https://img.shields.io/github/last-commit/mamachanko/prompt.nvim) ![](https://img.shields.io/github/commit-activity/y/mamachanko/prompt.nvim)
 - [MathieuTuli/jarvis.nvim](https://github.com/MathieuTuli/jarvis.nvim) ![](https://img.shields.io/github/stars/MathieuTuli/jarvis.nvim) ![](https://img.shields.io/github/last-commit/MathieuTuli/jarvis.nvim) ![](https://img.shields.io/github/commit-activity/y/MathieuTuli/jarvis.nvim)
+- [ideless/dualpen.nvim](https://github.com/ideless/dualpen.nvim) ![](https://img.shields.io/github/stars/ideless/dualpen.nvim) ![](https://img.shields.io/github/last-commit/ideless/dualpen.nvim) ![](https://img.shields.io/github/commit-activity/y/ideless/dualpen.nvim)
 
 #### Codex
 
@@ -666,6 +667,7 @@
 - [Naberator/code-review.nvim](https://github.com/Naberator/code-review.nvim) ![](https://img.shields.io/github/stars/Naberator/code-review.nvim) ![](https://img.shields.io/github/last-commit/Naberator/code-review.nvim) ![](https://img.shields.io/github/commit-activity/y/Naberator/code-review.nvim)
 - [carloscastrojumo/claude-notes.nvim](https://github.com/carloscastrojumo/claude-notes.nvim) ![](https://img.shields.io/github/stars/carloscastrojumo/claude-notes.nvim) ![](https://img.shields.io/github/last-commit/carloscastrojumo/claude-notes.nvim) ![](https://img.shields.io/github/commit-activity/y/carloscastrojumo/claude-notes.nvim)
 - [rohitsrao/claude-inline-review.nvim](https://github.com/rohitsrao/claude-inline-review.nvim) ![](https://img.shields.io/github/stars/rohitsrao/claude-inline-review.nvim) ![](https://img.shields.io/github/last-commit/rohitsrao/claude-inline-review.nvim) ![](https://img.shields.io/github/commit-activity/y/rohitsrao/claude-inline-review.nvim)
+- [iainmacpherson-workspace/rv.nvim](https://github.com/iainmacpherson-workspace/rv.nvim) ![](https://img.shields.io/github/stars/iainmacpherson-workspace/rv.nvim) ![](https://img.shields.io/github/last-commit/iainmacpherson-workspace/rv.nvim) ![](https://img.shields.io/github/commit-activity/y/iainmacpherson-workspace/rv.nvim)
 
 #### Claude Code Usage
 
@@ -1218,6 +1220,7 @@
 - [MomePP/herd.nvim](https://github.com/MomePP/herd.nvim) ![](https://img.shields.io/github/stars/MomePP/herd.nvim) ![](https://img.shields.io/github/last-commit/MomePP/herd.nvim) ![](https://img.shields.io/github/commit-activity/y/MomePP/herd.nvim)
 - [RaphaelManke/send-to-agent.nvim](https://github.com/RaphaelManke/send-to-agent.nvim) ![](https://img.shields.io/github/stars/RaphaelManke/send-to-agent.nvim) ![](https://img.shields.io/github/last-commit/RaphaelManke/send-to-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/RaphaelManke/send-to-agent.nvim)
 - [Osmait/agentline.nvim](https://github.com/Osmait/agentline.nvim) ![](https://img.shields.io/github/stars/Osmait/agentline.nvim) ![](https://img.shields.io/github/last-commit/Osmait/agentline.nvim) ![](https://img.shields.io/github/commit-activity/y/Osmait/agentline.nvim)
+- [HanpiJoker/herdr-ask.nvim](https://github.com/HanpiJoker/herdr-ask.nvim) ![](https://img.shields.io/github/stars/HanpiJoker/herdr-ask.nvim) ![](https://img.shields.io/github/last-commit/HanpiJoker/herdr-ask.nvim) ![](https://img.shields.io/github/commit-activity/y/HanpiJoker/herdr-ask.nvim)
 
 ### Rex
 
@@ -1581,6 +1584,7 @@
 - [calvin-archastro/plan-agent.nvim](https://github.com/calvin-archastro/plan-agent.nvim) ![](https://img.shields.io/github/stars/calvin-archastro/plan-agent.nvim) ![](https://img.shields.io/github/last-commit/calvin-archastro/plan-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/calvin-archastro/plan-agent.nvim)
 - [HoganMcDonald/detritus.nvim](https://github.com/HoganMcDonald/detritus.nvim) ![](https://img.shields.io/github/stars/HoganMcDonald/detritus.nvim) ![](https://img.shields.io/github/last-commit/HoganMcDonald/detritus.nvim) ![](https://img.shields.io/github/commit-activity/y/HoganMcDonald/detritus.nvim)
 - [danielsp45/brief.nvim](https://github.com/danielsp45/brief.nvim) ![](https://img.shields.io/github/stars/danielsp45/brief.nvim) ![](https://img.shields.io/github/last-commit/danielsp45/brief.nvim) ![](https://img.shields.io/github/commit-activity/y/danielsp45/brief.nvim)
+- [btdstudio/daiku.nvim](https://github.com/btdstudio/daiku.nvim) ![](https://img.shields.io/github/stars/btdstudio/daiku.nvim) ![](https://img.shields.io/github/last-commit/btdstudio/daiku.nvim) ![](https://img.shields.io/github/commit-activity/y/btdstudio/daiku.nvim)
 
 ## REPL
 

@@ -785,6 +785,7 @@
 - [james-yap/pdfview.nvim](https://github.com/james-yap/pdfview.nvim) ![](https://img.shields.io/github/stars/james-yap/pdfview.nvim) ![](https://img.shields.io/github/last-commit/james-yap/pdfview.nvim) ![](https://img.shields.io/github/commit-activity/y/james-yap/pdfview.nvim)
 - [YacineIdir/quickpdf.nvim](https://github.com/YacineIdir/quickpdf.nvim) ![](https://img.shields.io/github/stars/YacineIdir/quickpdf.nvim) ![](https://img.shields.io/github/last-commit/YacineIdir/quickpdf.nvim) ![](https://img.shields.io/github/commit-activity/y/YacineIdir/quickpdf.nvim)
 - [August-Arana/nvim-pdf](https://github.com/August-Arana/nvim-pdf) ![](https://img.shields.io/github/stars/August-Arana/nvim-pdf) ![](https://img.shields.io/github/last-commit/August-Arana/nvim-pdf) ![](https://img.shields.io/github/commit-activity/y/August-Arana/nvim-pdf)
+- [imhimansu28/filelens.nvim](https://github.com/imhimansu28/filelens.nvim) ![](https://img.shields.io/github/stars/imhimansu28/filelens.nvim) ![](https://img.shields.io/github/last-commit/imhimansu28/filelens.nvim) ![](https://img.shields.io/github/commit-activity/y/imhimansu28/filelens.nvim)
 
 ### EPUB
 
