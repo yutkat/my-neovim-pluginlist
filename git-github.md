@@ -1179,6 +1179,7 @@
 - [vuzhuk/neosvn.nvim](https://github.com/vuzhuk/neosvn.nvim) ![](https://img.shields.io/github/stars/vuzhuk/neosvn.nvim) ![](https://img.shields.io/github/last-commit/vuzhuk/neosvn.nvim) ![](https://img.shields.io/github/commit-activity/y/vuzhuk/neosvn.nvim)
 - [papricasix/sven.nvim](https://github.com/papricasix/sven.nvim) ![](https://img.shields.io/github/stars/papricasix/sven.nvim) ![](https://img.shields.io/github/last-commit/papricasix/sven.nvim) ![](https://img.shields.io/github/commit-activity/y/papricasix/sven.nvim)
 - [uiofgh/opensvn.nvim](https://github.com/uiofgh/opensvn.nvim) ![](https://img.shields.io/github/stars/uiofgh/opensvn.nvim) ![](https://img.shields.io/github/last-commit/uiofgh/opensvn.nvim) ![](https://img.shields.io/github/commit-activity/y/uiofgh/opensvn.nvim)
+- [JustBarnt/svn-signs.nvim](https://github.com/JustBarnt/svn-signs.nvim) ![](https://img.shields.io/github/stars/JustBarnt/svn-signs.nvim) ![](https://img.shields.io/github/last-commit/JustBarnt/svn-signs.nvim) ![](https://img.shields.io/github/commit-activity/y/JustBarnt/svn-signs.nvim)
 
 ## Phorge and Phabricator
 

@@ -111,6 +111,7 @@
 - [huayue5201/tab-workspace.nvim](https://github.com/huayue5201/tab-workspace.nvim) ![](https://img.shields.io/github/stars/huayue5201/tab-workspace.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/tab-workspace.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/tab-workspace.nvim)
 - [FerdiMeijer/telescope-projects.nvim](https://github.com/FerdiMeijer/telescope-projects.nvim) ![](https://img.shields.io/github/stars/FerdiMeijer/telescope-projects.nvim) ![](https://img.shields.io/github/last-commit/FerdiMeijer/telescope-projects.nvim) ![](https://img.shields.io/github/commit-activity/y/FerdiMeijer/telescope-projects.nvim)
 - [Aethar01/cdp.nvim](https://github.com/Aethar01/cdp.nvim) ![](https://img.shields.io/github/stars/Aethar01/cdp.nvim) ![](https://img.shields.io/github/last-commit/Aethar01/cdp.nvim) ![](https://img.shields.io/github/commit-activity/y/Aethar01/cdp.nvim)
+- [CRY-TeX/project-manager.nvim](https://github.com/CRY-TeX/project-manager.nvim) ![](https://img.shields.io/github/stars/CRY-TeX/project-manager.nvim) ![](https://img.shields.io/github/last-commit/CRY-TeX/project-manager.nvim) ![](https://img.shields.io/github/commit-activity/y/CRY-TeX/project-manager.nvim)
 
 ### Project Root Detector
 

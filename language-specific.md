@@ -263,6 +263,7 @@
     - [Crust](#crust)
     - [Tandem](#tandem)
     - [Stim](#stim)
+    - [Blood](#blood)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -397,6 +398,7 @@
 - [alessandropietrobelli/dotnet-counters.nvim](https://github.com/alessandropietrobelli/dotnet-counters.nvim) ![](https://img.shields.io/github/stars/alessandropietrobelli/dotnet-counters.nvim) ![](https://img.shields.io/github/last-commit/alessandropietrobelli/dotnet-counters.nvim) ![](https://img.shields.io/github/commit-activity/y/alessandropietrobelli/dotnet-counters.nvim)
 - [alessandropietrobelli/nuget.nvim](https://github.com/alessandropietrobelli/nuget.nvim) ![](https://img.shields.io/github/stars/alessandropietrobelli/nuget.nvim) ![](https://img.shields.io/github/last-commit/alessandropietrobelli/nuget.nvim) ![](https://img.shields.io/github/commit-activity/y/alessandropietrobelli/nuget.nvim)
 - [alessandropietrobelli/dotnet-tree.nvim](https://github.com/alessandropietrobelli/dotnet-tree.nvim) ![](https://img.shields.io/github/stars/alessandropietrobelli/dotnet-tree.nvim) ![](https://img.shields.io/github/last-commit/alessandropietrobelli/dotnet-tree.nvim) ![](https://img.shields.io/github/commit-activity/y/alessandropietrobelli/dotnet-tree.nvim)
+- [JustBarnt/slnview.nvim](https://github.com/JustBarnt/slnview.nvim) ![](https://img.shields.io/github/stars/JustBarnt/slnview.nvim) ![](https://img.shields.io/github/last-commit/JustBarnt/slnview.nvim) ![](https://img.shields.io/github/commit-activity/y/JustBarnt/slnview.nvim)
 
 ##### ASP.NET
 
@@ -1478,6 +1480,10 @@
 #### Stim
 
 - [kostaaaaaa/stim-preview.nvim](https://github.com/kostaaaaaa/stim-preview.nvim) ![](https://img.shields.io/github/stars/kostaaaaaa/stim-preview.nvim) ![](https://img.shields.io/github/last-commit/kostaaaaaa/stim-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/kostaaaaaa/stim-preview.nvim)
+
+#### Blood
+
+- [shime/blood.nvim](https://github.com/shime/blood.nvim) ![](https://img.shields.io/github/stars/shime/blood.nvim) ![](https://img.shields.io/github/last-commit/shime/blood.nvim) ![](https://img.shields.io/github/commit-activity/y/shime/blood.nvim)
 
 ## Competitive programming
 

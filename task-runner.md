@@ -243,6 +243,7 @@
 - [prashanthsp6498/compile.nvim](https://github.com/prashanthsp6498/compile.nvim) ![](https://img.shields.io/github/stars/prashanthsp6498/compile.nvim) ![](https://img.shields.io/github/last-commit/prashanthsp6498/compile.nvim) ![](https://img.shields.io/github/commit-activity/y/prashanthsp6498/compile.nvim)
 - [mert-turkoglu/run.nvim](https://github.com/mert-turkoglu/run.nvim) ![](https://img.shields.io/github/stars/mert-turkoglu/run.nvim) ![](https://img.shields.io/github/last-commit/mert-turkoglu/run.nvim) ![](https://img.shields.io/github/commit-activity/y/mert-turkoglu/run.nvim)
 - [gineikacc/runner.nvim](https://github.com/gineikacc/runner.nvim) ![](https://img.shields.io/github/stars/gineikacc/runner.nvim) ![](https://img.shields.io/github/last-commit/gineikacc/runner.nvim) ![](https://img.shields.io/github/commit-activity/y/gineikacc/runner.nvim)
+- [NasriAnis/recompile.nvim](https://github.com/NasriAnis/recompile.nvim) ![](https://img.shields.io/github/stars/NasriAnis/recompile.nvim) ![](https://img.shields.io/github/last-commit/NasriAnis/recompile.nvim) ![](https://img.shields.io/github/commit-activity/y/NasriAnis/recompile.nvim)
 
 ### Auto detect style
 
@@ -271,6 +272,7 @@
 - [flushwhy/Build.nvim](https://github.com/flushwhy/Build.nvim) ![](https://img.shields.io/github/stars/flushwhy/Build.nvim) ![](https://img.shields.io/github/last-commit/flushwhy/Build.nvim) ![](https://img.shields.io/github/commit-activity/y/flushwhy/Build.nvim)
 - [bit69tream/compile.nvim](https://github.com/bit69tream/compile.nvim) ![](https://img.shields.io/github/stars/bit69tream/compile.nvim) ![](https://img.shields.io/github/last-commit/bit69tream/compile.nvim) ![](https://img.shields.io/github/commit-activity/y/bit69tream/compile.nvim)
 - [tbreslein/task-compile.nvim](https://github.com/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/stars/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/last-commit/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/commit-activity/y/tbreslein/task-compile.nvim)
+- [14096/runway.nvim](https://github.com/14096/runway.nvim) ![](https://img.shields.io/github/stars/14096/runway.nvim) ![](https://img.shields.io/github/last-commit/14096/runway.nvim) ![](https://img.shields.io/github/commit-activity/y/14096/runway.nvim)
 
 ### :make style
 

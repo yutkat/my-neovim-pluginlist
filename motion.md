@@ -50,6 +50,7 @@
 - [mrstruijk/typewriter.nvim](https://github.com/mrstruijk/typewriter.nvim) ![](https://img.shields.io/github/stars/mrstruijk/typewriter.nvim) ![](https://img.shields.io/github/last-commit/mrstruijk/typewriter.nvim) ![](https://img.shields.io/github/commit-activity/y/mrstruijk/typewriter.nvim)
 - [Nick0915/deadcenter.nvim](https://github.com/Nick0915/deadcenter.nvim) ![](https://img.shields.io/github/stars/Nick0915/deadcenter.nvim) ![](https://img.shields.io/github/last-commit/Nick0915/deadcenter.nvim) ![](https://img.shields.io/github/commit-activity/y/Nick0915/deadcenter.nvim)
 - [LFSCamargo/macscroll.nvim](https://github.com/LFSCamargo/macscroll.nvim) ![](https://img.shields.io/github/stars/LFSCamargo/macscroll.nvim) ![](https://img.shields.io/github/last-commit/LFSCamargo/macscroll.nvim) ![](https://img.shields.io/github/commit-activity/y/LFSCamargo/macscroll.nvim)
+- [AutofillMe/centered.nvim](https://github.com/AutofillMe/centered.nvim) ![](https://img.shields.io/github/stars/AutofillMe/centered.nvim) ![](https://img.shields.io/github/last-commit/AutofillMe/centered.nvim) ![](https://img.shields.io/github/commit-activity/y/AutofillMe/centered.nvim)
 
 ### Smooth scroll
 
@@ -105,6 +106,7 @@
 - [dirichy/flash-any-emoji.nvim](https://github.com/dirichy/flash-any-emoji.nvim) ![](https://img.shields.io/github/stars/dirichy/flash-any-emoji.nvim) ![](https://img.shields.io/github/last-commit/dirichy/flash-any-emoji.nvim) ![](https://img.shields.io/github/commit-activity/y/dirichy/flash-any-emoji.nvim)
 - [theBestPatate/squarejump.nvim](https://github.com/theBestPatate/squarejump.nvim) ![](https://img.shields.io/github/stars/theBestPatate/squarejump.nvim) ![](https://img.shields.io/github/last-commit/theBestPatate/squarejump.nvim) ![](https://img.shields.io/github/commit-activity/y/theBestPatate/squarejump.nvim)
 - [yukimemi/patto.nvim](https://github.com/yukimemi/patto.nvim) ![](https://img.shields.io/github/stars/yukimemi/patto.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/patto.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/patto.nvim)
+- [aevre/jump.nvim](https://github.com/aevre/jump.nvim) ![](https://img.shields.io/github/stars/aevre/jump.nvim) ![](https://img.shields.io/github/last-commit/aevre/jump.nvim) ![](https://img.shields.io/github/commit-activity/y/aevre/jump.nvim)
 
 ### Horizontal Move
 

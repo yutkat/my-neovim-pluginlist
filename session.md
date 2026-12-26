@@ -94,6 +94,8 @@
 - [aevre/session.nvim](https://github.com/aevre/session.nvim) ![](https://img.shields.io/github/stars/aevre/session.nvim) ![](https://img.shields.io/github/last-commit/aevre/session.nvim) ![](https://img.shields.io/github/commit-activity/y/aevre/session.nvim)
 - [jeffrom/nvim-osc7577](https://github.com/jeffrom/nvim-osc7577) ![](https://img.shields.io/github/stars/jeffrom/nvim-osc7577) ![](https://img.shields.io/github/last-commit/jeffrom/nvim-osc7577) ![](https://img.shields.io/github/commit-activity/y/jeffrom/nvim-osc7577)
 - [xdavidel/nvim-roost](https://github.com/xdavidel/nvim-roost) ![](https://img.shields.io/github/stars/xdavidel/nvim-roost) ![](https://img.shields.io/github/last-commit/xdavidel/nvim-roost) ![](https://img.shields.io/github/commit-activity/y/xdavidel/nvim-roost)
+- [LOTaher/lux.nvim](https://github.com/LOTaher/lux.nvim) ![](https://img.shields.io/github/stars/LOTaher/lux.nvim) ![](https://img.shields.io/github/last-commit/LOTaher/lux.nvim) ![](https://img.shields.io/github/commit-activity/y/LOTaher/lux.nvim)
+- [SmithWebDev/workbench.nvim](https://github.com/SmithWebDev/workbench.nvim) ![](https://img.shields.io/github/stars/SmithWebDev/workbench.nvim) ![](https://img.shields.io/github/last-commit/SmithWebDev/workbench.nvim) ![](https://img.shields.io/github/commit-activity/y/SmithWebDev/workbench.nvim)
 
 ### Session Selector
 

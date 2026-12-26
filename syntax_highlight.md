@@ -225,6 +225,7 @@
 - [5ohue/nova_cs.nvim](https://github.com/5ohue/nova_cs.nvim) ![](https://img.shields.io/github/stars/5ohue/nova_cs.nvim) ![](https://img.shields.io/github/last-commit/5ohue/nova_cs.nvim) ![](https://img.shields.io/github/commit-activity/y/5ohue/nova_cs.nvim)
 - [huoxj/theme.nvim](https://github.com/huoxj/theme.nvim) ![](https://img.shields.io/github/stars/huoxj/theme.nvim) ![](https://img.shields.io/github/last-commit/huoxj/theme.nvim) ![](https://img.shields.io/github/commit-activity/y/huoxj/theme.nvim)
 - [benabernathy/colorcycle.nvim](https://github.com/benabernathy/colorcycle.nvim) ![](https://img.shields.io/github/stars/benabernathy/colorcycle.nvim) ![](https://img.shields.io/github/last-commit/benabernathy/colorcycle.nvim) ![](https://img.shields.io/github/commit-activity/y/benabernathy/colorcycle.nvim)
+- [NasriAnis/themepick.nvim](https://github.com/NasriAnis/themepick.nvim) ![](https://img.shields.io/github/stars/NasriAnis/themepick.nvim) ![](https://img.shields.io/github/last-commit/NasriAnis/themepick.nvim) ![](https://img.shields.io/github/commit-activity/y/NasriAnis/themepick.nvim)
 
 ### Colorscheme overwrite
 
@@ -361,6 +362,7 @@
 ### Tree-sitter injection
 
 - [getviset/viset.nvim](https://github.com/getviset/viset.nvim) ![](https://img.shields.io/github/stars/getviset/viset.nvim) ![](https://img.shields.io/github/last-commit/getviset/viset.nvim) ![](https://img.shields.io/github/commit-activity/y/getviset/viset.nvim)
+- [VectorZeroAI/lang_injector.nvim](https://github.com/VectorZeroAI/lang_injector.nvim) ![](https://img.shields.io/github/stars/VectorZeroAI/lang_injector.nvim) ![](https://img.shields.io/github/last-commit/VectorZeroAI/lang_injector.nvim) ![](https://img.shields.io/github/commit-activity/y/VectorZeroAI/lang_injector.nvim)
 
 ### OSC color
 
