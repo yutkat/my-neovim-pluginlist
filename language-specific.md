@@ -264,6 +264,8 @@
     - [Tandem](#tandem)
     - [Stim](#stim)
     - [Blood](#blood)
+    - [Shiki](#shiki)
+    - [Kurz](#kurz)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -1484,6 +1486,14 @@
 #### Blood
 
 - [shime/blood.nvim](https://github.com/shime/blood.nvim) ![](https://img.shields.io/github/stars/shime/blood.nvim) ![](https://img.shields.io/github/last-commit/shime/blood.nvim) ![](https://img.shields.io/github/commit-activity/y/shime/blood.nvim)
+
+#### Shiki
+
+- [ks250206/shiki.nvim](https://github.com/ks250206/shiki.nvim) ![](https://img.shields.io/github/stars/ks250206/shiki.nvim) ![](https://img.shields.io/github/last-commit/ks250206/shiki.nvim) ![](https://img.shields.io/github/commit-activity/y/ks250206/shiki.nvim)
+
+#### Kurz
+
+- [kurz-lang/kurz.nvim](https://github.com/kurz-lang/kurz.nvim) ![](https://img.shields.io/github/stars/kurz-lang/kurz.nvim) ![](https://img.shields.io/github/last-commit/kurz-lang/kurz.nvim) ![](https://img.shields.io/github/commit-activity/y/kurz-lang/kurz.nvim)
 
 ## Competitive programming
 
