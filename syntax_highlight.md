@@ -127,6 +127,7 @@
 - [VyLowry7337/VyShade.nvim](https://github.com/VyLowry7337/VyShade.nvim) ![](https://img.shields.io/github/stars/VyLowry7337/VyShade.nvim) ![](https://img.shields.io/github/last-commit/VyLowry7337/VyShade.nvim) ![](https://img.shields.io/github/commit-activity/y/VyLowry7337/VyShade.nvim)
 - [SayanShankhari/colordot.nvim](https://github.com/SayanShankhari/colordot.nvim) ![](https://img.shields.io/github/stars/SayanShankhari/colordot.nvim) ![](https://img.shields.io/github/last-commit/SayanShankhari/colordot.nvim) ![](https://img.shields.io/github/commit-activity/y/SayanShankhari/colordot.nvim)
 - [8lackfish/ccute.nvim](https://github.com/8lackfish/ccute.nvim) ![](https://img.shields.io/github/stars/8lackfish/ccute.nvim) ![](https://img.shields.io/github/last-commit/8lackfish/ccute.nvim) ![](https://img.shields.io/github/commit-activity/y/8lackfish/ccute.nvim)
+- [sontungexpt/witch-colors](https://github.com/sontungexpt/witch-colors) ![](https://img.shields.io/github/stars/sontungexpt/witch-colors) ![](https://img.shields.io/github/last-commit/sontungexpt/witch-colors) ![](https://img.shields.io/github/commit-activity/y/sontungexpt/witch-colors)
 
 ### Color picker
 
