@@ -517,6 +517,7 @@
 ### Import
 
 - [piersolenski/telescope-import.nvim](https://github.com/piersolenski/telescope-import.nvim) ![](https://img.shields.io/github/stars/piersolenski/telescope-import.nvim) ![](https://img.shields.io/github/last-commit/piersolenski/telescope-import.nvim) ![](https://img.shields.io/github/commit-activity/y/piersolenski/telescope-import.nvim)
+- [Noj1x/ate-import.nvim](https://github.com/Noj1x/ate-import.nvim) ![](https://img.shields.io/github/stars/Noj1x/ate-import.nvim) ![](https://img.shields.io/github/last-commit/Noj1x/ate-import.nvim) ![](https://img.shields.io/github/commit-activity/y/Noj1x/ate-import.nvim)
 
 ### Regex
 

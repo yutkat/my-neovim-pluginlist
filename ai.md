@@ -1102,6 +1102,7 @@
 - [pscyk/compos.nvim](https://github.com/pscyk/compos.nvim) ![](https://img.shields.io/github/stars/pscyk/compos.nvim) ![](https://img.shields.io/github/last-commit/pscyk/compos.nvim) ![](https://img.shields.io/github/commit-activity/y/pscyk/compos.nvim)
 - [oscrlet/agent.nvim](https://github.com/oscrlet/agent.nvim) ![](https://img.shields.io/github/stars/oscrlet/agent.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/agent.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/agent.nvim)
 - [kerry-berri/orca.nvim](https://github.com/kerry-berri/orca.nvim) ![](https://img.shields.io/github/stars/kerry-berri/orca.nvim) ![](https://img.shields.io/github/last-commit/kerry-berri/orca.nvim) ![](https://img.shields.io/github/commit-activity/y/kerry-berri/orca.nvim)
+- [pyman666/agent-powers.nvim](https://github.com/pyman666/agent-powers.nvim) ![](https://img.shields.io/github/stars/pyman666/agent-powers.nvim) ![](https://img.shields.io/github/last-commit/pyman666/agent-powers.nvim) ![](https://img.shields.io/github/commit-activity/y/pyman666/agent-powers.nvim)
 
 ### AGENTS.md
 
@@ -1178,6 +1179,7 @@
 - [aldoborrero/pi-agent.nvim](https://github.com/aldoborrero/pi-agent.nvim) ![](https://img.shields.io/github/stars/aldoborrero/pi-agent.nvim) ![](https://img.shields.io/github/last-commit/aldoborrero/pi-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/aldoborrero/pi-agent.nvim)
 - [Elmonade/pi-mono.nvim](https://github.com/Elmonade/pi-mono.nvim) ![](https://img.shields.io/github/stars/Elmonade/pi-mono.nvim) ![](https://img.shields.io/github/last-commit/Elmonade/pi-mono.nvim) ![](https://img.shields.io/github/commit-activity/y/Elmonade/pi-mono.nvim)
 - [arubertoson/parley.nvim](https://github.com/arubertoson/parley.nvim) ![](https://img.shields.io/github/stars/arubertoson/parley.nvim) ![](https://img.shields.io/github/last-commit/arubertoson/parley.nvim) ![](https://img.shields.io/github/commit-activity/y/arubertoson/parley.nvim)
+- [tomasherrera-code/pi-agent.nvim](https://github.com/tomasherrera-code/pi-agent.nvim) ![](https://img.shields.io/github/stars/tomasherrera-code/pi-agent.nvim) ![](https://img.shields.io/github/last-commit/tomasherrera-code/pi-agent.nvim) ![](https://img.shields.io/github/commit-activity/y/tomasherrera-code/pi-agent.nvim)
 
 ### omp
 

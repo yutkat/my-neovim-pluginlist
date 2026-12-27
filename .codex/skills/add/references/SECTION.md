@@ -1413,6 +1413,8 @@
 #### Tandem
 #### Stim
 #### Blood
+#### Shiki
+#### Kurz
 ## Competitive programming
 ### ACMOJ
 ### Codeforces

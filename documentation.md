@@ -350,6 +350,7 @@
 - [ywsrock/nvim-md-preview](https://github.com/ywsrock/nvim-md-preview) ![](https://img.shields.io/github/stars/ywsrock/nvim-md-preview) ![](https://img.shields.io/github/last-commit/ywsrock/nvim-md-preview) ![](https://img.shields.io/github/commit-activity/y/ywsrock/nvim-md-preview)
 - [nmannaii/typeset.nvim](https://github.com/nmannaii/typeset.nvim) ![](https://img.shields.io/github/stars/nmannaii/typeset.nvim) ![](https://img.shields.io/github/last-commit/nmannaii/typeset.nvim) ![](https://img.shields.io/github/commit-activity/y/nmannaii/typeset.nvim)
 - [nawfalmrouyan/mddog-preview.nvim](https://github.com/nawfalmrouyan/mddog-preview.nvim) ![](https://img.shields.io/github/stars/nawfalmrouyan/mddog-preview.nvim) ![](https://img.shields.io/github/last-commit/nawfalmrouyan/mddog-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/nawfalmrouyan/mddog-preview.nvim)
+- [AbdullahAleiti/mdv.nvim](https://github.com/AbdullahAleiti/mdv.nvim) ![](https://img.shields.io/github/stars/AbdullahAleiti/mdv.nvim) ![](https://img.shields.io/github/last-commit/AbdullahAleiti/mdv.nvim) ![](https://img.shields.io/github/commit-activity/y/AbdullahAleiti/mdv.nvim)
 
 ##### Go
 
@@ -592,6 +593,7 @@
 - [jimmynando/nanquim.nvim](https://github.com/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/stars/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/nanquim.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/nanquim.nvim)
 - [ducharmemp/straps-render.nvim](https://github.com/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/stars/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/last-commit/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/commit-activity/y/ducharmemp/straps-render.nvim)
 - [imhimansu28/mdlens.nvim](https://github.com/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/stars/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/last-commit/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/commit-activity/y/imhimansu28/mdlens.nvim)
+- [tuunit/nvim-markdown-viewer](https://github.com/tuunit/nvim-markdown-viewer) ![](https://img.shields.io/github/stars/tuunit/nvim-markdown-viewer) ![](https://img.shields.io/github/last-commit/tuunit/nvim-markdown-viewer) ![](https://img.shields.io/github/commit-activity/y/tuunit/nvim-markdown-viewer)
 
 #### Markdown graph
 
