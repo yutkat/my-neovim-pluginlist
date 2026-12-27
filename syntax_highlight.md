@@ -149,7 +149,7 @@
 
 - [nvzone/minty](https://github.com/nvzone/minty) ![](https://img.shields.io/github/stars/nvzone/minty) ![](https://img.shields.io/github/last-commit/nvzone/minty) ![](https://img.shields.io/github/commit-activity/y/nvzone/minty)
 - [shushtain/spectrolite.nvim](https://github.com/shushtain/spectrolite.nvim) ![](https://img.shields.io/github/stars/shushtain/spectrolite.nvim) ![](https://img.shields.io/github/last-commit/shushtain/spectrolite.nvim) ![](https://img.shields.io/github/commit-activity/y/shushtain/spectrolite.nvim)
-- [Senal-D-A-Gunaratna/matugen.nvim](https://github.com/Senal-D-A-Gunaratna/matugen.nvim) ![](https://img.shields.io/github/stars/Senal-D-A-Gunaratna/matugen.nvim) ![](https://img.shields.io/github/last-commit/Senal-D-A-Gunaratna/matugen.nvim) ![](https://img.shields.io/github/commit-activity/y/Senal-D-A-Gunaratna/matugen.nvim)
+- [nerd-cat/matugen.nvim](https://github.com/nerd-cat/matugen.nvim) ![](https://img.shields.io/github/stars/nerd-cat/matugen.nvim) ![](https://img.shields.io/github/last-commit/nerd-cat/matugen.nvim) ![](https://img.shields.io/github/commit-activity/y/nerd-cat/matugen.nvim)
 
 ### ANSI Colorize
 
