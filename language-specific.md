@@ -503,7 +503,6 @@
 - [PaterJason/nvim-nrepl](https://github.com/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/stars/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/last-commit/PaterJason/nvim-nrepl) ![](https://img.shields.io/github/commit-activity/y/PaterJason/nvim-nrepl)
 - [dkarvik/campfire.nvim](https://github.com/dkarvik/campfire.nvim) ![](https://img.shields.io/github/stars/dkarvik/campfire.nvim) ![](https://img.shields.io/github/last-commit/dkarvik/campfire.nvim) ![](https://img.shields.io/github/commit-activity/y/dkarvik/campfire.nvim)
 - [bbatsov/cider.nvim](https://github.com/bbatsov/cider.nvim) ![](https://img.shields.io/github/stars/bbatsov/cider.nvim) ![](https://img.shields.io/github/last-commit/bbatsov/cider.nvim) ![](https://img.shields.io/github/commit-activity/y/bbatsov/cider.nvim)
-- [tianhehi/lispy.nvim](https://github.com/tianhehi/lispy.nvim) ![](https://img.shields.io/github/stars/tianhehi/lispy.nvim) ![](https://img.shields.io/github/last-commit/tianhehi/lispy.nvim) ![](https://img.shields.io/github/commit-activity/y/tianhehi/lispy.nvim)
 
 ##### test
 

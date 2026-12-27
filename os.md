@@ -76,7 +76,7 @@
 
 - [rgarber11/hyprland-keymap-picker.nvim](https://github.com/rgarber11/hyprland-keymap-picker.nvim) ![](https://img.shields.io/github/stars/rgarber11/hyprland-keymap-picker.nvim) ![](https://img.shields.io/github/last-commit/rgarber11/hyprland-keymap-picker.nvim) ![](https://img.shields.io/github/commit-activity/y/rgarber11/hyprland-keymap-picker.nvim)
 - [pynappo/hyprlang-to-lua.nvim](https://github.com/pynappo/hyprlang-to-lua.nvim) ![](https://img.shields.io/github/stars/pynappo/hyprlang-to-lua.nvim) ![](https://img.shields.io/github/last-commit/pynappo/hyprlang-to-lua.nvim) ![](https://img.shields.io/github/commit-activity/y/pynappo/hyprlang-to-lua.nvim)
-- [Senal-D-A-Gunaratna/hyprfade.nvim](https://github.com/Senal-D-A-Gunaratna/hyprfade.nvim) ![](https://img.shields.io/github/stars/Senal-D-A-Gunaratna/hyprfade.nvim) ![](https://img.shields.io/github/last-commit/Senal-D-A-Gunaratna/hyprfade.nvim) ![](https://img.shields.io/github/commit-activity/y/Senal-D-A-Gunaratna/hyprfade.nvim)
+- [nerd-cat/hyprfade.nvim](https://github.com/nerd-cat/hyprfade.nvim) ![](https://img.shields.io/github/stars/nerd-cat/hyprfade.nvim) ![](https://img.shields.io/github/last-commit/nerd-cat/hyprfade.nvim) ![](https://img.shields.io/github/commit-activity/y/nerd-cat/hyprfade.nvim)
 - [phanen/hyprland.nvim](https://github.com/phanen/hyprland.nvim) ![](https://img.shields.io/github/stars/phanen/hyprland.nvim) ![](https://img.shields.io/github/last-commit/phanen/hyprland.nvim) ![](https://img.shields.io/github/commit-activity/y/phanen/hyprland.nvim)
 
 ##### Niri
