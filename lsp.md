@@ -204,6 +204,7 @@
 - [gh-liu/nvim-peek](https://github.com/gh-liu/nvim-peek) ![](https://img.shields.io/github/stars/gh-liu/nvim-peek) ![](https://img.shields.io/github/last-commit/gh-liu/nvim-peek) ![](https://img.shields.io/github/commit-activity/y/gh-liu/nvim-peek)
 - [zaidejjo/smart-peek.nvim](https://github.com/zaidejjo/smart-peek.nvim) ![](https://img.shields.io/github/stars/zaidejjo/smart-peek.nvim) ![](https://img.shields.io/github/last-commit/zaidejjo/smart-peek.nvim) ![](https://img.shields.io/github/commit-activity/y/zaidejjo/smart-peek.nvim)
 - [WaaSMedic/inline-def.nvim](https://github.com/WaaSMedic/inline-def.nvim) ![](https://img.shields.io/github/stars/WaaSMedic/inline-def.nvim) ![](https://img.shields.io/github/last-commit/WaaSMedic/inline-def.nvim) ![](https://img.shields.io/github/commit-activity/y/WaaSMedic/inline-def.nvim)
+- [mthnglac/shoulderpeek.nvim](https://github.com/mthnglac/shoulderpeek.nvim) ![](https://img.shields.io/github/stars/mthnglac/shoulderpeek.nvim) ![](https://img.shields.io/github/last-commit/mthnglac/shoulderpeek.nvim) ![](https://img.shields.io/github/commit-activity/y/mthnglac/shoulderpeek.nvim)
 
 #### Code action
 

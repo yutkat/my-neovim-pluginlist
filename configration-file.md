@@ -26,6 +26,7 @@
   - [Surge](#surge)
   - [Structured data](#structured-data)
   - [MaaFramework](#maaframework)
+  - [Caravel](#caravel)
 
 <!-- tocstop -->
 
@@ -110,6 +111,7 @@
 - [garden-rs/garden.nvim](https://github.com/garden-rs/garden.nvim) ![](https://img.shields.io/github/stars/garden-rs/garden.nvim) ![](https://img.shields.io/github/last-commit/garden-rs/garden.nvim) ![](https://img.shields.io/github/commit-activity/y/garden-rs/garden.nvim)
 - [nashidfarhad/nvim-yaml](https://github.com/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/stars/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/last-commit/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/commit-activity/y/nashidfarhad/nvim-yaml)
 - [Luquor/keyscoter.nvim](https://github.com/Luquor/keyscoter.nvim) ![](https://img.shields.io/github/stars/Luquor/keyscoter.nvim) ![](https://img.shields.io/github/last-commit/Luquor/keyscoter.nvim) ![](https://img.shields.io/github/commit-activity/y/Luquor/keyscoter.nvim)
+- [dejanradmanovic/event-spec.nvim](https://github.com/dejanradmanovic/event-spec.nvim) ![](https://img.shields.io/github/stars/dejanradmanovic/event-spec.nvim) ![](https://img.shields.io/github/last-commit/dejanradmanovic/event-spec.nvim) ![](https://img.shields.io/github/commit-activity/y/dejanradmanovic/event-spec.nvim)
 
 ### TOML
 
@@ -164,6 +166,7 @@
 - [ga2631/csvsql.nvim](https://github.com/ga2631/csvsql.nvim) ![](https://img.shields.io/github/stars/ga2631/csvsql.nvim) ![](https://img.shields.io/github/last-commit/ga2631/csvsql.nvim) ![](https://img.shields.io/github/commit-activity/y/ga2631/csvsql.nvim)
 - [gen4438/masu.nvim](https://github.com/gen4438/masu.nvim) ![](https://img.shields.io/github/stars/gen4438/masu.nvim) ![](https://img.shields.io/github/last-commit/gen4438/masu.nvim) ![](https://img.shields.io/github/commit-activity/y/gen4438/masu.nvim)
 - [pradhyu/super-datatables.nvim](https://github.com/pradhyu/super-datatables.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-datatables.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-datatables.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-datatables.nvim)
+- [splitnines/csv.nvim](https://github.com/splitnines/csv.nvim) ![](https://img.shields.io/github/stars/splitnines/csv.nvim) ![](https://img.shields.io/github/last-commit/splitnines/csv.nvim) ![](https://img.shields.io/github/commit-activity/y/splitnines/csv.nvim)
 
 ### Turtle / SPARQL
 
@@ -219,3 +222,7 @@
 ### MaaFramework
 
 - [ishianecho/maa-pipeline.nvim](https://github.com/ishianecho/maa-pipeline.nvim) ![](https://img.shields.io/github/stars/ishianecho/maa-pipeline.nvim) ![](https://img.shields.io/github/last-commit/ishianecho/maa-pipeline.nvim) ![](https://img.shields.io/github/commit-activity/y/ishianecho/maa-pipeline.nvim)
+
+### Caravel
+
+- [caravel-io/caravel.nvim](https://github.com/caravel-io/caravel.nvim) ![](https://img.shields.io/github/stars/caravel-io/caravel.nvim) ![](https://img.shields.io/github/last-commit/caravel-io/caravel.nvim) ![](https://img.shields.io/github/commit-activity/y/caravel-io/caravel.nvim)

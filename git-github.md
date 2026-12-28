@@ -557,6 +557,7 @@
 - [darfire/xamine.nvim](https://github.com/darfire/xamine.nvim) ![](https://img.shields.io/github/stars/darfire/xamine.nvim) ![](https://img.shields.io/github/last-commit/darfire/xamine.nvim) ![](https://img.shields.io/github/commit-activity/y/darfire/xamine.nvim)
 - [chardo/rv.nvim](https://github.com/chardo/rv.nvim) ![](https://img.shields.io/github/stars/chardo/rv.nvim) ![](https://img.shields.io/github/last-commit/chardo/rv.nvim) ![](https://img.shields.io/github/commit-activity/y/chardo/rv.nvim)
 - [hiimjako/dejaview.nvim](https://github.com/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/stars/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/last-commit/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/commit-activity/y/hiimjako/dejaview.nvim)
+- [chikko80/better-review.nvim](https://github.com/chikko80/better-review.nvim) ![](https://img.shields.io/github/stars/chikko80/better-review.nvim) ![](https://img.shields.io/github/last-commit/chikko80/better-review.nvim) ![](https://img.shields.io/github/commit-activity/y/chikko80/better-review.nvim)
 
 ### git rebase
 

@@ -98,6 +98,7 @@
 - [tjdevries/nlua.nvim](https://github.com/tjdevries/nlua.nvim) ![](https://img.shields.io/github/stars/tjdevries/nlua.nvim) ![](https://img.shields.io/github/last-commit/tjdevries/nlua.nvim) ![](https://img.shields.io/github/commit-activity/y/tjdevries/nlua.nvim)
 - [cosmicbuffalo/maintainer.nvim](https://github.com/cosmicbuffalo/maintainer.nvim) ![](https://img.shields.io/github/stars/cosmicbuffalo/maintainer.nvim) ![](https://img.shields.io/github/last-commit/cosmicbuffalo/maintainer.nvim) ![](https://img.shields.io/github/commit-activity/y/cosmicbuffalo/maintainer.nvim)
 - [jrop/nvelope.nvim](https://github.com/jrop/nvelope.nvim) ![](https://img.shields.io/github/stars/jrop/nvelope.nvim) ![](https://img.shields.io/github/last-commit/jrop/nvelope.nvim) ![](https://img.shields.io/github/commit-activity/y/jrop/nvelope.nvim)
+- [dusk1644/plugin-creator.nvim](https://github.com/dusk1644/plugin-creator.nvim) ![](https://img.shields.io/github/stars/dusk1644/plugin-creator.nvim) ![](https://img.shields.io/github/last-commit/dusk1644/plugin-creator.nvim) ![](https://img.shields.io/github/commit-activity/y/dusk1644/plugin-creator.nvim)
 
 ## Type
 

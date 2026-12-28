@@ -367,6 +367,7 @@
 - [LucasMiguel/nvim-sync-ftp](https://github.com/LucasMiguel/nvim-sync-ftp) ![](https://img.shields.io/github/stars/LucasMiguel/nvim-sync-ftp) ![](https://img.shields.io/github/last-commit/LucasMiguel/nvim-sync-ftp) ![](https://img.shields.io/github/commit-activity/y/LucasMiguel/nvim-sync-ftp)
 - [pl0xi/sftp.nvim](https://github.com/pl0xi/sftp.nvim) ![](https://img.shields.io/github/stars/pl0xi/sftp.nvim) ![](https://img.shields.io/github/last-commit/pl0xi/sftp.nvim) ![](https://img.shields.io/github/commit-activity/y/pl0xi/sftp.nvim)
 - [blowhunter/astra.nvim](https://github.com/blowhunter/astra.nvim) ![](https://img.shields.io/github/stars/blowhunter/astra.nvim) ![](https://img.shields.io/github/last-commit/blowhunter/astra.nvim) ![](https://img.shields.io/github/commit-activity/y/blowhunter/astra.nvim)
+- [lee-jun-seng/sftp-sync.nvim](https://github.com/lee-jun-seng/sftp-sync.nvim) ![](https://img.shields.io/github/stars/lee-jun-seng/sftp-sync.nvim) ![](https://img.shields.io/github/last-commit/lee-jun-seng/sftp-sync.nvim) ![](https://img.shields.io/github/commit-activity/y/lee-jun-seng/sftp-sync.nvim)
 
 #### rsync
 

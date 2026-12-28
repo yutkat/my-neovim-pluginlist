@@ -1102,6 +1102,8 @@
 - [oscrlet/agent.nvim](https://github.com/oscrlet/agent.nvim) ![](https://img.shields.io/github/stars/oscrlet/agent.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/agent.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/agent.nvim)
 - [kerry-berri/orca.nvim](https://github.com/kerry-berri/orca.nvim) ![](https://img.shields.io/github/stars/kerry-berri/orca.nvim) ![](https://img.shields.io/github/last-commit/kerry-berri/orca.nvim) ![](https://img.shields.io/github/commit-activity/y/kerry-berri/orca.nvim)
 - [dusk1644/agent-powers.nvim](https://github.com/dusk1644/agent-powers.nvim) ![](https://img.shields.io/github/stars/dusk1644/agent-powers.nvim) ![](https://img.shields.io/github/last-commit/dusk1644/agent-powers.nvim) ![](https://img.shields.io/github/commit-activity/y/dusk1644/agent-powers.nvim)
+- [luukhoahoc/abnormal.nvim](https://github.com/luukhoahoc/abnormal.nvim) ![](https://img.shields.io/github/stars/luukhoahoc/abnormal.nvim) ![](https://img.shields.io/github/last-commit/luukhoahoc/abnormal.nvim) ![](https://img.shields.io/github/commit-activity/y/luukhoahoc/abnormal.nvim)
+- [steamedeo/vai.nvim](https://github.com/steamedeo/vai.nvim) ![](https://img.shields.io/github/stars/steamedeo/vai.nvim) ![](https://img.shields.io/github/last-commit/steamedeo/vai.nvim) ![](https://img.shields.io/github/commit-activity/y/steamedeo/vai.nvim)
 
 ### AGENTS.md
 
@@ -1399,6 +1401,7 @@
   - [double12gzh/cc-workspace.nvim](https://github.com/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/stars/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/last-commit/double12gzh/cc-workspace.nvim) ![](https://img.shields.io/github/commit-activity/y/double12gzh/cc-workspace.nvim)
   - [zhliau/codecompanion-notify.nvim](https://github.com/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/stars/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/last-commit/zhliau/codecompanion-notify.nvim) ![](https://img.shields.io/github/commit-activity/y/zhliau/codecompanion-notify.nvim)
   - [yongLivelo/codecompanion-agents.nvim](https://github.com/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/stars/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/last-commit/yongLivelo/codecompanion-agents.nvim) ![](https://img.shields.io/github/commit-activity/y/yongLivelo/codecompanion-agents.nvim)
+  - [sparkray-ai/codecompanion-sparkray.nvim](https://github.com/sparkray-ai/codecompanion-sparkray.nvim) ![](https://img.shields.io/github/stars/sparkray-ai/codecompanion-sparkray.nvim) ![](https://img.shields.io/github/last-commit/sparkray-ai/codecompanion-sparkray.nvim) ![](https://img.shields.io/github/commit-activity/y/sparkray-ai/codecompanion-sparkray.nvim)
 
 ### Adapters
 
@@ -1518,6 +1521,7 @@
 - [brbrr/bailiff.nvim](https://github.com/brbrr/bailiff.nvim) ![](https://img.shields.io/github/stars/brbrr/bailiff.nvim) ![](https://img.shields.io/github/last-commit/brbrr/bailiff.nvim) ![](https://img.shields.io/github/commit-activity/y/brbrr/bailiff.nvim)
 - [ruicsh/debrief.nvim](https://github.com/ruicsh/debrief.nvim) ![](https://img.shields.io/github/stars/ruicsh/debrief.nvim) ![](https://img.shields.io/github/last-commit/ruicsh/debrief.nvim) ![](https://img.shields.io/github/commit-activity/y/ruicsh/debrief.nvim)
 - [ericsonj/newcode.nvim](https://github.com/ericsonj/newcode.nvim) ![](https://img.shields.io/github/stars/ericsonj/newcode.nvim) ![](https://img.shields.io/github/last-commit/ericsonj/newcode.nvim) ![](https://img.shields.io/github/commit-activity/y/ericsonj/newcode.nvim)
+- [debdutdeb/review-mcp.nvim](https://github.com/debdutdeb/review-mcp.nvim) ![](https://img.shields.io/github/stars/debdutdeb/review-mcp.nvim) ![](https://img.shields.io/github/last-commit/debdutdeb/review-mcp.nvim) ![](https://img.shields.io/github/commit-activity/y/debdutdeb/review-mcp.nvim)
 
 ### Crit
 
