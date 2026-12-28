@@ -1661,7 +1661,6 @@
 ## RAG
 
 - [tjdevries/riches.nvim](https://github.com/tjdevries/riches.nvim) ![](https://img.shields.io/github/stars/tjdevries/riches.nvim) ![](https://img.shields.io/github/last-commit/tjdevries/riches.nvim) ![](https://img.shields.io/github/commit-activity/y/tjdevries/riches.nvim)
-- [reh3376/mdemg.nvim](https://github.com/reh3376/mdemg.nvim) ![](https://img.shields.io/github/stars/reh3376/mdemg.nvim) ![](https://img.shields.io/github/last-commit/reh3376/mdemg.nvim) ![](https://img.shields.io/github/commit-activity/y/reh3376/mdemg.nvim)
 - [manojmallick/sigmap.nvim](https://github.com/manojmallick/sigmap.nvim) ![](https://img.shields.io/github/stars/manojmallick/sigmap.nvim) ![](https://img.shields.io/github/last-commit/manojmallick/sigmap.nvim) ![](https://img.shields.io/github/commit-activity/y/manojmallick/sigmap.nvim)
 - [wingitman/lup.nvim](https://github.com/wingitman/lup.nvim) ![](https://img.shields.io/github/stars/wingitman/lup.nvim) ![](https://img.shields.io/github/last-commit/wingitman/lup.nvim) ![](https://img.shields.io/github/commit-activity/y/wingitman/lup.nvim)
 
