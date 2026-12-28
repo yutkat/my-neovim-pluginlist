@@ -402,6 +402,7 @@
 ### Surge
 ### Structured data
 ### MaaFramework
+### Caravel
 
 # convert.md
 ## Convert
@@ -683,6 +684,7 @@
 ### Clausewitz
 ### Quest Soft Player (QSP)
 ### Dagor
+### Nekomata
 
 # game.md
 ## Game
@@ -1415,6 +1417,7 @@
 #### Blood
 #### Shiki
 #### Kurz
+#### ViewSpec
 ## Competitive programming
 ### ACMOJ
 ### Codeforces

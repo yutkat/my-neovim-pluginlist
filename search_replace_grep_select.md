@@ -301,6 +301,7 @@
 - [xXAbieGamingXx/myrg.nvim](https://github.com/xXAbieGamingXx/myrg.nvim) ![](https://img.shields.io/github/stars/xXAbieGamingXx/myrg.nvim) ![](https://img.shields.io/github/last-commit/xXAbieGamingXx/myrg.nvim) ![](https://img.shields.io/github/commit-activity/y/xXAbieGamingXx/myrg.nvim)
 - [bash-mobarmeg/rgx.nvim](https://github.com/bash-mobarmeg/rgx.nvim) ![](https://img.shields.io/github/stars/bash-mobarmeg/rgx.nvim) ![](https://img.shields.io/github/last-commit/bash-mobarmeg/rgx.nvim) ![](https://img.shields.io/github/commit-activity/y/bash-mobarmeg/rgx.nvim)
 - [lfreixial/better-fzf.nvim](https://github.com/lfreixial/better-fzf.nvim) ![](https://img.shields.io/github/stars/lfreixial/better-fzf.nvim) ![](https://img.shields.io/github/last-commit/lfreixial/better-fzf.nvim) ![](https://img.shields.io/github/commit-activity/y/lfreixial/better-fzf.nvim)
+- [bryanmcnulty/nvim-rga](https://github.com/bryanmcnulty/nvim-rga) ![](https://img.shields.io/github/stars/bryanmcnulty/nvim-rga) ![](https://img.shields.io/github/last-commit/bryanmcnulty/nvim-rga) ![](https://img.shields.io/github/commit-activity/y/bryanmcnulty/nvim-rga)
 
 ## Select
 
@@ -357,6 +358,7 @@
 - [iamcheyan/multicursor-line.nvim](https://github.com/iamcheyan/multicursor-line.nvim) ![](https://img.shields.io/github/stars/iamcheyan/multicursor-line.nvim) ![](https://img.shields.io/github/last-commit/iamcheyan/multicursor-line.nvim) ![](https://img.shields.io/github/commit-activity/y/iamcheyan/multicursor-line.nvim)
 - [noppGithub/nvim-multi-cursors-vsc](https://github.com/noppGithub/nvim-multi-cursors-vsc) ![](https://img.shields.io/github/stars/noppGithub/nvim-multi-cursors-vsc) ![](https://img.shields.io/github/last-commit/noppGithub/nvim-multi-cursors-vsc) ![](https://img.shields.io/github/commit-activity/y/noppGithub/nvim-multi-cursors-vsc)
 - [neur1n/mcursor.nvim](https://github.com/neur1n/mcursor.nvim) ![](https://img.shields.io/github/stars/neur1n/mcursor.nvim) ![](https://img.shields.io/github/last-commit/neur1n/mcursor.nvim) ![](https://img.shields.io/github/commit-activity/y/neur1n/mcursor.nvim)
+- [l4zygreed/lazy-multicursor.nvim](https://github.com/l4zygreed/lazy-multicursor.nvim) ![](https://img.shields.io/github/stars/l4zygreed/lazy-multicursor.nvim) ![](https://img.shields.io/github/last-commit/l4zygreed/lazy-multicursor.nvim) ![](https://img.shields.io/github/commit-activity/y/l4zygreed/lazy-multicursor.nvim)
 
 ### Incremental selection
 

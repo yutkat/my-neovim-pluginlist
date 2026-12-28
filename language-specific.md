@@ -266,6 +266,7 @@
     - [Blood](#blood)
     - [Shiki](#shiki)
     - [Kurz](#kurz)
+    - [ViewSpec](#viewspec)
 - [Competitive programming](#competitive-programming)
   - [ACMOJ](#acmoj)
   - [Codeforces](#codeforces)
@@ -1493,6 +1494,10 @@
 #### Kurz
 
 - [kurz-lang/kurz.nvim](https://github.com/kurz-lang/kurz.nvim) ![](https://img.shields.io/github/stars/kurz-lang/kurz.nvim) ![](https://img.shields.io/github/last-commit/kurz-lang/kurz.nvim) ![](https://img.shields.io/github/commit-activity/y/kurz-lang/kurz.nvim)
+
+#### ViewSpec
+
+- [viewspec/viewspec.nvim](https://github.com/viewspec/viewspec.nvim) ![](https://img.shields.io/github/stars/viewspec/viewspec.nvim) ![](https://img.shields.io/github/last-commit/viewspec/viewspec.nvim) ![](https://img.shields.io/github/commit-activity/y/viewspec/viewspec.nvim)
 
 ## Competitive programming
 

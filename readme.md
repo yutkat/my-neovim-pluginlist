@@ -307,6 +307,7 @@
 - [tar80/matchwith.nvim](https://github.com/tar80/matchwith.nvim) ![](https://img.shields.io/github/stars/tar80/matchwith.nvim) ![](https://img.shields.io/github/last-commit/tar80/matchwith.nvim) ![](https://img.shields.io/github/commit-activity/y/tar80/matchwith.nvim)
 - [jugarpeupv/visual-match-paren.nvim](https://github.com/jugarpeupv/visual-match-paren.nvim) ![](https://img.shields.io/github/stars/jugarpeupv/visual-match-paren.nvim) ![](https://img.shields.io/github/last-commit/jugarpeupv/visual-match-paren.nvim) ![](https://img.shields.io/github/commit-activity/y/jugarpeupv/visual-match-paren.nvim)
 - [litao91/nvim-matchup-rs](https://github.com/litao91/nvim-matchup-rs) ![](https://img.shields.io/github/stars/litao91/nvim-matchup-rs) ![](https://img.shields.io/github/last-commit/litao91/nvim-matchup-rs) ![](https://img.shields.io/github/commit-activity/y/litao91/nvim-matchup-rs)
+- [pedrohgmacedo/matchup.nvim](https://github.com/pedrohgmacedo/matchup.nvim) ![](https://img.shields.io/github/stars/pedrohgmacedo/matchup.nvim) ![](https://img.shields.io/github/last-commit/pedrohgmacedo/matchup.nvim) ![](https://img.shields.io/github/commit-activity/y/pedrohgmacedo/matchup.nvim)
 
 ### matchadd
 

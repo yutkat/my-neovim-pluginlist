@@ -217,6 +217,7 @@
 - [nocrowshere/nvim-note-manager](https://github.com/nocrowshere/nvim-note-manager) ![](https://img.shields.io/github/stars/nocrowshere/nvim-note-manager) ![](https://img.shields.io/github/last-commit/nocrowshere/nvim-note-manager) ![](https://img.shields.io/github/commit-activity/y/nocrowshere/nvim-note-manager)
 - [greylocklabs/jot.nvim](https://github.com/greylocklabs/jot.nvim) ![](https://img.shields.io/github/stars/greylocklabs/jot.nvim) ![](https://img.shields.io/github/last-commit/greylocklabs/jot.nvim) ![](https://img.shields.io/github/commit-activity/y/greylocklabs/jot.nvim)
 - [subhamsaha1997/worknotes.nvim](https://github.com/subhamsaha1997/worknotes.nvim) ![](https://img.shields.io/github/stars/subhamsaha1997/worknotes.nvim) ![](https://img.shields.io/github/last-commit/subhamsaha1997/worknotes.nvim) ![](https://img.shields.io/github/commit-activity/y/subhamsaha1997/worknotes.nvim)
+- [yujiqo/bloknot.nvim](https://github.com/yujiqo/bloknot.nvim) ![](https://img.shields.io/github/stars/yujiqo/bloknot.nvim) ![](https://img.shields.io/github/last-commit/yujiqo/bloknot.nvim) ![](https://img.shields.io/github/commit-activity/y/yujiqo/bloknot.nvim)
 
 ### Journal
 

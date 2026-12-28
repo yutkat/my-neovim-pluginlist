@@ -19,6 +19,7 @@
   - [Clausewitz](#clausewitz)
   - [Quest Soft Player (QSP)](#quest-soft-player-qsp)
   - [Dagor](#dagor)
+  - [Nekomata](#nekomata)
 
 <!-- tocstop -->
 
@@ -144,3 +145,7 @@
 ### Dagor
 
 - [szvyagin-gj/dagor.nvim](https://github.com/szvyagin-gj/dagor.nvim) ![](https://img.shields.io/github/stars/szvyagin-gj/dagor.nvim) ![](https://img.shields.io/github/last-commit/szvyagin-gj/dagor.nvim) ![](https://img.shields.io/github/commit-activity/y/szvyagin-gj/dagor.nvim)
+
+### Nekomata
+
+- [nekomata-engine/nekomata.nvim](https://github.com/nekomata-engine/nekomata.nvim) ![](https://img.shields.io/github/stars/nekomata-engine/nekomata.nvim) ![](https://img.shields.io/github/last-commit/nekomata-engine/nekomata.nvim) ![](https://img.shields.io/github/commit-activity/y/nekomata-engine/nekomata.nvim)

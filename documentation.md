@@ -144,6 +144,7 @@
 - [simplesaurus/simplesaurus.nvim](https://github.com/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/stars/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/last-commit/simplesaurus/simplesaurus.nvim) ![](https://img.shields.io/github/commit-activity/y/simplesaurus/simplesaurus.nvim)
 - [pyxyzc/mochimarkdown.nvim](https://github.com/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/stars/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/last-commit/pyxyzc/mochimarkdown.nvim) ![](https://img.shields.io/github/commit-activity/y/pyxyzc/mochimarkdown.nvim)
 - [weihyo/mdlive.nvim](https://github.com/weihyo/mdlive.nvim) ![](https://img.shields.io/github/stars/weihyo/mdlive.nvim) ![](https://img.shields.io/github/last-commit/weihyo/mdlive.nvim) ![](https://img.shields.io/github/commit-activity/y/weihyo/mdlive.nvim)
+- [religiosa1/mdorg.nvim](https://github.com/religiosa1/mdorg.nvim) ![](https://img.shields.io/github/stars/religiosa1/mdorg.nvim) ![](https://img.shields.io/github/last-commit/religiosa1/mdorg.nvim) ![](https://img.shields.io/github/commit-activity/y/religiosa1/mdorg.nvim)
 
 #### Markdown link
 
