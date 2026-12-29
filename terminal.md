@@ -138,6 +138,7 @@
 - [efex50/termmouse.nvim](https://github.com/efex50/termmouse.nvim) ![](https://img.shields.io/github/stars/efex50/termmouse.nvim) ![](https://img.shields.io/github/last-commit/efex50/termmouse.nvim) ![](https://img.shields.io/github/commit-activity/y/efex50/termmouse.nvim)
 - [pradhyu/super-terminal.nvim](https://github.com/pradhyu/super-terminal.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-terminal.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-terminal.nvim)
 - [NasriAnis/termdeck.nvim](https://github.com/NasriAnis/termdeck.nvim) ![](https://img.shields.io/github/stars/NasriAnis/termdeck.nvim) ![](https://img.shields.io/github/last-commit/NasriAnis/termdeck.nvim) ![](https://img.shields.io/github/commit-activity/y/NasriAnis/termdeck.nvim)
+- [maxmx03/terminal.nvim](https://github.com/maxmx03/terminal.nvim) ![](https://img.shields.io/github/stars/maxmx03/terminal.nvim) ![](https://img.shields.io/github/last-commit/maxmx03/terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/maxmx03/terminal.nvim)
 
 ### Open
 
