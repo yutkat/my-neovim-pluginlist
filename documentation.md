@@ -595,6 +595,7 @@
 - [ducharmemp/straps-render.nvim](https://github.com/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/stars/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/last-commit/ducharmemp/straps-render.nvim) ![](https://img.shields.io/github/commit-activity/y/ducharmemp/straps-render.nvim)
 - [imhimansu28/mdlens.nvim](https://github.com/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/stars/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/last-commit/imhimansu28/mdlens.nvim) ![](https://img.shields.io/github/commit-activity/y/imhimansu28/mdlens.nvim)
 - [tuunit/nvim-markdown-viewer](https://github.com/tuunit/nvim-markdown-viewer) ![](https://img.shields.io/github/stars/tuunit/nvim-markdown-viewer) ![](https://img.shields.io/github/last-commit/tuunit/nvim-markdown-viewer) ![](https://img.shields.io/github/commit-activity/y/tuunit/nvim-markdown-viewer)
+- [jas0xf/typora.nvim](https://github.com/jas0xf/typora.nvim) ![](https://img.shields.io/github/stars/jas0xf/typora.nvim) ![](https://img.shields.io/github/last-commit/jas0xf/typora.nvim) ![](https://img.shields.io/github/commit-activity/y/jas0xf/typora.nvim)
 
 #### Markdown graph
 
@@ -888,6 +889,7 @@
 - [Jacky-Lzx/tex-tools.nvim](https://github.com/Jacky-Lzx/tex-tools.nvim) ![](https://img.shields.io/github/stars/Jacky-Lzx/tex-tools.nvim) ![](https://img.shields.io/github/last-commit/Jacky-Lzx/tex-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/Jacky-Lzx/tex-tools.nvim)
 - [gary73342/latex-symbols.nvim](https://github.com/gary73342/latex-symbols.nvim) ![](https://img.shields.io/github/stars/gary73342/latex-symbols.nvim) ![](https://img.shields.io/github/last-commit/gary73342/latex-symbols.nvim) ![](https://img.shields.io/github/commit-activity/y/gary73342/latex-symbols.nvim)
 - [Shallow-Seek/writetex.nvim](https://github.com/Shallow-Seek/writetex.nvim) ![](https://img.shields.io/github/stars/Shallow-Seek/writetex.nvim) ![](https://img.shields.io/github/last-commit/Shallow-Seek/writetex.nvim) ![](https://img.shields.io/github/commit-activity/y/Shallow-Seek/writetex.nvim)
+- [ice345/math-conceal.nvim](https://github.com/ice345/math-conceal.nvim) ![](https://img.shields.io/github/stars/ice345/math-conceal.nvim) ![](https://img.shields.io/github/last-commit/ice345/math-conceal.nvim) ![](https://img.shields.io/github/commit-activity/y/ice345/math-conceal.nvim)
 
 #### Preview
 

@@ -1327,6 +1327,7 @@
 #### GenAIScript
 #### Jule
 #### Gren
+#### GLSL
 #### Solidity
 #### Soluna
 #### Huff

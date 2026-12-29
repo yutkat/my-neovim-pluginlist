@@ -209,6 +209,7 @@
 - [huayue5201/exec-flow.nvim](https://github.com/huayue5201/exec-flow.nvim) ![](https://img.shields.io/github/stars/huayue5201/exec-flow.nvim) ![](https://img.shields.io/github/last-commit/huayue5201/exec-flow.nvim) ![](https://img.shields.io/github/commit-activity/y/huayue5201/exec-flow.nvim)
 - [pushtov/jetmarks.nvim](https://github.com/pushtov/jetmarks.nvim) ![](https://img.shields.io/github/stars/pushtov/jetmarks.nvim) ![](https://img.shields.io/github/last-commit/pushtov/jetmarks.nvim) ![](https://img.shields.io/github/commit-activity/y/pushtov/jetmarks.nvim)
 - [superarsenic/shackle.nvim](https://github.com/superarsenic/shackle.nvim) ![](https://img.shields.io/github/stars/superarsenic/shackle.nvim) ![](https://img.shields.io/github/last-commit/superarsenic/shackle.nvim) ![](https://img.shields.io/github/commit-activity/y/superarsenic/shackle.nvim)
+- [null-sh-hunter/nvim-mark-sync](https://github.com/null-sh-hunter/nvim-mark-sync) ![](https://img.shields.io/github/stars/null-sh-hunter/nvim-mark-sync) ![](https://img.shields.io/github/last-commit/null-sh-hunter/nvim-mark-sync) ![](https://img.shields.io/github/commit-activity/y/null-sh-hunter/nvim-mark-sync)
 
 ### etc
 

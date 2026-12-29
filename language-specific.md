@@ -176,6 +176,7 @@
     - [GenAIScript](#genaiscript)
     - [Jule](#jule)
     - [Gren](#gren)
+    - [GLSL](#glsl)
     - [Solidity](#solidity)
     - [Soluna](#soluna)
     - [Huff](#huff)
@@ -1132,6 +1133,10 @@
 
 - [MaeBrooks/nvim-gren](https://github.com/MaeBrooks/nvim-gren) ![](https://img.shields.io/github/stars/MaeBrooks/nvim-gren) ![](https://img.shields.io/github/last-commit/MaeBrooks/nvim-gren) ![](https://img.shields.io/github/commit-activity/y/MaeBrooks/nvim-gren)
 
+#### GLSL
+
+- [NBT22/nvim-glsl](https://github.com/NBT22/nvim-glsl) ![](https://img.shields.io/github/stars/NBT22/nvim-glsl) ![](https://img.shields.io/github/last-commit/NBT22/nvim-glsl) ![](https://img.shields.io/github/commit-activity/y/NBT22/nvim-glsl)
+
 #### Solidity
 
 - [dmpierre/natspec.nvim](https://github.com/dmpierre/natspec.nvim) ![](https://img.shields.io/github/stars/dmpierre/natspec.nvim) ![](https://img.shields.io/github/last-commit/dmpierre/natspec.nvim) ![](https://img.shields.io/github/commit-activity/y/dmpierre/natspec.nvim)
@@ -1486,6 +1491,7 @@
 #### Blood
 
 - [shime/blood.nvim](https://github.com/shime/blood.nvim) ![](https://img.shields.io/github/stars/shime/blood.nvim) ![](https://img.shields.io/github/last-commit/shime/blood.nvim) ![](https://img.shields.io/github/commit-activity/y/shime/blood.nvim)
+- [bteixeira691/blood.nvim](https://github.com/bteixeira691/blood.nvim) ![](https://img.shields.io/github/stars/bteixeira691/blood.nvim) ![](https://img.shields.io/github/last-commit/bteixeira691/blood.nvim) ![](https://img.shields.io/github/commit-activity/y/bteixeira691/blood.nvim)
 
 #### Shiki
 
