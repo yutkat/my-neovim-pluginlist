@@ -112,6 +112,7 @@
 - [FerdiMeijer/telescope-projects.nvim](https://github.com/FerdiMeijer/telescope-projects.nvim) ![](https://img.shields.io/github/stars/FerdiMeijer/telescope-projects.nvim) ![](https://img.shields.io/github/last-commit/FerdiMeijer/telescope-projects.nvim) ![](https://img.shields.io/github/commit-activity/y/FerdiMeijer/telescope-projects.nvim)
 - [Aethar01/cdp.nvim](https://github.com/Aethar01/cdp.nvim) ![](https://img.shields.io/github/stars/Aethar01/cdp.nvim) ![](https://img.shields.io/github/last-commit/Aethar01/cdp.nvim) ![](https://img.shields.io/github/commit-activity/y/Aethar01/cdp.nvim)
 - [CRY-TeX/project-manager.nvim](https://github.com/CRY-TeX/project-manager.nvim) ![](https://img.shields.io/github/stars/CRY-TeX/project-manager.nvim) ![](https://img.shields.io/github/last-commit/CRY-TeX/project-manager.nvim) ![](https://img.shields.io/github/commit-activity/y/CRY-TeX/project-manager.nvim)
+- [13janderson/nvim-workspaces](https://github.com/13janderson/nvim-workspaces) ![](https://img.shields.io/github/stars/13janderson/nvim-workspaces) ![](https://img.shields.io/github/last-commit/13janderson/nvim-workspaces) ![](https://img.shields.io/github/commit-activity/y/13janderson/nvim-workspaces)
 
 ### Project Root Detector
 

@@ -1104,6 +1104,9 @@
 - [dusk1644/agent-powers.nvim](https://github.com/dusk1644/agent-powers.nvim) ![](https://img.shields.io/github/stars/dusk1644/agent-powers.nvim) ![](https://img.shields.io/github/last-commit/dusk1644/agent-powers.nvim) ![](https://img.shields.io/github/commit-activity/y/dusk1644/agent-powers.nvim)
 - [luukhoahoc/abnormal.nvim](https://github.com/luukhoahoc/abnormal.nvim) ![](https://img.shields.io/github/stars/luukhoahoc/abnormal.nvim) ![](https://img.shields.io/github/last-commit/luukhoahoc/abnormal.nvim) ![](https://img.shields.io/github/commit-activity/y/luukhoahoc/abnormal.nvim)
 - [steamedeo/vai.nvim](https://github.com/steamedeo/vai.nvim) ![](https://img.shields.io/github/stars/steamedeo/vai.nvim) ![](https://img.shields.io/github/last-commit/steamedeo/vai.nvim) ![](https://img.shields.io/github/commit-activity/y/steamedeo/vai.nvim)
+- [ak127a/neoagent.nvim](https://github.com/ak127a/neoagent.nvim) ![](https://img.shields.io/github/stars/ak127a/neoagent.nvim) ![](https://img.shields.io/github/last-commit/ak127a/neoagent.nvim) ![](https://img.shields.io/github/commit-activity/y/ak127a/neoagent.nvim)
+- [ethze/spectate.nvim](https://github.com/ethze/spectate.nvim) ![](https://img.shields.io/github/stars/ethze/spectate.nvim) ![](https://img.shields.io/github/last-commit/ethze/spectate.nvim) ![](https://img.shields.io/github/commit-activity/y/ethze/spectate.nvim)
+- [saghen/otto-remote.nvim](https://github.com/saghen/otto-remote.nvim) ![](https://img.shields.io/github/stars/saghen/otto-remote.nvim) ![](https://img.shields.io/github/last-commit/saghen/otto-remote.nvim) ![](https://img.shields.io/github/commit-activity/y/saghen/otto-remote.nvim)
 
 ### AGENTS.md
 
@@ -1563,6 +1566,7 @@
 - [fabioaraujo121/pair.nvim](https://github.com/fabioaraujo121/pair.nvim) ![](https://img.shields.io/github/stars/fabioaraujo121/pair.nvim) ![](https://img.shields.io/github/last-commit/fabioaraujo121/pair.nvim) ![](https://img.shields.io/github/commit-activity/y/fabioaraujo121/pair.nvim)
 - [danecwalker/pear.nvim](https://github.com/danecwalker/pear.nvim) ![](https://img.shields.io/github/stars/danecwalker/pear.nvim) ![](https://img.shields.io/github/last-commit/danecwalker/pear.nvim) ![](https://img.shields.io/github/commit-activity/y/danecwalker/pear.nvim)
 - [ksysoev/duet.nvim](https://github.com/ksysoev/duet.nvim) ![](https://img.shields.io/github/stars/ksysoev/duet.nvim) ![](https://img.shields.io/github/last-commit/ksysoev/duet.nvim) ![](https://img.shields.io/github/commit-activity/y/ksysoev/duet.nvim)
+- [tyrellcurry/sherpa.nvim](https://github.com/tyrellcurry/sherpa.nvim) ![](https://img.shields.io/github/stars/tyrellcurry/sherpa.nvim) ![](https://img.shields.io/github/last-commit/tyrellcurry/sherpa.nvim) ![](https://img.shields.io/github/commit-activity/y/tyrellcurry/sherpa.nvim)
 
 ## Token Count
 
