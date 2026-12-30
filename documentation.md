@@ -1059,6 +1059,7 @@
 
 - [justmytwospence/quire.nvim](https://github.com/justmytwospence/quire.nvim) ![](https://img.shields.io/github/stars/justmytwospence/quire.nvim) ![](https://img.shields.io/github/last-commit/justmytwospence/quire.nvim) ![](https://img.shields.io/github/commit-activity/y/justmytwospence/quire.nvim)
 - [MikeClintonAI/zeroshot.nvim](https://github.com/MikeClintonAI/zeroshot.nvim) ![](https://img.shields.io/github/stars/MikeClintonAI/zeroshot.nvim) ![](https://img.shields.io/github/last-commit/MikeClintonAI/zeroshot.nvim) ![](https://img.shields.io/github/commit-activity/y/MikeClintonAI/zeroshot.nvim)
+- [Roblezno/nvim-papermode](https://github.com/Roblezno/nvim-papermode) ![](https://img.shields.io/github/stars/Roblezno/nvim-papermode) ![](https://img.shields.io/github/last-commit/Roblezno/nvim-papermode) ![](https://img.shields.io/github/commit-activity/y/Roblezno/nvim-papermode)
 
 ## Code documentaion
 

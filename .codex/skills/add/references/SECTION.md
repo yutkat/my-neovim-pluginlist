@@ -1165,6 +1165,7 @@
 #### COSMOS
 #### Oryn
 #### SudoLang
+#### Solv
 #### C
 ##### Compile
 ###### Roslyn

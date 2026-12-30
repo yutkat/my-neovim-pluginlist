@@ -603,6 +603,7 @@
 
 - [jaklimoff/github-actions.nvim](https://github.com/jaklimoff/github-actions.nvim) ![](https://img.shields.io/github/stars/jaklimoff/github-actions.nvim) ![](https://img.shields.io/github/last-commit/jaklimoff/github-actions.nvim) ![](https://img.shields.io/github/commit-activity/y/jaklimoff/github-actions.nvim)
 - [skanehira/github-actions.nvim](https://github.com/skanehira/github-actions.nvim) ![](https://img.shields.io/github/stars/skanehira/github-actions.nvim) ![](https://img.shields.io/github/last-commit/skanehira/github-actions.nvim) ![](https://img.shields.io/github/commit-activity/y/skanehira/github-actions.nvim)
+- [dsoftwareinc/gh-actions-manager.nvim](https://github.com/dsoftwareinc/gh-actions-manager.nvim) ![](https://img.shields.io/github/stars/dsoftwareinc/gh-actions-manager.nvim) ![](https://img.shields.io/github/last-commit/dsoftwareinc/gh-actions-manager.nvim) ![](https://img.shields.io/github/commit-activity/y/dsoftwareinc/gh-actions-manager.nvim)
 
 ### Nx
 

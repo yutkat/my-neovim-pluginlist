@@ -142,6 +142,7 @@
 - [pleskunov/prose-focus.nvim](https://github.com/pleskunov/prose-focus.nvim) ![](https://img.shields.io/github/stars/pleskunov/prose-focus.nvim) ![](https://img.shields.io/github/last-commit/pleskunov/prose-focus.nvim) ![](https://img.shields.io/github/commit-activity/y/pleskunov/prose-focus.nvim)
 - [adiprnm/zenwrite.nvim](https://github.com/adiprnm/zenwrite.nvim) ![](https://img.shields.io/github/stars/adiprnm/zenwrite.nvim) ![](https://img.shields.io/github/last-commit/adiprnm/zenwrite.nvim) ![](https://img.shields.io/github/commit-activity/y/adiprnm/zenwrite.nvim)
 - [JustBarnt/throughline.nvim](https://github.com/JustBarnt/throughline.nvim) ![](https://img.shields.io/github/stars/JustBarnt/throughline.nvim) ![](https://img.shields.io/github/last-commit/JustBarnt/throughline.nvim) ![](https://img.shields.io/github/commit-activity/y/JustBarnt/throughline.nvim)
+- [andynu/solo.nvim](https://github.com/andynu/solo.nvim) ![](https://img.shields.io/github/stars/andynu/solo.nvim) ![](https://img.shields.io/github/last-commit/andynu/solo.nvim) ![](https://img.shields.io/github/commit-activity/y/andynu/solo.nvim)
 
 ## Random Selection
 
