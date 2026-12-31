@@ -111,7 +111,6 @@
 
 ### Compile
 
-- [Lairizzle/jrun.nvim](https://github.com/Lairizzle/jrun.nvim) ![](https://img.shields.io/github/stars/Lairizzle/jrun.nvim) ![](https://img.shields.io/github/last-commit/Lairizzle/jrun.nvim) ![](https://img.shields.io/github/commit-activity/y/Lairizzle/jrun.nvim)
 - [Ronxvier/mocha.nvim](https://github.com/Ronxvier/mocha.nvim) ![](https://img.shields.io/github/stars/Ronxvier/mocha.nvim) ![](https://img.shields.io/github/last-commit/Ronxvier/mocha.nvim) ![](https://img.shields.io/github/commit-activity/y/Ronxvier/mocha.nvim)
 
 ### jdtls
