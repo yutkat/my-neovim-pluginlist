@@ -305,6 +305,7 @@
 - [zaucy/agy.nvim](https://github.com/zaucy/agy.nvim) ![](https://img.shields.io/github/stars/zaucy/agy.nvim) ![](https://img.shields.io/github/last-commit/zaucy/agy.nvim) ![](https://img.shields.io/github/commit-activity/y/zaucy/agy.nvim)
 - [LessComplexity/antigravity.nvim](https://github.com/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/stars/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/last-commit/LessComplexity/antigravity.nvim) ![](https://img.shields.io/github/commit-activity/y/LessComplexity/antigravity.nvim)
 - [Garfield247/agy.nvim](https://github.com/Garfield247/agy.nvim) ![](https://img.shields.io/github/stars/Garfield247/agy.nvim) ![](https://img.shields.io/github/last-commit/Garfield247/agy.nvim) ![](https://img.shields.io/github/commit-activity/y/Garfield247/agy.nvim)
+- [Andy1686/antigravity.nvim](https://github.com/Andy1686/antigravity.nvim) ![](https://img.shields.io/github/stars/Andy1686/antigravity.nvim) ![](https://img.shields.io/github/last-commit/Andy1686/antigravity.nvim) ![](https://img.shields.io/github/commit-activity/y/Andy1686/antigravity.nvim)
 
 ### Grok
 
@@ -869,6 +870,7 @@
 - [JavierMatasPose/nvim-pose](https://github.com/JavierMatasPose/nvim-pose) ![](https://img.shields.io/github/stars/JavierMatasPose/nvim-pose) ![](https://img.shields.io/github/last-commit/JavierMatasPose/nvim-pose) ![](https://img.shields.io/github/commit-activity/y/JavierMatasPose/nvim-pose)
 - [overflow/fs-review.nvim](https://github.com/overflow/fs-review.nvim) ![](https://img.shields.io/github/stars/overflow/fs-review.nvim) ![](https://img.shields.io/github/last-commit/overflow/fs-review.nvim) ![](https://img.shields.io/github/commit-activity/y/overflow/fs-review.nvim)
 - [fuyuz/opencode-peek.nvim](https://github.com/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/stars/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/last-commit/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/commit-activity/y/fuyuz/opencode-peek.nvim)
+- [jdevries3133/oc-snack.nvim](https://github.com/jdevries3133/oc-snack.nvim) ![](https://img.shields.io/github/stars/jdevries3133/oc-snack.nvim) ![](https://img.shields.io/github/last-commit/jdevries3133/oc-snack.nvim) ![](https://img.shields.io/github/commit-activity/y/jdevries3133/oc-snack.nvim)
 
 ### Alma
 
@@ -1107,6 +1109,7 @@
 - [ak127a/neoagent.nvim](https://github.com/ak127a/neoagent.nvim) ![](https://img.shields.io/github/stars/ak127a/neoagent.nvim) ![](https://img.shields.io/github/last-commit/ak127a/neoagent.nvim) ![](https://img.shields.io/github/commit-activity/y/ak127a/neoagent.nvim)
 - [ethze/spectate.nvim](https://github.com/ethze/spectate.nvim) ![](https://img.shields.io/github/stars/ethze/spectate.nvim) ![](https://img.shields.io/github/last-commit/ethze/spectate.nvim) ![](https://img.shields.io/github/commit-activity/y/ethze/spectate.nvim)
 - [saghen/otto-remote.nvim](https://github.com/saghen/otto-remote.nvim) ![](https://img.shields.io/github/stars/saghen/otto-remote.nvim) ![](https://img.shields.io/github/last-commit/saghen/otto-remote.nvim) ![](https://img.shields.io/github/commit-activity/y/saghen/otto-remote.nvim)
+- [cr0rc/nvim-agents](https://github.com/cr0rc/nvim-agents) ![](https://img.shields.io/github/stars/cr0rc/nvim-agents) ![](https://img.shields.io/github/last-commit/cr0rc/nvim-agents) ![](https://img.shields.io/github/commit-activity/y/cr0rc/nvim-agents)
 
 ### AGENTS.md
 
@@ -1567,6 +1570,7 @@
 - [danecwalker/pear.nvim](https://github.com/danecwalker/pear.nvim) ![](https://img.shields.io/github/stars/danecwalker/pear.nvim) ![](https://img.shields.io/github/last-commit/danecwalker/pear.nvim) ![](https://img.shields.io/github/commit-activity/y/danecwalker/pear.nvim)
 - [ksysoev/duet.nvim](https://github.com/ksysoev/duet.nvim) ![](https://img.shields.io/github/stars/ksysoev/duet.nvim) ![](https://img.shields.io/github/last-commit/ksysoev/duet.nvim) ![](https://img.shields.io/github/commit-activity/y/ksysoev/duet.nvim)
 - [tyrellcurry/sherpa.nvim](https://github.com/tyrellcurry/sherpa.nvim) ![](https://img.shields.io/github/stars/tyrellcurry/sherpa.nvim) ![](https://img.shields.io/github/last-commit/tyrellcurry/sherpa.nvim) ![](https://img.shields.io/github/commit-activity/y/tyrellcurry/sherpa.nvim)
+- [JulOuellet/m8.nvim](https://github.com/JulOuellet/m8.nvim) ![](https://img.shields.io/github/stars/JulOuellet/m8.nvim) ![](https://img.shields.io/github/last-commit/JulOuellet/m8.nvim) ![](https://img.shields.io/github/commit-activity/y/JulOuellet/m8.nvim)
 
 ## Token Count
 

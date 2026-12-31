@@ -297,6 +297,7 @@
 - [OikoumE/headtoggle.nvim](https://github.com/OikoumE/headtoggle.nvim) ![](https://img.shields.io/github/stars/OikoumE/headtoggle.nvim) ![](https://img.shields.io/github/last-commit/OikoumE/headtoggle.nvim) ![](https://img.shields.io/github/commit-activity/y/OikoumE/headtoggle.nvim)
 - [Lukas-Fohl/wobble.nvim](https://github.com/Lukas-Fohl/wobble.nvim) ![](https://img.shields.io/github/stars/Lukas-Fohl/wobble.nvim) ![](https://img.shields.io/github/last-commit/Lukas-Fohl/wobble.nvim) ![](https://img.shields.io/github/commit-activity/y/Lukas-Fohl/wobble.nvim)
 - [HollowNumber/lockstep.nvim](https://github.com/HollowNumber/lockstep.nvim) ![](https://img.shields.io/github/stars/HollowNumber/lockstep.nvim) ![](https://img.shields.io/github/last-commit/HollowNumber/lockstep.nvim) ![](https://img.shields.io/github/commit-activity/y/HollowNumber/lockstep.nvim)
+- [CatlordReal/cpp-types.nvim](https://github.com/CatlordReal/cpp-types.nvim) ![](https://img.shields.io/github/stars/CatlordReal/cpp-types.nvim) ![](https://img.shields.io/github/last-commit/CatlordReal/cpp-types.nvim) ![](https://img.shields.io/github/commit-activity/y/CatlordReal/cpp-types.nvim)
 
 #### include
 

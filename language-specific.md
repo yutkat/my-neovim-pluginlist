@@ -14,6 +14,7 @@
     - [COSMOS](#cosmos)
     - [Oryn](#oryn)
     - [SudoLang](#sudolang)
+    - [Solv](#solv)
     - [C](#c)
       - [Compile](#compile)
         - [Roslyn](#roslyn)
@@ -343,6 +344,10 @@
 #### SudoLang
 
 - [brunoti/sudolang.nvim](https://github.com/brunoti/sudolang.nvim) ![](https://img.shields.io/github/stars/brunoti/sudolang.nvim) ![](https://img.shields.io/github/last-commit/brunoti/sudolang.nvim) ![](https://img.shields.io/github/commit-activity/y/brunoti/sudolang.nvim)
+
+#### Solv
+
+- [Goutham-AR/solv.nvim](https://github.com/Goutham-AR/solv.nvim) ![](https://img.shields.io/github/stars/Goutham-AR/solv.nvim) ![](https://img.shields.io/github/last-commit/Goutham-AR/solv.nvim) ![](https://img.shields.io/github/commit-activity/y/Goutham-AR/solv.nvim)
 
 #### C
 
