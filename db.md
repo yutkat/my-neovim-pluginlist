@@ -124,6 +124,7 @@
 - [tea-baron/databased.nvim](https://github.com/tea-baron/databased.nvim) ![](https://img.shields.io/github/stars/tea-baron/databased.nvim) ![](https://img.shields.io/github/last-commit/tea-baron/databased.nvim) ![](https://img.shields.io/github/commit-activity/y/tea-baron/databased.nvim)
 - [ericklima-ca/qaero.nvim](https://github.com/ericklima-ca/qaero.nvim) ![](https://img.shields.io/github/stars/ericklima-ca/qaero.nvim) ![](https://img.shields.io/github/last-commit/ericklima-ca/qaero.nvim) ![](https://img.shields.io/github/commit-activity/y/ericklima-ca/qaero.nvim)
 - [pradhyu/super-sql.nvim](https://github.com/pradhyu/super-sql.nvim) ![](https://img.shields.io/github/stars/pradhyu/super-sql.nvim) ![](https://img.shields.io/github/last-commit/pradhyu/super-sql.nvim) ![](https://img.shields.io/github/commit-activity/y/pradhyu/super-sql.nvim)
+- [thomazmoura/inquerier.nvim](https://github.com/thomazmoura/inquerier.nvim) ![](https://img.shields.io/github/stars/thomazmoura/inquerier.nvim) ![](https://img.shields.io/github/last-commit/thomazmoura/inquerier.nvim) ![](https://img.shields.io/github/commit-activity/y/thomazmoura/inquerier.nvim)
 
 ### PostgreSQL
 

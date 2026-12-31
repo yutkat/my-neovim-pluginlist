@@ -75,6 +75,7 @@
 - [yukimemi/kiri.nvim](https://github.com/yukimemi/kiri.nvim) ![](https://img.shields.io/github/stars/yukimemi/kiri.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/kiri.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/kiri.nvim)
 - [nathanaelluke/teleship.nvim](https://github.com/nathanaelluke/teleship.nvim) ![](https://img.shields.io/github/stars/nathanaelluke/teleship.nvim) ![](https://img.shields.io/github/last-commit/nathanaelluke/teleship.nvim) ![](https://img.shields.io/github/commit-activity/y/nathanaelluke/teleship.nvim)
 - [elanmed/fzf.nvim](https://github.com/elanmed/fzf.nvim) ![](https://img.shields.io/github/stars/elanmed/fzf.nvim) ![](https://img.shields.io/github/last-commit/elanmed/fzf.nvim) ![](https://img.shields.io/github/commit-activity/y/elanmed/fzf.nvim)
+- [anoopkcn/hay.nvim](https://github.com/anoopkcn/hay.nvim) ![](https://img.shields.io/github/stars/anoopkcn/hay.nvim) ![](https://img.shields.io/github/last-commit/anoopkcn/hay.nvim) ![](https://img.shields.io/github/commit-activity/y/anoopkcn/hay.nvim)
 
 ### Telescope Extensions
 

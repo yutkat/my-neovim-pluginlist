@@ -53,6 +53,7 @@
 - [EdevandoAlves/java-menu.nvim](https://github.com/EdevandoAlves/java-menu.nvim) ![](https://img.shields.io/github/stars/EdevandoAlves/java-menu.nvim) ![](https://img.shields.io/github/last-commit/EdevandoAlves/java-menu.nvim) ![](https://img.shields.io/github/commit-activity/y/EdevandoAlves/java-menu.nvim)
 - [pnirvana/nvim-cafebabe](https://github.com/pnirvana/nvim-cafebabe) ![](https://img.shields.io/github/stars/pnirvana/nvim-cafebabe) ![](https://img.shields.io/github/last-commit/pnirvana/nvim-cafebabe) ![](https://img.shields.io/github/commit-activity/y/pnirvana/nvim-cafebabe)
 - [teyorkk/java-create.nvim](https://github.com/teyorkk/java-create.nvim) ![](https://img.shields.io/github/stars/teyorkk/java-create.nvim) ![](https://img.shields.io/github/last-commit/teyorkk/java-create.nvim) ![](https://img.shields.io/github/commit-activity/y/teyorkk/java-create.nvim)
+- [vulcanshen/javaide.nvim](https://github.com/vulcanshen/javaide.nvim) ![](https://img.shields.io/github/stars/vulcanshen/javaide.nvim) ![](https://img.shields.io/github/last-commit/vulcanshen/javaide.nvim) ![](https://img.shields.io/github/commit-activity/y/vulcanshen/javaide.nvim)
 
 ### package import
 

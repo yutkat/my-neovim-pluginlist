@@ -58,6 +58,7 @@
 - [zx0r/ii.nvim](https://github.com/zx0r/ii.nvim) ![](https://img.shields.io/github/stars/zx0r/ii.nvim) ![](https://img.shields.io/github/last-commit/zx0r/ii.nvim) ![](https://img.shields.io/github/commit-activity/y/zx0r/ii.nvim)
 - [so1ve/tiny-image.nvim](https://github.com/so1ve/tiny-image.nvim) ![](https://img.shields.io/github/stars/so1ve/tiny-image.nvim) ![](https://img.shields.io/github/last-commit/so1ve/tiny-image.nvim) ![](https://img.shields.io/github/commit-activity/y/so1ve/tiny-image.nvim)
 - [bash-mobarmeg/kitty-image.nvim](https://github.com/bash-mobarmeg/kitty-image.nvim) ![](https://img.shields.io/github/stars/bash-mobarmeg/kitty-image.nvim) ![](https://img.shields.io/github/last-commit/bash-mobarmeg/kitty-image.nvim) ![](https://img.shields.io/github/commit-activity/y/bash-mobarmeg/kitty-image.nvim)
+- [Sean-Shmulevich/cmp-image-preview.nvim](https://github.com/Sean-Shmulevich/cmp-image-preview.nvim) ![](https://img.shields.io/github/stars/Sean-Shmulevich/cmp-image-preview.nvim) ![](https://img.shields.io/github/last-commit/Sean-Shmulevich/cmp-image-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/Sean-Shmulevich/cmp-image-preview.nvim)
 
 ### Image Magick
 

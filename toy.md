@@ -135,6 +135,7 @@
 - [LintaoAmons/drills.nvim](https://github.com/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/stars/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/last-commit/LintaoAmons/drills.nvim) ![](https://img.shields.io/github/commit-activity/y/LintaoAmons/drills.nvim)
 - [dusk1644/word-prey.nvim](https://github.com/dusk1644/word-prey.nvim) ![](https://img.shields.io/github/stars/dusk1644/word-prey.nvim) ![](https://img.shields.io/github/last-commit/dusk1644/word-prey.nvim) ![](https://img.shields.io/github/commit-activity/y/dusk1644/word-prey.nvim)
 - [music-brain88/keyquest.nvim](https://github.com/music-brain88/keyquest.nvim) ![](https://img.shields.io/github/stars/music-brain88/keyquest.nvim) ![](https://img.shields.io/github/last-commit/music-brain88/keyquest.nvim) ![](https://img.shields.io/github/commit-activity/y/music-brain88/keyquest.nvim)
+- [AlexLi89757/warmup.nvim](https://github.com/AlexLi89757/warmup.nvim) ![](https://img.shields.io/github/stars/AlexLi89757/warmup.nvim) ![](https://img.shields.io/github/last-commit/AlexLi89757/warmup.nvim) ![](https://img.shields.io/github/commit-activity/y/AlexLi89757/warmup.nvim)
 
 ### Turing path
 
