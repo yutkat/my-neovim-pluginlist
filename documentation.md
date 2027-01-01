@@ -405,6 +405,7 @@
 - [lehanguyen97/mddog.nvim](https://github.com/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/stars/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/last-commit/lehanguyen97/mddog.nvim) ![](https://img.shields.io/github/commit-activity/y/lehanguyen97/mddog.nvim)
 - [zhiim/mdd.nvim](https://github.com/zhiim/mdd.nvim) ![](https://img.shields.io/github/stars/zhiim/mdd.nvim) ![](https://img.shields.io/github/last-commit/zhiim/mdd.nvim) ![](https://img.shields.io/github/commit-activity/y/zhiim/mdd.nvim)
 - [Tesohh/md-image-latex.nvim](https://github.com/Tesohh/md-image-latex.nvim) ![](https://img.shields.io/github/stars/Tesohh/md-image-latex.nvim) ![](https://img.shields.io/github/last-commit/Tesohh/md-image-latex.nvim) ![](https://img.shields.io/github/commit-activity/y/Tesohh/md-image-latex.nvim)
+- [SPLYASHKA/rtex.nvim](https://github.com/SPLYASHKA/rtex.nvim) ![](https://img.shields.io/github/stars/SPLYASHKA/rtex.nvim) ![](https://img.shields.io/github/last-commit/SPLYASHKA/rtex.nvim) ![](https://img.shields.io/github/commit-activity/y/SPLYASHKA/rtex.nvim)
 
 #### Pandoc Preview
 
@@ -968,6 +969,7 @@
 - [luyiyun/quarto-sync.nvim](https://github.com/luyiyun/quarto-sync.nvim) ![](https://img.shields.io/github/stars/luyiyun/quarto-sync.nvim) ![](https://img.shields.io/github/last-commit/luyiyun/quarto-sync.nvim) ![](https://img.shields.io/github/commit-activity/y/luyiyun/quarto-sync.nvim)
 - [matthewgson/quarto-render.nvim](https://github.com/matthewgson/quarto-render.nvim) ![](https://img.shields.io/github/stars/matthewgson/quarto-render.nvim) ![](https://img.shields.io/github/last-commit/matthewgson/quarto-render.nvim) ![](https://img.shields.io/github/commit-activity/y/matthewgson/quarto-render.nvim)
 - [Ehesh/qmd-annotator.nvim](https://github.com/Ehesh/qmd-annotator.nvim) ![](https://img.shields.io/github/stars/Ehesh/qmd-annotator.nvim) ![](https://img.shields.io/github/last-commit/Ehesh/qmd-annotator.nvim) ![](https://img.shields.io/github/commit-activity/y/Ehesh/qmd-annotator.nvim)
+- [topazape/quarf.nvim](https://github.com/topazape/quarf.nvim) ![](https://img.shields.io/github/stars/topazape/quarf.nvim) ![](https://img.shields.io/github/last-commit/topazape/quarf.nvim) ![](https://img.shields.io/github/commit-activity/y/topazape/quarf.nvim)
 
 ### Gist
 
@@ -1074,6 +1076,7 @@
 - [tolgaerdonmez/nvim-tour-axi](https://github.com/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/stars/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/last-commit/tolgaerdonmez/nvim-tour-axi) ![](https://img.shields.io/github/commit-activity/y/tolgaerdonmez/nvim-tour-axi)
 - [karurosux/code-tours.nvim](https://github.com/karurosux/code-tours.nvim) ![](https://img.shields.io/github/stars/karurosux/code-tours.nvim) ![](https://img.shields.io/github/last-commit/karurosux/code-tours.nvim) ![](https://img.shields.io/github/commit-activity/y/karurosux/code-tours.nvim)
 - [BishoyHanyRaafat/specforge.nvim](https://github.com/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/stars/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/last-commit/BishoyHanyRaafat/specforge.nvim) ![](https://img.shields.io/github/commit-activity/y/BishoyHanyRaafat/specforge.nvim)
+- [jaredgoldman/tour.nvim](https://github.com/jaredgoldman/tour.nvim) ![](https://img.shields.io/github/stars/jaredgoldman/tour.nvim) ![](https://img.shields.io/github/last-commit/jaredgoldman/tour.nvim) ![](https://img.shields.io/github/commit-activity/y/jaredgoldman/tour.nvim)
 
 ## Dadoot
 

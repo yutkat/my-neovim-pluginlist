@@ -198,6 +198,7 @@
 - [sheeaza/logana.nvim](https://github.com/sheeaza/logana.nvim) ![](https://img.shields.io/github/stars/sheeaza/logana.nvim) ![](https://img.shields.io/github/last-commit/sheeaza/logana.nvim) ![](https://img.shields.io/github/commit-activity/y/sheeaza/logana.nvim)
 - [softglitch/nvim-log-time-delta](https://github.com/softglitch/nvim-log-time-delta) ![](https://img.shields.io/github/stars/softglitch/nvim-log-time-delta) ![](https://img.shields.io/github/last-commit/softglitch/nvim-log-time-delta) ![](https://img.shields.io/github/commit-activity/y/softglitch/nvim-log-time-delta)
 - [hgoumner/logview.nvim](https://github.com/hgoumner/logview.nvim) ![](https://img.shields.io/github/stars/hgoumner/logview.nvim) ![](https://img.shields.io/github/last-commit/hgoumner/logview.nvim) ![](https://img.shields.io/github/commit-activity/y/hgoumner/logview.nvim)
+- [emrearmagan/lens.nvim](https://github.com/emrearmagan/lens.nvim) ![](https://img.shields.io/github/stars/emrearmagan/lens.nvim) ![](https://img.shields.io/github/last-commit/emrearmagan/lens.nvim) ![](https://img.shields.io/github/commit-activity/y/emrearmagan/lens.nvim)
 
 #### CLIPS(C Language Integrated Production System)
 

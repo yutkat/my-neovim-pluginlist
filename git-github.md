@@ -557,6 +557,7 @@
 - [chardo/rv.nvim](https://github.com/chardo/rv.nvim) ![](https://img.shields.io/github/stars/chardo/rv.nvim) ![](https://img.shields.io/github/last-commit/chardo/rv.nvim) ![](https://img.shields.io/github/commit-activity/y/chardo/rv.nvim)
 - [hiimjako/dejaview.nvim](https://github.com/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/stars/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/last-commit/hiimjako/dejaview.nvim) ![](https://img.shields.io/github/commit-activity/y/hiimjako/dejaview.nvim)
 - [chikko80/better-review.nvim](https://github.com/chikko80/better-review.nvim) ![](https://img.shields.io/github/stars/chikko80/better-review.nvim) ![](https://img.shields.io/github/last-commit/chikko80/better-review.nvim) ![](https://img.shields.io/github/commit-activity/y/chikko80/better-review.nvim)
+- [emelent/evil-twin.nvim](https://github.com/emelent/evil-twin.nvim) ![](https://img.shields.io/github/stars/emelent/evil-twin.nvim) ![](https://img.shields.io/github/last-commit/emelent/evil-twin.nvim) ![](https://img.shields.io/github/commit-activity/y/emelent/evil-twin.nvim)
 
 ### git rebase
 
@@ -941,6 +942,7 @@
 - [cyalen/overwatch.nvim](https://github.com/cyalen/overwatch.nvim) ![](https://img.shields.io/github/stars/cyalen/overwatch.nvim) ![](https://img.shields.io/github/last-commit/cyalen/overwatch.nvim) ![](https://img.shields.io/github/commit-activity/y/cyalen/overwatch.nvim)
 - [maxdlr/prs.nvim](https://github.com/maxdlr/prs.nvim) ![](https://img.shields.io/github/stars/maxdlr/prs.nvim) ![](https://img.shields.io/github/last-commit/maxdlr/prs.nvim) ![](https://img.shields.io/github/commit-activity/y/maxdlr/prs.nvim)
 - [Beargruug/prview.nvim](https://github.com/Beargruug/prview.nvim) ![](https://img.shields.io/github/stars/Beargruug/prview.nvim) ![](https://img.shields.io/github/last-commit/Beargruug/prview.nvim) ![](https://img.shields.io/github/commit-activity/y/Beargruug/prview.nvim)
+- [nikhilunni/nvim-review](https://github.com/nikhilunni/nvim-review) ![](https://img.shields.io/github/stars/nikhilunni/nvim-review) ![](https://img.shields.io/github/last-commit/nikhilunni/nvim-review) ![](https://img.shields.io/github/commit-activity/y/nikhilunni/nvim-review)
 
 #### Pull Request Comment
 

@@ -50,6 +50,7 @@
 - [kernelk14/nvim-dashboard](https://github.com/kernelk14/nvim-dashboard) ![](https://img.shields.io/github/stars/kernelk14/nvim-dashboard) ![](https://img.shields.io/github/last-commit/kernelk14/nvim-dashboard) ![](https://img.shields.io/github/commit-activity/y/kernelk14/nvim-dashboard)
 - [hawknewton/matrix-splash.nvim](https://github.com/hawknewton/matrix-splash.nvim) ![](https://img.shields.io/github/stars/hawknewton/matrix-splash.nvim) ![](https://img.shields.io/github/last-commit/hawknewton/matrix-splash.nvim) ![](https://img.shields.io/github/commit-activity/y/hawknewton/matrix-splash.nvim)
 - [kryptamine/doormat.nvim](https://github.com/kryptamine/doormat.nvim) ![](https://img.shields.io/github/stars/kryptamine/doormat.nvim) ![](https://img.shields.io/github/last-commit/kryptamine/doormat.nvim) ![](https://img.shields.io/github/commit-activity/y/kryptamine/doormat.nvim)
+- [electric-cosmos/lastbuf-dashboard.nvim](https://github.com/electric-cosmos/lastbuf-dashboard.nvim) ![](https://img.shields.io/github/stars/electric-cosmos/lastbuf-dashboard.nvim) ![](https://img.shields.io/github/last-commit/electric-cosmos/lastbuf-dashboard.nvim) ![](https://img.shields.io/github/commit-activity/y/electric-cosmos/lastbuf-dashboard.nvim)
 
 ### Boot Arguments
 

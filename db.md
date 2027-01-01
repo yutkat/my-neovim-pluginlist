@@ -169,6 +169,7 @@
 - [GrammAcc/mongoscripting.nvim](https://github.com/GrammAcc/mongoscripting.nvim) ![](https://img.shields.io/github/stars/GrammAcc/mongoscripting.nvim) ![](https://img.shields.io/github/last-commit/GrammAcc/mongoscripting.nvim) ![](https://img.shields.io/github/commit-activity/y/GrammAcc/mongoscripting.nvim)
 - [tashikomaaa/neomongo.nvim](https://github.com/tashikomaaa/neomongo.nvim) ![](https://img.shields.io/github/stars/tashikomaaa/neomongo.nvim) ![](https://img.shields.io/github/last-commit/tashikomaaa/neomongo.nvim) ![](https://img.shields.io/github/commit-activity/y/tashikomaaa/neomongo.nvim)
 - [snehilshah/dadbod-mongo.nvim](https://github.com/snehilshah/dadbod-mongo.nvim) ![](https://img.shields.io/github/stars/snehilshah/dadbod-mongo.nvim) ![](https://img.shields.io/github/last-commit/snehilshah/dadbod-mongo.nvim) ![](https://img.shields.io/github/commit-activity/y/snehilshah/dadbod-mongo.nvim)
+- [g1ngerbeard/mongo.nvim](https://github.com/g1ngerbeard/mongo.nvim) ![](https://img.shields.io/github/stars/g1ngerbeard/mongo.nvim) ![](https://img.shields.io/github/last-commit/g1ngerbeard/mongo.nvim) ![](https://img.shields.io/github/commit-activity/y/g1ngerbeard/mongo.nvim)
 
 ### SurrealDB
 

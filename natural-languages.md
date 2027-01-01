@@ -58,6 +58,7 @@
 ### French
 
 - [Praczet/le-mot-du-jour.nvim](https://github.com/Praczet/le-mot-du-jour.nvim) ![](https://img.shields.io/github/stars/Praczet/le-mot-du-jour.nvim) ![](https://img.shields.io/github/last-commit/Praczet/le-mot-du-jour.nvim) ![](https://img.shields.io/github/commit-activity/y/Praczet/le-mot-du-jour.nvim)
+- [RobertCrummett/frenchdeck.nvim](https://github.com/RobertCrummett/frenchdeck.nvim) ![](https://img.shields.io/github/stars/RobertCrummett/frenchdeck.nvim) ![](https://img.shields.io/github/last-commit/RobertCrummett/frenchdeck.nvim) ![](https://img.shields.io/github/commit-activity/y/RobertCrummett/frenchdeck.nvim)
 
 ### Hebrew
 

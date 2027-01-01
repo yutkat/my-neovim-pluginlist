@@ -307,6 +307,7 @@
 - [GurpsEnjoyer/jank.nvim](https://github.com/GurpsEnjoyer/jank.nvim) ![](https://img.shields.io/github/stars/GurpsEnjoyer/jank.nvim) ![](https://img.shields.io/github/last-commit/GurpsEnjoyer/jank.nvim) ![](https://img.shields.io/github/commit-activity/y/GurpsEnjoyer/jank.nvim)
 - [synchronal/sidebar.nvim](https://github.com/synchronal/sidebar.nvim) ![](https://img.shields.io/github/stars/synchronal/sidebar.nvim) ![](https://img.shields.io/github/last-commit/synchronal/sidebar.nvim) ![](https://img.shields.io/github/commit-activity/y/synchronal/sidebar.nvim)
 - [luisfer-cli/file-tree-aerial.nvim](https://github.com/luisfer-cli/file-tree-aerial.nvim) ![](https://img.shields.io/github/stars/luisfer-cli/file-tree-aerial.nvim) ![](https://img.shields.io/github/last-commit/luisfer-cli/file-tree-aerial.nvim) ![](https://img.shields.io/github/commit-activity/y/luisfer-cli/file-tree-aerial.nvim)
+- [yukimemi/futae.nvim](https://github.com/yukimemi/futae.nvim) ![](https://img.shields.io/github/stars/yukimemi/futae.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/futae.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/futae.nvim)
 
 ### File rename
 

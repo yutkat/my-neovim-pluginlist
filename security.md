@@ -129,6 +129,7 @@
 - [so1ve/tiny-age.nvim](https://github.com/so1ve/tiny-age.nvim) ![](https://img.shields.io/github/stars/so1ve/tiny-age.nvim) ![](https://img.shields.io/github/last-commit/so1ve/tiny-age.nvim) ![](https://img.shields.io/github/commit-activity/y/so1ve/tiny-age.nvim)
 - [knowald/sops.nvim](https://github.com/knowald/sops.nvim) ![](https://img.shields.io/github/stars/knowald/sops.nvim) ![](https://img.shields.io/github/last-commit/knowald/sops.nvim) ![](https://img.shields.io/github/commit-activity/y/knowald/sops.nvim)
 - [Himpoke/nvim-ansible-vault](https://github.com/Himpoke/nvim-ansible-vault) ![](https://img.shields.io/github/stars/Himpoke/nvim-ansible-vault) ![](https://img.shields.io/github/last-commit/Himpoke/nvim-ansible-vault) ![](https://img.shields.io/github/commit-activity/y/Himpoke/nvim-ansible-vault)
+- [ivfiev/nunya.nvim](https://github.com/ivfiev/nunya.nvim) ![](https://img.shields.io/github/stars/ivfiev/nunya.nvim) ![](https://img.shields.io/github/last-commit/ivfiev/nunya.nvim) ![](https://img.shields.io/github/commit-activity/y/ivfiev/nunya.nvim)
 
 ## Privacy
 

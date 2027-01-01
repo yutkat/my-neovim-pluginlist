@@ -160,6 +160,7 @@
 - [chodak166/clangd-container.nvim](https://github.com/chodak166/clangd-container.nvim) ![](https://img.shields.io/github/stars/chodak166/clangd-container.nvim) ![](https://img.shields.io/github/last-commit/chodak166/clangd-container.nvim) ![](https://img.shields.io/github/commit-activity/y/chodak166/clangd-container.nvim)
 - [daopctn/CcGen.nvim](https://github.com/daopctn/CcGen.nvim) ![](https://img.shields.io/github/stars/daopctn/CcGen.nvim) ![](https://img.shields.io/github/last-commit/daopctn/CcGen.nvim) ![](https://img.shields.io/github/commit-activity/y/daopctn/CcGen.nvim)
 - [IstiCusi/Clective.nvim](https://github.com/IstiCusi/Clective.nvim) ![](https://img.shields.io/github/stars/IstiCusi/Clective.nvim) ![](https://img.shields.io/github/last-commit/IstiCusi/Clective.nvim) ![](https://img.shields.io/github/commit-activity/y/IstiCusi/Clective.nvim)
+- [croquemadame/openfoam.nvim](https://github.com/croquemadame/openfoam.nvim) ![](https://img.shields.io/github/stars/croquemadame/openfoam.nvim) ![](https://img.shields.io/github/last-commit/croquemadame/openfoam.nvim) ![](https://img.shields.io/github/commit-activity/y/croquemadame/openfoam.nvim)
 
 ### Formatter
 
