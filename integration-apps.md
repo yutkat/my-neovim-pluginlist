@@ -365,6 +365,7 @@
 - [diwash007/rex-nav.nvim](https://github.com/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/stars/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/diwash007/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/diwash007/rex-nav.nvim)
 - [dgabka/rex-nav.nvim](https://github.com/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/stars/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/last-commit/dgabka/rex-nav.nvim) ![](https://img.shields.io/github/commit-activity/y/dgabka/rex-nav.nvim)
 - [relausen/rex-navigator.nvim](https://github.com/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/stars/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/last-commit/relausen/rex-navigator.nvim) ![](https://img.shields.io/github/commit-activity/y/relausen/rex-navigator.nvim)
+- [lostcycle/rex-hop.nvim](https://github.com/lostcycle/rex-hop.nvim) ![](https://img.shields.io/github/stars/lostcycle/rex-hop.nvim) ![](https://img.shields.io/github/last-commit/lostcycle/rex-hop.nvim) ![](https://img.shields.io/github/commit-activity/y/lostcycle/rex-hop.nvim)
 
 #### Rodeo
 
@@ -572,6 +573,7 @@
 - [palecore/brocade.nvim](https://github.com/palecore/brocade.nvim) ![](https://img.shields.io/github/stars/palecore/brocade.nvim) ![](https://img.shields.io/github/last-commit/palecore/brocade.nvim) ![](https://img.shields.io/github/commit-activity/y/palecore/brocade.nvim)
 - [KamilGolis/sf.nvim](https://github.com/KamilGolis/sf.nvim) ![](https://img.shields.io/github/stars/KamilGolis/sf.nvim) ![](https://img.shields.io/github/last-commit/KamilGolis/sf.nvim) ![](https://img.shields.io/github/commit-activity/y/KamilGolis/sf.nvim)
 - [ttak0422/sfcc.nvim](https://github.com/ttak0422/sfcc.nvim) ![](https://img.shields.io/github/stars/ttak0422/sfcc.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/sfcc.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/sfcc.nvim)
+- [auri-gabriel/prophet.nvim](https://github.com/auri-gabriel/prophet.nvim) ![](https://img.shields.io/github/stars/auri-gabriel/prophet.nvim) ![](https://img.shields.io/github/last-commit/auri-gabriel/prophet.nvim) ![](https://img.shields.io/github/commit-activity/y/auri-gabriel/prophet.nvim)
 
 #### Salesforce Formula
 
@@ -682,6 +684,7 @@
 - [R32/i-leave-ime.nvim](https://github.com/R32/i-leave-ime.nvim) ![](https://img.shields.io/github/stars/R32/i-leave-ime.nvim) ![](https://img.shields.io/github/last-commit/R32/i-leave-ime.nvim) ![](https://img.shields.io/github/commit-activity/y/R32/i-leave-ime.nvim)
 - [xom11/tongue.nvim](https://github.com/xom11/tongue.nvim) ![](https://img.shields.io/github/stars/xom11/tongue.nvim) ![](https://img.shields.io/github/last-commit/xom11/tongue.nvim) ![](https://img.shields.io/github/commit-activity/y/xom11/tongue.nvim)
 - [DDGRCF/im-select.nvim](https://github.com/DDGRCF/im-select.nvim) ![](https://img.shields.io/github/stars/DDGRCF/im-select.nvim) ![](https://img.shields.io/github/last-commit/DDGRCF/im-select.nvim) ![](https://img.shields.io/github/commit-activity/y/DDGRCF/im-select.nvim)
+- [jackyhevey/im-select.nvim](https://github.com/jackyhevey/im-select.nvim) ![](https://img.shields.io/github/stars/jackyhevey/im-select.nvim) ![](https://img.shields.io/github/last-commit/jackyhevey/im-select.nvim) ![](https://img.shields.io/github/commit-activity/y/jackyhevey/im-select.nvim)
 
 #### Rime
 

@@ -238,6 +238,7 @@
 - [dt665m/baton.nvim](https://github.com/dt665m/baton.nvim) ![](https://img.shields.io/github/stars/dt665m/baton.nvim) ![](https://img.shields.io/github/last-commit/dt665m/baton.nvim) ![](https://img.shields.io/github/commit-activity/y/dt665m/baton.nvim)
 - [francisqureshi/codex-send.nvim](https://github.com/francisqureshi/codex-send.nvim) ![](https://img.shields.io/github/stars/francisqureshi/codex-send.nvim) ![](https://img.shields.io/github/last-commit/francisqureshi/codex-send.nvim) ![](https://img.shields.io/github/commit-activity/y/francisqureshi/codex-send.nvim)
 - [oscrlet/agent-codex.nvim](https://github.com/oscrlet/agent-codex.nvim) ![](https://img.shields.io/github/stars/oscrlet/agent-codex.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/agent-codex.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/agent-codex.nvim)
+- [xing-phys/harneov.nvim](https://github.com/xing-phys/harneov.nvim) ![](https://img.shields.io/github/stars/xing-phys/harneov.nvim) ![](https://img.shields.io/github/last-commit/xing-phys/harneov.nvim) ![](https://img.shields.io/github/commit-activity/y/xing-phys/harneov.nvim)
 
 #### Whisper
 
@@ -624,6 +625,7 @@
 - [SireBeef/baste.nvim](https://github.com/SireBeef/baste.nvim) ![](https://img.shields.io/github/stars/SireBeef/baste.nvim) ![](https://img.shields.io/github/last-commit/SireBeef/baste.nvim) ![](https://img.shields.io/github/commit-activity/y/SireBeef/baste.nvim)
 - [mathiasbrito/aineo](https://github.com/mathiasbrito/aineo) ![](https://img.shields.io/github/stars/mathiasbrito/aineo) ![](https://img.shields.io/github/last-commit/mathiasbrito/aineo) ![](https://img.shields.io/github/commit-activity/y/mathiasbrito/aineo)
 - [akashdp3/hey-claude.nvim](https://github.com/akashdp3/hey-claude.nvim) ![](https://img.shields.io/github/stars/akashdp3/hey-claude.nvim) ![](https://img.shields.io/github/last-commit/akashdp3/hey-claude.nvim) ![](https://img.shields.io/github/commit-activity/y/akashdp3/hey-claude.nvim)
+- [Punssama/claude.nvim](https://github.com/Punssama/claude.nvim) ![](https://img.shields.io/github/stars/Punssama/claude.nvim) ![](https://img.shields.io/github/last-commit/Punssama/claude.nvim) ![](https://img.shields.io/github/commit-activity/y/Punssama/claude.nvim)
 
 #### Claude Code Sessions
 
@@ -667,6 +669,7 @@
 - [carloscastrojumo/claude-notes.nvim](https://github.com/carloscastrojumo/claude-notes.nvim) ![](https://img.shields.io/github/stars/carloscastrojumo/claude-notes.nvim) ![](https://img.shields.io/github/last-commit/carloscastrojumo/claude-notes.nvim) ![](https://img.shields.io/github/commit-activity/y/carloscastrojumo/claude-notes.nvim)
 - [rohitsrao/claude-inline-review.nvim](https://github.com/rohitsrao/claude-inline-review.nvim) ![](https://img.shields.io/github/stars/rohitsrao/claude-inline-review.nvim) ![](https://img.shields.io/github/last-commit/rohitsrao/claude-inline-review.nvim) ![](https://img.shields.io/github/commit-activity/y/rohitsrao/claude-inline-review.nvim)
 - [iainmacpherson-workspace/rv.nvim](https://github.com/iainmacpherson-workspace/rv.nvim) ![](https://img.shields.io/github/stars/iainmacpherson-workspace/rv.nvim) ![](https://img.shields.io/github/last-commit/iainmacpherson-workspace/rv.nvim) ![](https://img.shields.io/github/commit-activity/y/iainmacpherson-workspace/rv.nvim)
+- [bob-pham/nvim-claude-diff](https://github.com/bob-pham/nvim-claude-diff) ![](https://img.shields.io/github/stars/bob-pham/nvim-claude-diff) ![](https://img.shields.io/github/last-commit/bob-pham/nvim-claude-diff) ![](https://img.shields.io/github/commit-activity/y/bob-pham/nvim-claude-diff)
 
 #### Claude Code Usage
 
@@ -870,6 +873,7 @@
 - [overflow/fs-review.nvim](https://github.com/overflow/fs-review.nvim) ![](https://img.shields.io/github/stars/overflow/fs-review.nvim) ![](https://img.shields.io/github/last-commit/overflow/fs-review.nvim) ![](https://img.shields.io/github/commit-activity/y/overflow/fs-review.nvim)
 - [fuyuz/opencode-peek.nvim](https://github.com/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/stars/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/last-commit/fuyuz/opencode-peek.nvim) ![](https://img.shields.io/github/commit-activity/y/fuyuz/opencode-peek.nvim)
 - [jdevries3133/oc-snack.nvim](https://github.com/jdevries3133/oc-snack.nvim) ![](https://img.shields.io/github/stars/jdevries3133/oc-snack.nvim) ![](https://img.shields.io/github/last-commit/jdevries3133/oc-snack.nvim) ![](https://img.shields.io/github/commit-activity/y/jdevries3133/oc-snack.nvim)
+- [gamon-m/companion.nvim](https://github.com/gamon-m/companion.nvim) ![](https://img.shields.io/github/stars/gamon-m/companion.nvim) ![](https://img.shields.io/github/last-commit/gamon-m/companion.nvim) ![](https://img.shields.io/github/commit-activity/y/gamon-m/companion.nvim)
 
 ### Alma
 

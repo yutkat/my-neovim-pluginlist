@@ -77,6 +77,7 @@
 - [bwot/nvim-cheatsheet](https://github.com/bwot/nvim-cheatsheet) ![](https://img.shields.io/github/stars/bwot/nvim-cheatsheet) ![](https://img.shields.io/github/last-commit/bwot/nvim-cheatsheet) ![](https://img.shields.io/github/commit-activity/y/bwot/nvim-cheatsheet)
 - [FlipLucky/howto.nvim](https://github.com/FlipLucky/howto.nvim) ![](https://img.shields.io/github/stars/FlipLucky/howto.nvim) ![](https://img.shields.io/github/last-commit/FlipLucky/howto.nvim) ![](https://img.shields.io/github/commit-activity/y/FlipLucky/howto.nvim)
 - [jimmynando/compass.nvim](https://github.com/jimmynando/compass.nvim) ![](https://img.shields.io/github/stars/jimmynando/compass.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/compass.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/compass.nvim)
+- [bhowland/mode-cheatsheet.nvim](https://github.com/bhowland/mode-cheatsheet.nvim) ![](https://img.shields.io/github/stars/bhowland/mode-cheatsheet.nvim) ![](https://img.shields.io/github/last-commit/bhowland/mode-cheatsheet.nvim) ![](https://img.shields.io/github/commit-activity/y/bhowland/mode-cheatsheet.nvim)
 
 ### Tips
 
