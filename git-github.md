@@ -148,7 +148,6 @@
 - [moriyoshi-kasuga/kiln.nvim](https://github.com/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/stars/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/last-commit/moriyoshi-kasuga/kiln.nvim) ![](https://img.shields.io/github/commit-activity/y/moriyoshi-kasuga/kiln.nvim)
 - [ttak0422/glyph.nvim](https://github.com/ttak0422/glyph.nvim) ![](https://img.shields.io/github/stars/ttak0422/glyph.nvim) ![](https://img.shields.io/github/last-commit/ttak0422/glyph.nvim) ![](https://img.shields.io/github/commit-activity/y/ttak0422/glyph.nvim)
 - [jafarimehrshad/git-workbench.nvim](https://github.com/jafarimehrshad/git-workbench.nvim) ![](https://img.shields.io/github/stars/jafarimehrshad/git-workbench.nvim) ![](https://img.shields.io/github/last-commit/jafarimehrshad/git-workbench.nvim) ![](https://img.shields.io/github/commit-activity/y/jafarimehrshad/git-workbench.nvim)
-- [offGustavo/magit.nvim](https://github.com/offGustavo/magit.nvim) ![](https://img.shields.io/github/stars/offGustavo/magit.nvim) ![](https://img.shields.io/github/last-commit/offGustavo/magit.nvim) ![](https://img.shields.io/github/commit-activity/y/offGustavo/magit.nvim)
 - [ras0q/giton.nvim](https://github.com/ras0q/giton.nvim) ![](https://img.shields.io/github/stars/ras0q/giton.nvim) ![](https://img.shields.io/github/last-commit/ras0q/giton.nvim) ![](https://img.shields.io/github/commit-activity/y/ras0q/giton.nvim)
 
 ### gitui
