@@ -1112,6 +1112,7 @@
 - [ethze/spectate.nvim](https://github.com/ethze/spectate.nvim) ![](https://img.shields.io/github/stars/ethze/spectate.nvim) ![](https://img.shields.io/github/last-commit/ethze/spectate.nvim) ![](https://img.shields.io/github/commit-activity/y/ethze/spectate.nvim)
 - [saghen/otto-remote.nvim](https://github.com/saghen/otto-remote.nvim) ![](https://img.shields.io/github/stars/saghen/otto-remote.nvim) ![](https://img.shields.io/github/last-commit/saghen/otto-remote.nvim) ![](https://img.shields.io/github/commit-activity/y/saghen/otto-remote.nvim)
 - [cr0rc/nvim-agents](https://github.com/cr0rc/nvim-agents) ![](https://img.shields.io/github/stars/cr0rc/nvim-agents) ![](https://img.shields.io/github/last-commit/cr0rc/nvim-agents) ![](https://img.shields.io/github/commit-activity/y/cr0rc/nvim-agents)
+- [automatio-co/automatio.nvim](https://github.com/automatio-co/automatio.nvim) ![](https://img.shields.io/github/stars/automatio-co/automatio.nvim) ![](https://img.shields.io/github/last-commit/automatio-co/automatio.nvim) ![](https://img.shields.io/github/commit-activity/y/automatio-co/automatio.nvim)
 
 ### AGENTS.md
 
@@ -1287,6 +1288,7 @@
 - [koneho-ai/muse.nvim](https://github.com/koneho-ai/muse.nvim) ![](https://img.shields.io/github/stars/koneho-ai/muse.nvim) ![](https://img.shields.io/github/last-commit/koneho-ai/muse.nvim) ![](https://img.shields.io/github/commit-activity/y/koneho-ai/muse.nvim)
 - [toyseed/instant-mate.nvim](https://github.com/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/stars/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/last-commit/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/commit-activity/y/toyseed/instant-mate.nvim)
 - [orionlize/huddle.nvim](https://github.com/orionlize/huddle.nvim) ![](https://img.shields.io/github/stars/orionlize/huddle.nvim) ![](https://img.shields.io/github/last-commit/orionlize/huddle.nvim) ![](https://img.shields.io/github/commit-activity/y/orionlize/huddle.nvim)
+- [harunnoir/wtf.nvim](https://github.com/harunnoir/wtf.nvim) ![](https://img.shields.io/github/stars/harunnoir/wtf.nvim) ![](https://img.shields.io/github/last-commit/harunnoir/wtf.nvim) ![](https://img.shields.io/github/commit-activity/y/harunnoir/wtf.nvim)
 
 ## AI Terminal
 
@@ -1331,6 +1333,7 @@
 - [alesima/ai-terminals.nvim](https://github.com/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/stars/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/last-commit/alesima/ai-terminals.nvim) ![](https://img.shields.io/github/commit-activity/y/alesima/ai-terminals.nvim)
 - [dustier/cli-bridge.nvim](https://github.com/dustier/cli-bridge.nvim) ![](https://img.shields.io/github/stars/dustier/cli-bridge.nvim) ![](https://img.shields.io/github/last-commit/dustier/cli-bridge.nvim) ![](https://img.shields.io/github/commit-activity/y/dustier/cli-bridge.nvim)
 - [prashanthsp6498/agents.nvim](https://github.com/prashanthsp6498/agents.nvim) ![](https://img.shields.io/github/stars/prashanthsp6498/agents.nvim) ![](https://img.shields.io/github/last-commit/prashanthsp6498/agents.nvim) ![](https://img.shields.io/github/commit-activity/y/prashanthsp6498/agents.nvim)
+- [ayghri/tmux-chat.nvim](https://github.com/ayghri/tmux-chat.nvim) ![](https://img.shields.io/github/stars/ayghri/tmux-chat.nvim) ![](https://img.shields.io/github/last-commit/ayghri/tmux-chat.nvim) ![](https://img.shields.io/github/commit-activity/y/ayghri/tmux-chat.nvim)
 
 ## ECA
 

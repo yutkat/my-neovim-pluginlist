@@ -316,6 +316,7 @@
 - [mcuste/herdr-context.nvim](https://github.com/mcuste/herdr-context.nvim) ![](https://img.shields.io/github/stars/mcuste/herdr-context.nvim) ![](https://img.shields.io/github/last-commit/mcuste/herdr-context.nvim) ![](https://img.shields.io/github/commit-activity/y/mcuste/herdr-context.nvim)
 - [raymondware/herdr.nvim](https://github.com/raymondware/herdr.nvim) ![](https://img.shields.io/github/stars/raymondware/herdr.nvim) ![](https://img.shields.io/github/last-commit/raymondware/herdr.nvim) ![](https://img.shields.io/github/commit-activity/y/raymondware/herdr.nvim)
 - [kamakwazee/herdr-hypr.nvim](https://github.com/kamakwazee/herdr-hypr.nvim) ![](https://img.shields.io/github/stars/kamakwazee/herdr-hypr.nvim) ![](https://img.shields.io/github/last-commit/kamakwazee/herdr-hypr.nvim) ![](https://img.shields.io/github/commit-activity/y/kamakwazee/herdr-hypr.nvim)
+- [farhanrbnn/herdctl.nvim](https://github.com/farhanrbnn/herdctl.nvim) ![](https://img.shields.io/github/stars/farhanrbnn/herdctl.nvim) ![](https://img.shields.io/github/last-commit/farhanrbnn/herdctl.nvim) ![](https://img.shields.io/github/commit-activity/y/farhanrbnn/herdctl.nvim)
 
 #### ZenTerm
 

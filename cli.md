@@ -450,6 +450,7 @@
 
 - [gassayping/fried-rice.nvim](https://github.com/gassayping/fried-rice.nvim) ![](https://img.shields.io/github/stars/gassayping/fried-rice.nvim) ![](https://img.shields.io/github/last-commit/gassayping/fried-rice.nvim) ![](https://img.shields.io/github/commit-activity/y/gassayping/fried-rice.nvim)
 - [oxGrad/knot.nvim](https://github.com/oxGrad/knot.nvim) ![](https://img.shields.io/github/stars/oxGrad/knot.nvim) ![](https://img.shields.io/github/last-commit/oxGrad/knot.nvim) ![](https://img.shields.io/github/commit-activity/y/oxGrad/knot.nvim)
+- [subbeh/statemate.nvim](https://github.com/subbeh/statemate.nvim) ![](https://img.shields.io/github/stars/subbeh/statemate.nvim) ![](https://img.shields.io/github/last-commit/subbeh/statemate.nvim) ![](https://img.shields.io/github/commit-activity/y/subbeh/statemate.nvim)
 
 ##### chezmoi
 
