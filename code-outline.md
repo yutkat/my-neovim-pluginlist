@@ -145,6 +145,7 @@
 - [mengsig/epicenter.nvim](https://github.com/mengsig/epicenter.nvim) ![](https://img.shields.io/github/stars/mengsig/epicenter.nvim) ![](https://img.shields.io/github/last-commit/mengsig/epicenter.nvim) ![](https://img.shields.io/github/commit-activity/y/mengsig/epicenter.nvim)
 - [Zver64/usage-graph.nvim](https://github.com/Zver64/usage-graph.nvim) ![](https://img.shields.io/github/stars/Zver64/usage-graph.nvim) ![](https://img.shields.io/github/last-commit/Zver64/usage-graph.nvim) ![](https://img.shields.io/github/commit-activity/y/Zver64/usage-graph.nvim)
 - [cristianfritis/lineage.nvim](https://github.com/cristianfritis/lineage.nvim) ![](https://img.shields.io/github/stars/cristianfritis/lineage.nvim) ![](https://img.shields.io/github/last-commit/cristianfritis/lineage.nvim) ![](https://img.shields.io/github/commit-activity/y/cristianfritis/lineage.nvim)
+- [firefly293/graph.nvim](https://github.com/firefly293/graph.nvim) ![](https://img.shields.io/github/stars/firefly293/graph.nvim) ![](https://img.shields.io/github/last-commit/firefly293/graph.nvim) ![](https://img.shields.io/github/commit-activity/y/firefly293/graph.nvim)
 
 ## CCN
 

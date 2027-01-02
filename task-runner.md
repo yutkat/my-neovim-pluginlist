@@ -272,6 +272,7 @@
 - [bit69tream/compile.nvim](https://github.com/bit69tream/compile.nvim) ![](https://img.shields.io/github/stars/bit69tream/compile.nvim) ![](https://img.shields.io/github/last-commit/bit69tream/compile.nvim) ![](https://img.shields.io/github/commit-activity/y/bit69tream/compile.nvim)
 - [tbreslein/task-compile.nvim](https://github.com/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/stars/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/last-commit/tbreslein/task-compile.nvim) ![](https://img.shields.io/github/commit-activity/y/tbreslein/task-compile.nvim)
 - [14096/runway.nvim](https://github.com/14096/runway.nvim) ![](https://img.shields.io/github/stars/14096/runway.nvim) ![](https://img.shields.io/github/last-commit/14096/runway.nvim) ![](https://img.shields.io/github/commit-activity/y/14096/runway.nvim)
+- [cxwx/cxbuild.nvim](https://github.com/cxwx/cxbuild.nvim) ![](https://img.shields.io/github/stars/cxwx/cxbuild.nvim) ![](https://img.shields.io/github/last-commit/cxwx/cxbuild.nvim) ![](https://img.shields.io/github/commit-activity/y/cxwx/cxbuild.nvim)
 
 ### :make style
 
