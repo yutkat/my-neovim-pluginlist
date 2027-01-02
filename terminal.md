@@ -213,6 +213,7 @@
 - [phanen/termkey.nvim](https://github.com/phanen/termkey.nvim) ![](https://img.shields.io/github/stars/phanen/termkey.nvim) ![](https://img.shields.io/github/last-commit/phanen/termkey.nvim) ![](https://img.shields.io/github/commit-activity/y/phanen/termkey.nvim)
 - [Spiegie/termforge.nvim](https://github.com/Spiegie/termforge.nvim) ![](https://img.shields.io/github/stars/Spiegie/termforge.nvim) ![](https://img.shields.io/github/last-commit/Spiegie/termforge.nvim) ![](https://img.shields.io/github/commit-activity/y/Spiegie/termforge.nvim)
 - [donuk/copy-to-terminal.nvim](https://github.com/donuk/copy-to-terminal.nvim) ![](https://img.shields.io/github/stars/donuk/copy-to-terminal.nvim) ![](https://img.shields.io/github/last-commit/donuk/copy-to-terminal.nvim) ![](https://img.shields.io/github/commit-activity/y/donuk/copy-to-terminal.nvim)
+- [kokardy/terminal-controller.nvim](https://github.com/kokardy/terminal-controller.nvim) ![](https://img.shields.io/github/stars/kokardy/terminal-controller.nvim) ![](https://img.shields.io/github/last-commit/kokardy/terminal-controller.nvim) ![](https://img.shields.io/github/commit-activity/y/kokardy/terminal-controller.nvim)
 
 ### Mapping
 

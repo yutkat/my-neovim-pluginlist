@@ -107,6 +107,7 @@
 
 - [windwp/windline.nvim](https://github.com/windwp/windline.nvim) ![](https://img.shields.io/github/stars/windwp/windline.nvim) ![](https://img.shields.io/github/last-commit/windwp/windline.nvim) ![](https://img.shields.io/github/commit-activity/y/windwp/windline.nvim)
 - [alchezar/fishbone.nvim](https://github.com/alchezar/fishbone.nvim) ![](https://img.shields.io/github/stars/alchezar/fishbone.nvim) ![](https://img.shields.io/github/last-commit/alchezar/fishbone.nvim) ![](https://img.shields.io/github/commit-activity/y/alchezar/fishbone.nvim)
+- [ElDrinko/masthead.nvim](https://github.com/ElDrinko/masthead.nvim) ![](https://img.shields.io/github/stars/ElDrinko/masthead.nvim) ![](https://img.shields.io/github/last-commit/ElDrinko/masthead.nvim) ![](https://img.shields.io/github/commit-activity/y/ElDrinko/masthead.nvim)
 
 ### Statusline component
 

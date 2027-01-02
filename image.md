@@ -59,6 +59,7 @@
 - [so1ve/tiny-image.nvim](https://github.com/so1ve/tiny-image.nvim) ![](https://img.shields.io/github/stars/so1ve/tiny-image.nvim) ![](https://img.shields.io/github/last-commit/so1ve/tiny-image.nvim) ![](https://img.shields.io/github/commit-activity/y/so1ve/tiny-image.nvim)
 - [bash-mobarmeg/kitty-image.nvim](https://github.com/bash-mobarmeg/kitty-image.nvim) ![](https://img.shields.io/github/stars/bash-mobarmeg/kitty-image.nvim) ![](https://img.shields.io/github/last-commit/bash-mobarmeg/kitty-image.nvim) ![](https://img.shields.io/github/commit-activity/y/bash-mobarmeg/kitty-image.nvim)
 - [Sean-Shmulevich/cmp-image-preview.nvim](https://github.com/Sean-Shmulevich/cmp-image-preview.nvim) ![](https://img.shields.io/github/stars/Sean-Shmulevich/cmp-image-preview.nvim) ![](https://img.shields.io/github/last-commit/Sean-Shmulevich/cmp-image-preview.nvim) ![](https://img.shields.io/github/commit-activity/y/Sean-Shmulevich/cmp-image-preview.nvim)
+- [alsi-lawr/media.nvim](https://github.com/alsi-lawr/media.nvim) ![](https://img.shields.io/github/stars/alsi-lawr/media.nvim) ![](https://img.shields.io/github/last-commit/alsi-lawr/media.nvim) ![](https://img.shields.io/github/commit-activity/y/alsi-lawr/media.nvim)
 
 ### Image Magick
 
