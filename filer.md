@@ -29,6 +29,7 @@
   - [Trash](#trash)
   - [Elio](#elio)
   - [Tuzi](#tuzi)
+  - [nnnyaz](#nnnyaz)
 
 <!-- tocstop -->
 
@@ -308,6 +309,7 @@
 - [synchronal/sidebar.nvim](https://github.com/synchronal/sidebar.nvim) ![](https://img.shields.io/github/stars/synchronal/sidebar.nvim) ![](https://img.shields.io/github/last-commit/synchronal/sidebar.nvim) ![](https://img.shields.io/github/commit-activity/y/synchronal/sidebar.nvim)
 - [luisfer-cli/file-tree-aerial.nvim](https://github.com/luisfer-cli/file-tree-aerial.nvim) ![](https://img.shields.io/github/stars/luisfer-cli/file-tree-aerial.nvim) ![](https://img.shields.io/github/last-commit/luisfer-cli/file-tree-aerial.nvim) ![](https://img.shields.io/github/commit-activity/y/luisfer-cli/file-tree-aerial.nvim)
 - [yukimemi/futae.nvim](https://github.com/yukimemi/futae.nvim) ![](https://img.shields.io/github/stars/yukimemi/futae.nvim) ![](https://img.shields.io/github/last-commit/yukimemi/futae.nvim) ![](https://img.shields.io/github/commit-activity/y/yukimemi/futae.nvim)
+- [kylesnowschwartz/sidetree.nvim](https://github.com/kylesnowschwartz/sidetree.nvim) ![](https://img.shields.io/github/stars/kylesnowschwartz/sidetree.nvim) ![](https://img.shields.io/github/last-commit/kylesnowschwartz/sidetree.nvim) ![](https://img.shields.io/github/commit-activity/y/kylesnowschwartz/sidetree.nvim)
 
 ### File rename
 
@@ -330,3 +332,7 @@
 ### Tuzi
 
 - [WayenVan/tuzi.nvim](https://github.com/WayenVan/tuzi.nvim) ![](https://img.shields.io/github/stars/WayenVan/tuzi.nvim) ![](https://img.shields.io/github/last-commit/WayenVan/tuzi.nvim) ![](https://img.shields.io/github/commit-activity/y/WayenVan/tuzi.nvim)
+
+### nnnyaz
+
+- [TonyLocP/nnnyaz.nvim](https://github.com/TonyLocP/nnnyaz.nvim) ![](https://img.shields.io/github/stars/TonyLocP/nnnyaz.nvim) ![](https://img.shields.io/github/last-commit/TonyLocP/nnnyaz.nvim) ![](https://img.shields.io/github/commit-activity/y/TonyLocP/nnnyaz.nvim)

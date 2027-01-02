@@ -625,6 +625,7 @@
 ### Trash
 ### Elio
 ### Tuzi
+### nnnyaz
 
 # filetype.md
 ## ftdetect(Filetype detector)
@@ -685,6 +686,7 @@
 ### Quest Soft Player (QSP)
 ### Dagor
 ### Nekomata
+### Luanti
 
 # game.md
 ## Game

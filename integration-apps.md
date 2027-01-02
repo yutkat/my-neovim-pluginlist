@@ -772,6 +772,7 @@
 - [errestan/speak.nvim](https://github.com/errestan/speak.nvim) ![](https://img.shields.io/github/stars/errestan/speak.nvim) ![](https://img.shields.io/github/last-commit/errestan/speak.nvim) ![](https://img.shields.io/github/commit-activity/y/errestan/speak.nvim)
 - [HmZyy/speechify.nvim](https://github.com/HmZyy/speechify.nvim) ![](https://img.shields.io/github/stars/HmZyy/speechify.nvim) ![](https://img.shields.io/github/last-commit/HmZyy/speechify.nvim) ![](https://img.shields.io/github/commit-activity/y/HmZyy/speechify.nvim)
 - [clockworkpc/dictator.nvim](https://github.com/clockworkpc/dictator.nvim) ![](https://img.shields.io/github/stars/clockworkpc/dictator.nvim) ![](https://img.shields.io/github/last-commit/clockworkpc/dictator.nvim) ![](https://img.shields.io/github/commit-activity/y/clockworkpc/dictator.nvim)
+- [kantiai/kanti-tts.nvim](https://github.com/kantiai/kanti-tts.nvim) ![](https://img.shields.io/github/stars/kantiai/kanti-tts.nvim) ![](https://img.shields.io/github/last-commit/kantiai/kanti-tts.nvim) ![](https://img.shields.io/github/commit-activity/y/kantiai/kanti-tts.nvim)
 
 ### Core dump
 

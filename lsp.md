@@ -234,6 +234,7 @@
 - [MasterTemple/rca.nvim](https://github.com/MasterTemple/rca.nvim) ![](https://img.shields.io/github/stars/MasterTemple/rca.nvim) ![](https://img.shields.io/github/last-commit/MasterTemple/rca.nvim) ![](https://img.shields.io/github/commit-activity/y/MasterTemple/rca.nvim)
 - [cotrin8672/sub-action.nvim](https://github.com/cotrin8672/sub-action.nvim) ![](https://img.shields.io/github/stars/cotrin8672/sub-action.nvim) ![](https://img.shields.io/github/last-commit/cotrin8672/sub-action.nvim) ![](https://img.shields.io/github/commit-activity/y/cotrin8672/sub-action.nvim)
 - [fhofherr/lsp-interactive.nvim](https://github.com/fhofherr/lsp-interactive.nvim) ![](https://img.shields.io/github/stars/fhofherr/lsp-interactive.nvim) ![](https://img.shields.io/github/last-commit/fhofherr/lsp-interactive.nvim) ![](https://img.shields.io/github/commit-activity/y/fhofherr/lsp-interactive.nvim)
+- [posidoni/magic-completion.nvim](https://github.com/posidoni/magic-completion.nvim) ![](https://img.shields.io/github/stars/posidoni/magic-completion.nvim) ![](https://img.shields.io/github/last-commit/posidoni/magic-completion.nvim) ![](https://img.shields.io/github/commit-activity/y/posidoni/magic-completion.nvim)
 
 #### Hint
 

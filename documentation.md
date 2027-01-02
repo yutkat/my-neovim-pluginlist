@@ -303,6 +303,7 @@
 - [oscrlet/markdown-view.nvim](https://github.com/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/stars/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/last-commit/oscrlet/markdown-view.nvim) ![](https://img.shields.io/github/commit-activity/y/oscrlet/markdown-view.nvim)
 - [SykesTheLord/quillpane.nvim](https://github.com/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/stars/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/last-commit/SykesTheLord/quillpane.nvim) ![](https://img.shields.io/github/commit-activity/y/SykesTheLord/quillpane.nvim)
 - [ksysoev/rubric.nvim](https://github.com/ksysoev/rubric.nvim) ![](https://img.shields.io/github/stars/ksysoev/rubric.nvim) ![](https://img.shields.io/github/last-commit/ksysoev/rubric.nvim) ![](https://img.shields.io/github/commit-activity/y/ksysoev/rubric.nvim)
+- [1036-ce/markdown.nvim](https://github.com/1036-ce/markdown.nvim) ![](https://img.shields.io/github/stars/1036-ce/markdown.nvim) ![](https://img.shields.io/github/last-commit/1036-ce/markdown.nvim) ![](https://img.shields.io/github/commit-activity/y/1036-ce/markdown.nvim)
 
 ##### Python
 

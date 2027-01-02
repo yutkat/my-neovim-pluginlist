@@ -48,6 +48,7 @@
 - [harrydt/httpie.nvim](https://github.com/harrydt/httpie.nvim) ![](https://img.shields.io/github/stars/harrydt/httpie.nvim) ![](https://img.shields.io/github/last-commit/harrydt/httpie.nvim) ![](https://img.shields.io/github/commit-activity/y/harrydt/httpie.nvim)
 - [robbiehirsch/curlman.nvim](https://github.com/robbiehirsch/curlman.nvim) ![](https://img.shields.io/github/stars/robbiehirsch/curlman.nvim) ![](https://img.shields.io/github/last-commit/robbiehirsch/curlman.nvim) ![](https://img.shields.io/github/commit-activity/y/robbiehirsch/curlman.nvim)
 - [WKDSteve/runtime-analysis.nvim](https://github.com/WKDSteve/runtime-analysis.nvim) ![](https://img.shields.io/github/stars/WKDSteve/runtime-analysis.nvim) ![](https://img.shields.io/github/last-commit/WKDSteve/runtime-analysis.nvim) ![](https://img.shields.io/github/commit-activity/y/WKDSteve/runtime-analysis.nvim)
+- [LongYinStudio/apibox.nvim](https://github.com/LongYinStudio/apibox.nvim) ![](https://img.shields.io/github/stars/LongYinStudio/apibox.nvim) ![](https://img.shields.io/github/last-commit/LongYinStudio/apibox.nvim) ![](https://img.shields.io/github/commit-activity/y/LongYinStudio/apibox.nvim)
 
 #### Status
 

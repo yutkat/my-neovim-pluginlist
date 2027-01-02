@@ -256,6 +256,7 @@
 - [daniel-vdp/nvim-commit-prefix](https://github.com/daniel-vdp/nvim-commit-prefix) ![](https://img.shields.io/github/stars/daniel-vdp/nvim-commit-prefix) ![](https://img.shields.io/github/last-commit/daniel-vdp/nvim-commit-prefix) ![](https://img.shields.io/github/commit-activity/y/daniel-vdp/nvim-commit-prefix)
 - [tkr-sh/telescope-cc-gitmoji.nvim](https://github.com/tkr-sh/telescope-cc-gitmoji.nvim) ![](https://img.shields.io/github/stars/tkr-sh/telescope-cc-gitmoji.nvim) ![](https://img.shields.io/github/last-commit/tkr-sh/telescope-cc-gitmoji.nvim) ![](https://img.shields.io/github/commit-activity/y/tkr-sh/telescope-cc-gitmoji.nvim)
 - [thalesms2/snacks-gitmoji.nvim](https://github.com/thalesms2/snacks-gitmoji.nvim) ![](https://img.shields.io/github/stars/thalesms2/snacks-gitmoji.nvim) ![](https://img.shields.io/github/last-commit/thalesms2/snacks-gitmoji.nvim) ![](https://img.shields.io/github/commit-activity/y/thalesms2/snacks-gitmoji.nvim)
+- [phamminhkhoa2k4/commitcraft.nvim](https://github.com/phamminhkhoa2k4/commitcraft.nvim) ![](https://img.shields.io/github/stars/phamminhkhoa2k4/commitcraft.nvim) ![](https://img.shields.io/github/last-commit/phamminhkhoa2k4/commitcraft.nvim) ![](https://img.shields.io/github/commit-activity/y/phamminhkhoa2k4/commitcraft.nvim)
 
 #### co authored
 
@@ -943,6 +944,8 @@
 - [maxdlr/prs.nvim](https://github.com/maxdlr/prs.nvim) ![](https://img.shields.io/github/stars/maxdlr/prs.nvim) ![](https://img.shields.io/github/last-commit/maxdlr/prs.nvim) ![](https://img.shields.io/github/commit-activity/y/maxdlr/prs.nvim)
 - [Beargruug/prview.nvim](https://github.com/Beargruug/prview.nvim) ![](https://img.shields.io/github/stars/Beargruug/prview.nvim) ![](https://img.shields.io/github/last-commit/Beargruug/prview.nvim) ![](https://img.shields.io/github/commit-activity/y/Beargruug/prview.nvim)
 - [nikhilunni/nvim-review](https://github.com/nikhilunni/nvim-review) ![](https://img.shields.io/github/stars/nikhilunni/nvim-review) ![](https://img.shields.io/github/last-commit/nikhilunni/nvim-review) ![](https://img.shields.io/github/commit-activity/y/nikhilunni/nvim-review)
+- [emelent/ghpr.nvim](https://github.com/emelent/ghpr.nvim) ![](https://img.shields.io/github/stars/emelent/ghpr.nvim) ![](https://img.shields.io/github/last-commit/emelent/ghpr.nvim) ![](https://img.shields.io/github/commit-activity/y/emelent/ghpr.nvim)
+- [nieomylnieja/review.nvim](https://github.com/nieomylnieja/review.nvim) ![](https://img.shields.io/github/stars/nieomylnieja/review.nvim) ![](https://img.shields.io/github/last-commit/nieomylnieja/review.nvim) ![](https://img.shields.io/github/commit-activity/y/nieomylnieja/review.nvim)
 
 #### Pull Request Comment
 

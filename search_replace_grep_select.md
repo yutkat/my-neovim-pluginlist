@@ -359,6 +359,7 @@
 - [noppGithub/nvim-multi-cursors-vsc](https://github.com/noppGithub/nvim-multi-cursors-vsc) ![](https://img.shields.io/github/stars/noppGithub/nvim-multi-cursors-vsc) ![](https://img.shields.io/github/last-commit/noppGithub/nvim-multi-cursors-vsc) ![](https://img.shields.io/github/commit-activity/y/noppGithub/nvim-multi-cursors-vsc)
 - [neur1n/mcursor.nvim](https://github.com/neur1n/mcursor.nvim) ![](https://img.shields.io/github/stars/neur1n/mcursor.nvim) ![](https://img.shields.io/github/last-commit/neur1n/mcursor.nvim) ![](https://img.shields.io/github/commit-activity/y/neur1n/mcursor.nvim)
 - [l4zygreed/lazy-multicursor.nvim](https://github.com/l4zygreed/lazy-multicursor.nvim) ![](https://img.shields.io/github/stars/l4zygreed/lazy-multicursor.nvim) ![](https://img.shields.io/github/last-commit/l4zygreed/lazy-multicursor.nvim) ![](https://img.shields.io/github/commit-activity/y/l4zygreed/lazy-multicursor.nvim)
+- [yonchando/multicursor.nvim](https://github.com/yonchando/multicursor.nvim) ![](https://img.shields.io/github/stars/yonchando/multicursor.nvim) ![](https://img.shields.io/github/last-commit/yonchando/multicursor.nvim) ![](https://img.shields.io/github/commit-activity/y/yonchando/multicursor.nvim)
 
 ### Incremental selection
 
