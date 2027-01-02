@@ -35,6 +35,7 @@
 ### Schema
 
 - [bezhermoso/shibboleth.nvim](https://github.com/bezhermoso/shibboleth.nvim) ![](https://img.shields.io/github/stars/bezhermoso/shibboleth.nvim) ![](https://img.shields.io/github/last-commit/bezhermoso/shibboleth.nvim) ![](https://img.shields.io/github/commit-activity/y/bezhermoso/shibboleth.nvim)
+- [crossly-dev/crossly.nvim](https://github.com/crossly-dev/crossly.nvim) ![](https://img.shields.io/github/stars/crossly-dev/crossly.nvim) ![](https://img.shields.io/github/last-commit/crossly-dev/crossly.nvim) ![](https://img.shields.io/github/commit-activity/y/crossly-dev/crossly.nvim)
 
 ### JSON
 
