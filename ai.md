@@ -1113,6 +1113,7 @@
 - [saghen/otto-remote.nvim](https://github.com/saghen/otto-remote.nvim) ![](https://img.shields.io/github/stars/saghen/otto-remote.nvim) ![](https://img.shields.io/github/last-commit/saghen/otto-remote.nvim) ![](https://img.shields.io/github/commit-activity/y/saghen/otto-remote.nvim)
 - [cr0rc/nvim-agents](https://github.com/cr0rc/nvim-agents) ![](https://img.shields.io/github/stars/cr0rc/nvim-agents) ![](https://img.shields.io/github/last-commit/cr0rc/nvim-agents) ![](https://img.shields.io/github/commit-activity/y/cr0rc/nvim-agents)
 - [automatio-co/automatio.nvim](https://github.com/automatio-co/automatio.nvim) ![](https://img.shields.io/github/stars/automatio-co/automatio.nvim) ![](https://img.shields.io/github/last-commit/automatio-co/automatio.nvim) ![](https://img.shields.io/github/commit-activity/y/automatio-co/automatio.nvim)
+- [xdavidel/ageants.nvim](https://github.com/xdavidel/ageants.nvim) ![](https://img.shields.io/github/stars/xdavidel/ageants.nvim) ![](https://img.shields.io/github/last-commit/xdavidel/ageants.nvim) ![](https://img.shields.io/github/commit-activity/y/xdavidel/ageants.nvim)
 
 ### AGENTS.md
 
@@ -1289,6 +1290,7 @@
 - [toyseed/instant-mate.nvim](https://github.com/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/stars/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/last-commit/toyseed/instant-mate.nvim) ![](https://img.shields.io/github/commit-activity/y/toyseed/instant-mate.nvim)
 - [orionlize/huddle.nvim](https://github.com/orionlize/huddle.nvim) ![](https://img.shields.io/github/stars/orionlize/huddle.nvim) ![](https://img.shields.io/github/last-commit/orionlize/huddle.nvim) ![](https://img.shields.io/github/commit-activity/y/orionlize/huddle.nvim)
 - [harunnoir/wtf.nvim](https://github.com/harunnoir/wtf.nvim) ![](https://img.shields.io/github/stars/harunnoir/wtf.nvim) ![](https://img.shields.io/github/last-commit/harunnoir/wtf.nvim) ![](https://img.shields.io/github/commit-activity/y/harunnoir/wtf.nvim)
+- [Ray-D-Song/nvim-chatbox](https://github.com/Ray-D-Song/nvim-chatbox) ![](https://img.shields.io/github/stars/Ray-D-Song/nvim-chatbox) ![](https://img.shields.io/github/last-commit/Ray-D-Song/nvim-chatbox) ![](https://img.shields.io/github/commit-activity/y/Ray-D-Song/nvim-chatbox)
 
 ## AI Terminal
 

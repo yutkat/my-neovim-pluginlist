@@ -80,6 +80,7 @@
 - [jimmynando/eina.nvim](https://github.com/jimmynando/eina.nvim) ![](https://img.shields.io/github/stars/jimmynando/eina.nvim) ![](https://img.shields.io/github/last-commit/jimmynando/eina.nvim) ![](https://img.shields.io/github/commit-activity/y/jimmynando/eina.nvim)
 - [moniquelive/kitty.nvim](https://github.com/moniquelive/kitty.nvim) ![](https://img.shields.io/github/stars/moniquelive/kitty.nvim) ![](https://img.shields.io/github/last-commit/moniquelive/kitty.nvim) ![](https://img.shields.io/github/commit-activity/y/moniquelive/kitty.nvim)
 - [diogof146/nakama.nvim](https://github.com/diogof146/nakama.nvim) ![](https://img.shields.io/github/stars/diogof146/nakama.nvim) ![](https://img.shields.io/github/last-commit/diogof146/nakama.nvim) ![](https://img.shields.io/github/commit-activity/y/diogof146/nakama.nvim)
+- [vimlinuz/fumo.nvim](https://github.com/vimlinuz/fumo.nvim) ![](https://img.shields.io/github/stars/vimlinuz/fumo.nvim) ![](https://img.shields.io/github/last-commit/vimlinuz/fumo.nvim) ![](https://img.shields.io/github/commit-activity/y/vimlinuz/fumo.nvim)
 
 ### Coinflip
 
@@ -94,6 +95,7 @@
 - [chrisgleitze/kant.nvim](https://github.com/chrisgleitze/kant.nvim) ![](https://img.shields.io/github/stars/chrisgleitze/kant.nvim) ![](https://img.shields.io/github/last-commit/chrisgleitze/kant.nvim) ![](https://img.shields.io/github/commit-activity/y/chrisgleitze/kant.nvim)
 - [huawenyu/reader.nvim](https://github.com/huawenyu/reader.nvim) ![](https://img.shields.io/github/stars/huawenyu/reader.nvim) ![](https://img.shields.io/github/last-commit/huawenyu/reader.nvim) ![](https://img.shields.io/github/commit-activity/y/huawenyu/reader.nvim)
 - [XinqiBao/lilt.nvim](https://github.com/XinqiBao/lilt.nvim) ![](https://img.shields.io/github/stars/XinqiBao/lilt.nvim) ![](https://img.shields.io/github/last-commit/XinqiBao/lilt.nvim) ![](https://img.shields.io/github/commit-activity/y/XinqiBao/lilt.nvim)
+- [missercatos/runoob.nvim](https://github.com/missercatos/runoob.nvim) ![](https://img.shields.io/github/stars/missercatos/runoob.nvim) ![](https://img.shields.io/github/last-commit/missercatos/runoob.nvim) ![](https://img.shields.io/github/commit-activity/y/missercatos/runoob.nvim)
 
 #### ISBN
 

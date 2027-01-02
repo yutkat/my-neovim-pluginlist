@@ -96,6 +96,7 @@
 - [xdavidel/nvim-roost](https://github.com/xdavidel/nvim-roost) ![](https://img.shields.io/github/stars/xdavidel/nvim-roost) ![](https://img.shields.io/github/last-commit/xdavidel/nvim-roost) ![](https://img.shields.io/github/commit-activity/y/xdavidel/nvim-roost)
 - [LOTaher/lux.nvim](https://github.com/LOTaher/lux.nvim) ![](https://img.shields.io/github/stars/LOTaher/lux.nvim) ![](https://img.shields.io/github/last-commit/LOTaher/lux.nvim) ![](https://img.shields.io/github/commit-activity/y/LOTaher/lux.nvim)
 - [SmithWebDev/workbench.nvim](https://github.com/SmithWebDev/workbench.nvim) ![](https://img.shields.io/github/stars/SmithWebDev/workbench.nvim) ![](https://img.shields.io/github/last-commit/SmithWebDev/workbench.nvim) ![](https://img.shields.io/github/commit-activity/y/SmithWebDev/workbench.nvim)
+- [prashanthsp6498/workspace.nvim](https://github.com/prashanthsp6498/workspace.nvim) ![](https://img.shields.io/github/stars/prashanthsp6498/workspace.nvim) ![](https://img.shields.io/github/last-commit/prashanthsp6498/workspace.nvim) ![](https://img.shields.io/github/commit-activity/y/prashanthsp6498/workspace.nvim)
 
 ### Session Selector
 

@@ -48,6 +48,7 @@
 - [RadekPudelko/particle.nvim](https://github.com/RadekPudelko/particle.nvim) ![](https://img.shields.io/github/stars/RadekPudelko/particle.nvim) ![](https://img.shields.io/github/last-commit/RadekPudelko/particle.nvim) ![](https://img.shields.io/github/commit-activity/y/RadekPudelko/particle.nvim)
 - [tae9898/tr181.nvim](https://github.com/tae9898/tr181.nvim) ![](https://img.shields.io/github/stars/tae9898/tr181.nvim) ![](https://img.shields.io/github/last-commit/tae9898/tr181.nvim) ![](https://img.shields.io/github/commit-activity/y/tae9898/tr181.nvim)
 - [jkjkil4/dglab.nvim](https://github.com/jkjkil4/dglab.nvim) ![](https://img.shields.io/github/stars/jkjkil4/dglab.nvim) ![](https://img.shields.io/github/last-commit/jkjkil4/dglab.nvim) ![](https://img.shields.io/github/commit-activity/y/jkjkil4/dglab.nvim)
+- [knight-fx-glade/nvim-therm-hook](https://github.com/knight-fx-glade/nvim-therm-hook) ![](https://img.shields.io/github/stars/knight-fx-glade/nvim-therm-hook) ![](https://img.shields.io/github/last-commit/knight-fx-glade/nvim-therm-hook) ![](https://img.shields.io/github/commit-activity/y/knight-fx-glade/nvim-therm-hook)
 
 ### 3D printer
 

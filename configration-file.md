@@ -112,6 +112,7 @@
 - [nashidfarhad/nvim-yaml](https://github.com/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/stars/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/last-commit/nashidfarhad/nvim-yaml) ![](https://img.shields.io/github/commit-activity/y/nashidfarhad/nvim-yaml)
 - [Luquor/keyscoter.nvim](https://github.com/Luquor/keyscoter.nvim) ![](https://img.shields.io/github/stars/Luquor/keyscoter.nvim) ![](https://img.shields.io/github/last-commit/Luquor/keyscoter.nvim) ![](https://img.shields.io/github/commit-activity/y/Luquor/keyscoter.nvim)
 - [dejanradmanovic/event-spec.nvim](https://github.com/dejanradmanovic/event-spec.nvim) ![](https://img.shields.io/github/stars/dejanradmanovic/event-spec.nvim) ![](https://img.shields.io/github/last-commit/dejanradmanovic/event-spec.nvim) ![](https://img.shields.io/github/commit-activity/y/dejanradmanovic/event-spec.nvim)
+- [alexandremahdhaoui/forge.nvim](https://github.com/alexandremahdhaoui/forge.nvim) ![](https://img.shields.io/github/stars/alexandremahdhaoui/forge.nvim) ![](https://img.shields.io/github/last-commit/alexandremahdhaoui/forge.nvim) ![](https://img.shields.io/github/commit-activity/y/alexandremahdhaoui/forge.nvim)
 
 ### TOML
 

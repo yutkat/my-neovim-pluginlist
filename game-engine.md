@@ -20,6 +20,7 @@
   - [Quest Soft Player (QSP)](#quest-soft-player-qsp)
   - [Dagor](#dagor)
   - [Nekomata](#nekomata)
+  - [Luanti](#luanti)
 
 <!-- tocstop -->
 
@@ -39,6 +40,7 @@
 - [AliFuatAkyemis/unitykit.nvim](https://github.com/AliFuatAkyemis/unitykit.nvim) ![](https://img.shields.io/github/stars/AliFuatAkyemis/unitykit.nvim) ![](https://img.shields.io/github/last-commit/AliFuatAkyemis/unitykit.nvim) ![](https://img.shields.io/github/commit-activity/y/AliFuatAkyemis/unitykit.nvim)
 - [connorwally/unity-roslyn.nvim](https://github.com/connorwally/unity-roslyn.nvim) ![](https://img.shields.io/github/stars/connorwally/unity-roslyn.nvim) ![](https://img.shields.io/github/last-commit/connorwally/unity-roslyn.nvim) ![](https://img.shields.io/github/commit-activity/y/connorwally/unity-roslyn.nvim)
 - [Sundure/nunity.nvim](https://github.com/Sundure/nunity.nvim) ![](https://img.shields.io/github/stars/Sundure/nunity.nvim) ![](https://img.shields.io/github/last-commit/Sundure/nunity.nvim) ![](https://img.shields.io/github/commit-activity/y/Sundure/nunity.nvim)
+- [nagaohiroki/clangd-hlsl-unity.nvim](https://github.com/nagaohiroki/clangd-hlsl-unity.nvim) ![](https://img.shields.io/github/stars/nagaohiroki/clangd-hlsl-unity.nvim) ![](https://img.shields.io/github/last-commit/nagaohiroki/clangd-hlsl-unity.nvim) ![](https://img.shields.io/github/commit-activity/y/nagaohiroki/clangd-hlsl-unity.nvim)
 
 ### Unreal
 
@@ -149,3 +151,7 @@
 ### Nekomata
 
 - [nekomata-engine/nekomata.nvim](https://github.com/nekomata-engine/nekomata.nvim) ![](https://img.shields.io/github/stars/nekomata-engine/nekomata.nvim) ![](https://img.shields.io/github/last-commit/nekomata-engine/nekomata.nvim) ![](https://img.shields.io/github/commit-activity/y/nekomata-engine/nekomata.nvim)
+
+### Luanti
+
+- [LoneWolfHT/luanti-tools.nvim](https://github.com/LoneWolfHT/luanti-tools.nvim) ![](https://img.shields.io/github/stars/LoneWolfHT/luanti-tools.nvim) ![](https://img.shields.io/github/last-commit/LoneWolfHT/luanti-tools.nvim) ![](https://img.shields.io/github/commit-activity/y/LoneWolfHT/luanti-tools.nvim)
